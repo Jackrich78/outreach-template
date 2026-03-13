@@ -1,12 +1,17 @@
-# FEAT-017 Package Manifest
-*Job Application Pipeline — Files to copy into a new project repo*
-*Last updated: 2026-03-13 (added CLAUDE.md template + interview-brief-template.md)*
+# FEAT-000 Package Manifest
+*Job Application Pipeline — Migration origin artifact*
+*Originally FEAT-017 in the `content-creation` project. Ported to `jacks-outreach` as FEAT-000.*
+*Last updated: 2026-03-13*
+
+> **STATUS: DEPLOYED ✓** All files listed below have been copied to their target locations in this repo.
+> This manifest is kept as a historical record of what was migrated and from where.
+> Do not use as an action list — setup is complete.
 
 ---
 
-## What This Package Is
+## What This Package Was
 
-Everything needed to run the job application pipeline in a fresh project repository. Copy the files listed below from this repo into the new project, maintain the directory structure shown, and you're ready to run `/apply`.
+Everything needed to run the job application pipeline in a fresh project repository. The files listed below were copied from `content-creation` (FEAT-017) into `jacks-outreach` (FEAT-000) on 2026-03-13.
 
 ---
 

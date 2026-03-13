@@ -1,16 +1,16 @@
 # PRD: Job Application Pipeline v2
 
-**Feature ID:** FEAT-017
-**Status:** Planning
+**Feature ID:** FEAT-000 *(previously FEAT-017 in the `content-creation` project)*
+**Status:** Phase 1 Complete — Phase 2 (build `/apply` + `/prep`) next
 **Created:** 2026-03-09
-**Last Updated:** 2026-03-09
-**Predecessor:** FEAT-015 (Job Application Assistant — prototype, single-application proof of concept)
+**Last Updated:** 2026-03-13
+**Predecessor:** FEAT-015 in `content-creation` project (Job Application Assistant — prototype, single-application proof of concept)
 
 ---
 
 ## Problem Statement
 
-Jack is an AI-focused senior product leader actively seeking permanent and contract roles at strong tech companies. The FEAT-015 prototype proved the approach: deep company research + tailored CV + interview prep produces high-quality applications. However, FEAT-015 was bespoke (designed for one role) and required multiple sessions. Applying to multiple roles per week at that quality level is not currently feasible.
+Jack is an AI-focused senior product leader actively seeking permanent and contract roles at strong tech companies. The FEAT-015 prototype (in `content-creation` project) proved the approach: deep company research + tailored CV + interview prep produces high-quality applications. However, FEAT-015 was bespoke (designed for one role) and required multiple sessions. Applying to multiple roles per week at that quality level is not currently feasible.
 
 The gap: no repeatable pipeline, no tracking, no automation of the research phase, no ATS scoring, and each application restarts from zero. The result is inconsistent quality, slow throughput, and no way to learn what works.
 
@@ -102,7 +102,7 @@ Given Jack progresses to interview for a role, when he requests prep, then an in
 
 ```
 data/professional-profile.json          ← Master KB (JSON Resume schema v1.2.0 + STAR extension)
-                                           16 STAR stories, each with: keywords[], relevance_tags[]
+                                           18 STAR stories, each with: keywords[], relevance_tags[]
                                            10 skill categories with levels
                                            Full work history (10 roles)
                                            NEVER edited per application — source of truth
@@ -196,7 +196,7 @@ applications/
 
 | Dependency | Direction | Notes |
 |---|---|---|
-| FEAT-015 | Predecessor | Feedzai application = proof of concept. Process docs + cv-data.json.bak reused. |
+| FEAT-015 (content-creation) | Predecessor | Feedzai application = proof of concept. Docs in `content-creation` project. Learnings promoted to `templates/`. |
 | `data/professional-profile.json` | Source | Master KB for STAR story matching. 16 stories with keywords + relevance_tags already structured. |
 | `cv-generator/generate-cv.js` | Engine | Node.js DOCX generator. Needs `--output` parameter added. |
 | `cv-generator/cv-structure.md` | Spec | Formatting reference. No changes needed. |
@@ -209,7 +209,4 @@ applications/
 
 - See `working/research-notes.md` for: ATS best practices, Apify tool details, PM keyword data, tool comparisons
 - See `working/architecture.md` for: technical decisions, data model detail, command design, skill design
-- FEAT-015 PRD: `docs/features/FEAT-015_job-application-assistant/planning/prd.md`
-- FEAT-015 architecture: `docs/features/FEAT-015_job-application-assistant/planning/architecture.md`
-- FEAT-015 tailoring process: `docs/features/FEAT-015_job-application-assistant/working/cv-tailoring-process.md`
-- FEAT-015 validation checklist: `docs/features/FEAT-015_job-application-assistant/working/validation-checklist.md`
+- FEAT-015 docs live in the `content-creation` project (not available in this repo) — learnings incorporated into `templates/cv-tailoring-process.md` and `templates/validation-checklist.md`

@@ -1,4 +1,4 @@
-# Research Notes: FEAT-017 Job Application Pipeline
+# Research Notes: FEAT-000 Job Application Pipeline
 
 **Created:** 2026-03-09
 **Purpose:** Captures all research findings, sources, and tool comparisons to inform planning. Intended to be rediscoverable by future agents.
@@ -172,8 +172,4 @@
 | `cv-generator/cv-data.json.bak` | Pre-Feedzai original CV | Candidate for cv-data.base.json |
 | `cv-generator/generate-cv.js` | Node.js DOCX generator | Needs `--output [path]` parameter added |
 | `cv-generator/cv-structure.md` | Formatting spec for generator | Reference doc, no changes needed |
-| `docs/features/FEAT-015/working/cv-tailoring-process.md` | 8-step tailoring process | Updated version becomes the `/apply` command |
-| `docs/features/FEAT-015/working/validation-checklist.md` | Pre-submission QA | Reuse/update for Phase 1 ATS checker |
-| `docs/features/FEAT-015/working/linkedin-experience-profile.md` | Narrative LinkedIn profile | Superseded by professional-profile.json STAR stories |
-| `docs/features/FEAT-015/working/implied-requirements-feedzai.md` | Feedzai research bible | Template for research-brief.md |
-| `docs/features/FEAT-015/working/feedzai-interview-prep.md` | Feedzai interview prep | Template for interview-prep.md |
+| FEAT-015 docs (content-creation project) | 8-step tailoring process, validation checklist, Feedzai research | Learnings promoted to `templates/cv-tailoring-process.md` and `templates/validation-checklist.md`. FEAT-015 files not available in this repo. |
