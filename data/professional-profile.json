@@ -1,0 +1,693 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/master/schema.json",
+  "meta": {
+    "version": "1.2.0",
+    "lastModified": "2026-03-11",
+    "source": "Extracted from CV + LinkedIn profile + 2025 client work + AI PM experience"
+  },
+  "basics": {
+    "name": "Jack Rich",
+    "label": "Senior AI Product Manager",
+    "image": "",
+    "email": "jackrich78@gmail.com",
+    "phone": "+34 623 101 789",
+    "url": "",
+    "summary": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance). Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) and architecting a £100M/year eCommerce monetisation platform. Hands-on technical depth across orchestration patterns, retrieval systems, evaluation, and responsible AI — building with the same tools I specify.",
+    "location": {
+      "city": "Barcelona",
+      "countryCode": "ES",
+      "region": "Catalonia"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "jackrich7",
+        "url": "https://uk.linkedin.com/in/jackrich7"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "SherpasDurden",
+      "position": "Product & Ops Director, Co-Founder",
+      "location": "Barcelona, Spain (Remote)",
+      "url": "https://sherpasdurden.com",
+      "startDate": "2024-09",
+      "endDate": "",
+      "summary": "AI strategic consulting agency guiding B2B SMEs to transform operations, build resilience, and unlock next-level performance. Lead operational and technical systems architecture, translating client challenges into scalable solutions that empower teams and create competitive advantage.",
+      "highlights": [
+        "Architected knowledge base + AI agent for Dutch occupational health provider, achieving 2-3x faster case advice and 100% improvement in case throughput",
+        "Deployed intake voice agent reducing operational costs by 60% while freeing specialist staff for complex casework",
+        "Built back-office quote automation for vertical farming client, reducing processing time by 60%",
+        "Designed AI receptionist voice agent for internal operations, increasing inbound conversion capacity",
+        "Automated meeting intelligence pipeline processing 3 internal meetings weekly, integrating Fathom transcripts with Notion to extract de-duplicated tasks aligned to projects, saving 30 minutes weekly and improving project delivery planning",
+        "Built automated lead generation pipeline with personalized AI-driven drip campaigns, reducing content creation from hours to 5 minutes per lead with quality-based alerting for high-value prospects"
+      ],
+      "keywords": ["AI systems architecture", "operational excellence", "voice agents", "RAG systems", "knowledge management", "cost optimization", "process automation", "COO", "strategic consulting", "business strategy", "service design", "multi-agent orchestration", "AI evaluation"]
+    },
+    {
+      "name": "Panda (Client: Correla - Aireo Product)",
+      "position": "Product Management Consultant",
+      "location": "Remote (UK client)",
+      "url": "",
+      "startDate": "2024-04",
+      "endDate": "2025-06",
+      "summary": "Product consultant for Correla taking Aireo SaaS product from concept to market launch. Aireo enables heat pump engineers to survey properties, design specifications, and manage compliance. Architected operational and go-to-market systems for successful data-driven launch targeting UK renewable energy sector.",
+      "highlights": [
+        "Architected complete user journey from property survey through specification design and compliance tracking",
+        "Established go-to-market foundation: analytics framework, HubSpot CRM integration, customer journey mapping",
+        "Led cross-functional team (UX, UI, product) through research and design iterations",
+        "Successfully launched to market; client now expanding into new territories independently"
+      ],
+      "keywords": ["product management", "go-to-market strategy", "SaaS", "zero-to-launch", "analytics", "HubSpot integration", "customer journey mapping", "cross-functional leadership", "renewable energy", "heat pumps"]
+    },
+    {
+      "name": "Ocado Technology Spain",
+      "position": "Group Product Manager - Monetisation",
+      "location": "Barcelona, Spain",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2023-03",
+      "endDate": "2023-10",
+      "summary": "Recruited to build and lead monetisation function for global eCommerce platform. Architected advertising strategy and technical systems to create significant new revenue stream from portfolio of multinational grocery clients.",
+      "highlights": [
+        "Architected £100 million/year revenue stream by realigning eCommerce monetization roadmap, balancing ad placements, user needs, programmatic requirements, and stakeholder priorities",
+        "Drove 1% annual revenue growth for retail clients by spearheading selection and integration of Criteo advertising platform, enabling sophisticated auction-based ad capabilities",
+        "Led team of 5 Product Managers to design and launch multi-faceted advertising platform, transforming untapped channel into key revenue driver",
+        "Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions respecting unique market maturities, technical capabilities, and strategic goals"
+      ],
+      "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Criteo", "team leadership", "strategic partnerships", "stakeholder management", "product portfolio management", "C-suite engagement"]
+    },
+    {
+      "name": "Ocado Technology Spain",
+      "position": "Group Product Manager - Platform",
+      "location": "Barcelona, Spain",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2021-10",
+      "endDate": "2023-03",
+      "summary": "Tasked with building new department from ground up to improve company's core operational engine. Partnered with engineering leadership to drive efficiency, implement new ways of working, and elevate entire product development process.",
+      "highlights": [
+        "Led strategic change management: orchestrated major departmental reorganization, pivoting multiple teams to new mission focused on developer productivity and internal system excellence",
+        "Introduced and implemented OKR framework to drive strategic alignment, gaining buy-in from senior leadership by demonstrating how methodology would connect team work directly to key business priorities",
+        "Recruited, coached, and mentored team of product managers, fostering culture of operational excellence and continuous improvement",
+        "Spearheaded development of cohesive design system, significantly enhancing user experience and operational efficiency across multiple domains"
+      ],
+      "keywords": ["change management", "OKRs", "strategic alignment", "design systems", "cross-functional leadership", "organizational transformation", "stakeholder management", "team building", "recruitment", "mentoring"]
+    },
+    {
+      "name": "Ocado Technology Spain",
+      "position": "Senior Product Manager - Web and Mobile Channels",
+      "location": "Barcelona, Spain",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2021-06",
+      "endDate": "2021-10",
+      "summary": "Selected to work directly with C-suite on flagship initiative to design and launch new same-day grocery proposition, critical move for future market leadership.",
+      "highlights": [
+        "Co-developed GTM strategy to grow market by 30%: partnered with C-suite executives to define go-to-market strategy for new service projected to increase Total Addressable Market by over 30%",
+        "De-risked high-stakes technical initiative: led end-to-end technical discovery and systems analysis to identify key dependencies and implementation pathways, crucial in mitigating risks to core revenue stream",
+        "Accelerated time-to-market: collaborated with engineering and UX to design new customer journey intelligently leveraging existing architecture, significantly reducing development time"
+      ],
+      "keywords": ["go-to-market strategy", "mobile-first", "quick commerce", "TAM expansion", "C-suite presentations", "data-driven decision making", "strategic planning", "risk mitigation", "technical discovery"]
+    },
+    {
+      "name": "Ocado Technology Spain",
+      "position": "Mobile Apps Product Manager",
+      "location": "Barcelona, Spain",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2020-03",
+      "endDate": "2021-06",
+      "summary": "Directed delivery of native mobile features and configurable checkout solution driving revenue growth and enabling new business models.",
+      "highlights": [
+        "Directed delivery of multiple native mobile features including deep links, SDK strategy, and streamlined release process to successfully scale apps",
+        "Led login and onboarding flow to enable franchise business model on OSP Platform, unlocking new revenue stream",
+        "Spearheaded configurable checkout solution that drastically reduced roadmap work and increased basket size by £3.50+, driving significant revenue impact",
+        "Founded and chaired customer research working group with UX, evangelising voice of customers through qualitative/quantitative studies"
+      ],
+      "keywords": ["mobile product management", "native apps", "checkout optimization", "SDK strategy", "UX research", "customer-centric design", "revenue growth", "franchise model", "business model innovation"]
+    },
+    {
+      "name": "Ocado Technology UK",
+      "position": "Product Manager - Shopping Experience",
+      "location": "Hatfield, United Kingdom",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2019-05",
+      "endDate": "2020-03",
+      "summary": "Led shopping experience product area, focusing on performance optimization and analytics-driven product decisions.",
+      "highlights": [
+        "Led front-end framework migration to React, achieving average 26% improvement to page load time for 50th percentile of users",
+        "Built and communicated product roadmap to teams, senior management, and stakeholders",
+        "Created effective analytics framework across product area enabling data-driven decision making"
+      ],
+      "keywords": ["React", "front-end migration", "performance optimization", "page load improvement", "product roadmap", "analytics", "stakeholder communication", "technical product management"]
+    },
+    {
+      "name": "Ocado Technology UK",
+      "position": "Product Owner",
+      "location": "Hatfield, United Kingdom",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2018-01",
+      "endDate": "2019-05",
+      "summary": "Worked with multiple development teams to deliver industry-leading grocery shopping experience for Ocado Smart Platform (OSP).",
+      "highlights": [
+        "Partnered with business stakeholders to quantify value and scope of work with clear, transparent communication",
+        "Acted as 'voice of customer' collaborating with UX department, conducting user testing and analyzing behavioral data",
+        "Defined technical scope with engineering teams, creating user stories and acceptance criteria for agile delivery"
+      ],
+      "keywords": ["product ownership", "stakeholder management", "UX research", "user testing", "agile delivery", "user stories", "acceptance criteria", "customer advocacy"]
+    },
+    {
+      "name": "Ocado Technology UK",
+      "position": "User Experience Researcher",
+      "location": "Hatfield, United Kingdom",
+      "url": "https://www.ocadotechnology.com",
+      "startDate": "2016-10",
+      "endDate": "2018-03",
+      "summary": "Established UX research practice from scratch, creating testing culture and providing customer insights to product teams.",
+      "highlights": [
+        "Set up internal testing culture from scratch as cost-effective way to validate designs quickly with real participants",
+        "Established testing strategy and secured budget for external testing as OSP platform launched to new European retailers",
+        "Planned and moderated tests, interviews, and feedback sessions using techniques including focus groups, card sorting, and ethnographic studies",
+        "Led workshops and discovery sessions in UK and Poland using techniques like Crazy 8s and Google's HEART framework"
+      ],
+      "keywords": ["UX research", "usability testing", "customer insights", "culture building", "user interviews", "testing community", "customer-first mindset", "international collaboration", "research methodologies"]
+    },
+    {
+      "name": "Nomad Foods Europe (Birds Eye)",
+      "position": "Business Analyst (Sales Operations)",
+      "location": "Bedfont Lakes, United Kingdom",
+      "url": "",
+      "startDate": "2015-10",
+      "endDate": "2016-09",
+      "summary": "Sales operations analyst for Birds Eye brand, Europe's largest FMCG frozen foods manufacturer. Developed KPIs, implemented reporting systems, and optimized business processes.",
+      "highlights": [
+        "Produced accurate, timely reports providing up-to-date analytics and performance trends to business",
+        "Re-designed and optimized reporting process by questioning users and drilling down to key insights, freeing up time for higher-value analysis",
+        "Implemented new reporting and forecasting system, working with cross-functional teams to enable reliable data flow",
+        "Provided strategic market insights by linking internal company with external field partners"
+      ],
+      "keywords": ["business analysis", "KPIs", "data analysis", "FMCG", "reporting", "continuous improvement", "sales operations", "forecasting", "system implementation"]
+    },
+    {
+      "name": "Telsonic UK",
+      "position": "Design Engineer",
+      "location": "Poole, United Kingdom",
+      "url": "",
+      "startDate": "2015-03",
+      "endDate": "2015-10",
+      "summary": "Designed bespoke ultrasonic welding machines for automotive, medical, and food packaging industries, adhering to EU standards.",
+      "highlights": [
+        "Designed fit-for-purpose ultrasonic welding machines for clients including Jaguar Land Rover and P&G",
+        "Prioritized ergonomic considerations and cost-effectiveness during design process, balancing user experience with economic viability",
+        "Managed multiple projects simultaneously ensuring quality standards and deadlines were met"
+      ],
+      "keywords": ["mechanical engineering", "CAD", "SolidWorks", "manufacturing", "EU compliance", "design for manufacturing", "ergonomics", "project management", "automotive", "medical devices"]
+    },
+    {
+      "name": "Keysworth Engineering Services Ltd",
+      "position": "Assistant Engineer",
+      "location": "Wareham, United Kingdom",
+      "url": "",
+      "startDate": "2014-10",
+      "endDate": "2015-03",
+      "summary": "Gained manufacturing experience in precision component production. Designed, tested, and manufactured adjustable bookstand for Bodleian Library.",
+      "highlights": [
+        "Designed and manufactured adjustable bookstand commissioned by Bodleian Library using mechanical design principles",
+        "Gained hands-on experience with computer-aided manufacture and production line optimization",
+        "Ensured precision components were produced to specification and deadline"
+      ],
+      "keywords": ["mechanical engineering", "manufacturing", "CAD", "precision components", "design for manufacturing", "production optimization"]
+    },
+    {
+      "name": "Lumitron Lighting Ltd",
+      "position": "Product Design Intern",
+      "location": "Rickmansworth, England",
+      "url": "",
+      "startDate": "2012-05",
+      "endDate": "2013-07",
+      "summary": "Product design intern working on bespoke lighting solutions from client specification through delivery. Created marketing materials and liaised with architects and lighting engineers.",
+      "highlights": [
+        "Created bespoke light fittings from initial client specification through to site delivery",
+        "Used DIalux software to design complete lighting solutions using Lumitron range",
+        "Liaised with architects and lighting engineers to find creative solutions",
+        "Produced graphic and marketing materials including leaflets, posters, and mail-shots to generate sales leads"
+      ],
+      "keywords": ["product design", "client relations", "lighting design", "DIalux", "architectural collaboration", "graphic design", "marketing materials", "sales support"]
+    },
+    {
+      "name": "Keysworth Engineering Services Ltd",
+      "position": "Junior Technician",
+      "location": "Wareham, United Kingdom",
+      "url": "",
+      "startDate": "2010-06",
+      "endDate": "2010-09",
+      "summary": "Summer placement operating CNC lathes and milling machines, performing quality control and manual finishing of precision components.",
+      "highlights": [
+        "Operated CNC lathes and milling machines to manufacture precision components",
+        "Performed quality control checks ensuring parts met technical drawing specifications",
+        "Learned importance of consistency and gained hands-on understanding of manufacturing processes"
+      ],
+      "keywords": ["CNC machining", "manufacturing", "quality control", "precision engineering", "technical drawings"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Brunel University",
+      "url": "https://www.brunel.ac.uk",
+      "area": "Product Design",
+      "studyType": "Bachelor of Science (BSc)",
+      "startDate": "2010-09",
+      "endDate": "2014-07",
+      "score": "2:1",
+      "courses": [
+        "Design Thinking Principles",
+        "Sustainable Design",
+        "Design for Disassembly",
+        "Life Cycle Analysis (LCA)",
+        "Circular Economy"
+      ],
+      "highlights": [
+        "Partnered with EU consortium to build prototypes using flexible OLED material for elderly patient rehabilitation",
+        "Final project resulted in patent by sponsoring company and market launch"
+      ]
+    },
+    {
+      "institution": "Harvard University (edX)",
+      "url": "https://cs50.harvard.edu",
+      "area": "Computer Science",
+      "studyType": "Certificate",
+      "startDate": "2022-01",
+      "endDate": "2022-06",
+      "courses": [
+        "CS50: Introduction to Computer Science",
+        "CS50: Introduction to AI with Python"
+      ],
+      "highlights": [
+        "Completed Harvard's foundational computer science and AI courses",
+        "Gained technical understanding of algorithms, data structures, and machine learning fundamentals"
+      ]
+    },
+    {
+      "institution": "DelftX University (edX)",
+      "url": "https://www.edx.org",
+      "area": "Solar Energy",
+      "studyType": "Certificate",
+      "startDate": "2021-02",
+      "endDate": "2021-06",
+      "courses": [
+        "Photovoltaic (PV) Technology",
+        "Solar Cell Fabrication",
+        "PV System Design"
+      ],
+      "highlights": [
+        "Mastered solar energy technologies, fabrication processes, and system design",
+        "Gained comprehensive understanding of renewable energy applications"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "AI Systems Architecture",
+      "level": "Expert",
+      "keywords": ["PydanticAI", "LangChain", "RAG systems", "Claude API", "Claude Code", "voice agents", "knowledge bases", "prompt engineering", "AI system design", "multi-agent orchestration", "agentic workflows", "Hugging Face Transformers", "PII detection", "GDPR compliance"],
+      "recency": "2026"
+    },
+    {
+      "name": "AI Evaluation & Quality Assurance",
+      "level": "Expert",
+      "keywords": ["BERT score", "semantic similarity", "golden datasets", "faithfulness metrics", "context precision", "LLM-as-judge", "regression testing", "model monitoring", "AI observability", "evaluation frameworks", "production ML systems"],
+      "recency": "2026"
+    },
+    {
+      "name": "Product Strategy & Management",
+      "level": "Expert",
+      "keywords": ["product roadmapping", "go-to-market strategy", "OKRs", "continuous discovery", "feature prioritization", "product-market fit", "user stories", "acceptance criteria"],
+      "recency": "2025"
+    },
+    {
+      "name": "Operational Excellence",
+      "level": "Expert",
+      "keywords": ["process optimization", "team leadership", "change management", "strategic alignment", "stakeholder management", "cross-functional collaboration", "COO responsibilities", "service design"],
+      "recency": "2026"
+    },
+    {
+      "name": "Data Analysis & Business Intelligence",
+      "level": "Advanced",
+      "keywords": ["SQL", "Excel", "analytics frameworks", "KPI development", "data-driven decision making", "A/B testing", "Google Analytics"],
+      "recency": "2025"
+    },
+    {
+      "name": "UX Research & Design",
+      "level": "Advanced",
+      "keywords": ["usability testing", "user interviews", "customer research", "design systems", "human-centered design", "qualitative research", "quantitative research"],
+      "recency": "2023"
+    },
+    {
+      "name": "Technical Product Management",
+      "level": "Advanced",
+      "keywords": ["native mobile apps", "web platforms", "SDK development", "API integration", "technical architecture", "Agile", "JIRA", "React", "performance optimization"],
+      "recency": "2023"
+    },
+    {
+      "name": "Revenue & Monetization Strategy",
+      "level": "Advanced",
+      "keywords": ["programmatic advertising", "eCommerce monetization", "revenue optimization", "commercial strategy", "partnership development", "Criteo"],
+      "recency": "2023"
+    },
+    {
+      "name": "Systems & Integrations",
+      "level": "Advanced",
+      "keywords": ["HubSpot", "Stripe", "Contentful", "CRM integration", "marketing automation", "SaaS platforms"],
+      "recency": "2025"
+    },
+    {
+      "name": "Engineering & Design",
+      "level": "Intermediate",
+      "keywords": ["CAD", "SolidWorks", "mechanical engineering", "design for manufacturing", "prototyping", "EU standards compliance"],
+      "recency": "2015"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Innate Nutrition - Sustainable Produce Bags",
+      "description": "Founded and operated sustainable product business focused on zero-waste packaging for eco-conscious families.",
+      "highlights": [
+        "Conceptualized and launched sustainable product line with zero-waste packaging, reducing plastic waste",
+        "Established strong brand identity and cultivated robust social media presence with effective digital sales strategies",
+        "Strategically pivoted to B2B sales, securing partnerships with farmers' markets, zero-waste stores, and garden centres",
+        "Managed all business administration and financial operations for 18 months"
+      ],
+      "keywords": ["entrepreneurship", "sustainability", "circular economy", "B2B sales", "brand development", "social media marketing"],
+      "startDate": "2018-07",
+      "endDate": "2020-02",
+      "url": "",
+      "roles": ["Founder", "Director"]
+    }
+  ],
+  "stories": [
+    {
+      "id": "story-001",
+      "title": "EVI Knowledge Base - 3x Case Processing Speed",
+      "company": "SherpasDurden",
+      "date": "2025",
+      "situation": "Dutch occupational health provider faced slow case resolution due to staff needing to manually search government guidelines and internal documentation. Training new staff was time-consuming and case advice quality was inconsistent.",
+      "task": "Design and implement a searchable knowledge base system with AI agent layer to enable instant, accurate access to regulatory compliance information and internal service protocols.",
+      "action": "Architected RAG-based knowledge base combining government regulatory guidelines and internal company services. Deployed AI agent on top enabling natural language queries with citation-backed answers. Integrated with existing case management workflow to ensure seamless adoption.",
+      "result": "Achieved 2-3x faster case advice delivery, significantly improved answer quality through consistent AI-assisted guidance, reduced training time for new staff, and increased case throughput without adding headcount.",
+      "keywords": ["RAG systems", "knowledge management", "AI agent", "regulatory compliance", "operational efficiency", "case management", "training reduction", "quality improvement"],
+      "relevance_tags": ["AI systems architecture", "operational excellence", "process automation", "COO", "business transformation"],
+      "faang_dimensions": ["ambiguity", "technical_judgment"]
+    },
+    {
+      "id": "story-002",
+      "title": "EVI Intake Voice Agent - 60% Cost Reduction",
+      "company": "SherpasDurden",
+      "date": "2025",
+      "situation": "Occupational health provider required 45-minute phone questionnaires for case intake, consuming significant staff time on routine data capture instead of complex casework requiring specialist expertise.",
+      "task": "Automate intake questionnaire process to free specialist staff for high-value work while reducing operational costs and improving case throughput.",
+      "action": "Designed and deployed voice agent automating 45-minute intake calls. System captures and extracts required information through conversational AI, validates completeness, and routes complex cases to appropriate specialists. Integrated with case management system for seamless handoff.",
+      "result": "Reduced operational costs by 60% and reclaiming ~150 specialist hours per month in the current pilot phase — with the system designed to process 20,000 cases per month at full scale, enabling the client to expand capacity without proportional headcount growth.",
+      "keywords": ["voice agents", "conversational AI", "cost optimization", "process automation", "staff optimization", "throughput improvement", "case management", "workflow automation"],
+      "relevance_tags": ["AI systems architecture", "operational excellence", "cost reduction", "COO", "resource optimization", "business transformation"],
+      "faang_dimensions": ["ownership", "customer_impact"]
+    },
+    {
+      "id": "story-003",
+      "title": "Vertical Farming Quote Automation - 60% Time Savings",
+      "company": "SherpasDurden",
+      "date": "2024-2025",
+      "situation": "Vertical farming business faced back-office bottleneck processing inbound quote requests via email. Manual product lookup, pricing retrieval, and quote generation consumed significant administrative time.",
+      "task": "Automate back-office quote generation process to reduce processing time and free staff for higher-value customer interactions.",
+      "action": "Built AI agent that processes inbound quote requests via email, automatically looks up products in inventory system, retrieves current pricing, and generates accurate formatted quotes. Implemented validation layer to ensure pricing accuracy and product availability.",
+      "result": "Reduced back-office processing time by 60%, improved quote turnaround speed from hours to minutes, eliminated pricing errors, and freed staff to focus on customer relationship building and complex enquiries.",
+      "keywords": ["email automation", "AI agent", "back-office optimization", "quote generation", "pricing automation", "process efficiency", "workflow automation"],
+      "relevance_tags": ["AI systems architecture", "operational excellence", "process automation", "efficiency gains"],
+      "faang_dimensions": ["technical_judgment", "customer_impact"]
+    },
+    {
+      "id": "story-004",
+      "title": "Aireo SaaS - Zero-to-Launch GTM Strategy",
+      "company": "Panda (Correla/Aireo)",
+      "date": "2024-2025",
+      "situation": "Energy provider Correla had SaaS concept (Aireo) for heat pump installation but no product strategy, go-to-market plan, or operational systems. Needed to launch from zero to market-ready for UK renewable energy sector within tight timeline.",
+      "task": "Architect complete go-to-market strategy and operational foundation to enable successful product launch and market entry targeting heat pump installers and SMEs.",
+      "action": "Designed end-to-end user journey from property survey through specification design and compliance tracking. Established analytics framework, integrated HubSpot CRM for sales pipeline, mapped customer journey touchpoints, and led cross-functional team (UX, UI, product) through research and design iterations. Managed project timelines and stakeholder alignment.",
+      "result": "Successfully launched product to market on schedule. Client now expanding into new territories independently, demonstrating product-market fit and operational sustainability. Established scalable GTM foundation supporting growth beyond initial launch.",
+      "keywords": ["go-to-market strategy", "zero-to-launch", "SaaS", "product management", "HubSpot integration", "customer journey mapping", "analytics framework", "cross-functional leadership", "market launch", "renewable energy"],
+      "relevance_tags": ["product strategy", "operational excellence", "GTM strategy", "systems integration", "startup experience"],
+      "faang_dimensions": ["ambiguity", "influence_without_authority"]
+    },
+    {
+      "id": "story-005",
+      "title": "Programmatic Advertising - £100M Revenue + 1% Annual Growth",
+      "company": "Ocado Technology Spain",
+      "date": "2023",
+      "situation": "eCommerce platform had untapped monetization potential through advertising but lacked cohesive strategy balancing ad revenue, user experience, and stakeholder requirements. No clear roadmap or organizational structure to capture opportunity.",
+      "task": "Build new revenue stream from scratch by architecting comprehensive eCommerce monetization strategy and leading team to execute portfolio of advertising products.",
+      "action": "Realigned entire eCommerce monetization roadmap, balancing ad placement optimization, user experience preservation, programmatic advertising requirements, and diverse stakeholder priorities. Spearheaded selection and integration of Criteo advertising platform, enabling sophisticated auction-based ad capabilities. Led team of 5 Product Managers to design and launch multi-faceted advertising platform. Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions.",
+      "result": "Architected £100 million/year revenue stream for clients and drove consistent 1% annual revenue growth through Criteo platform. Established sustainable monetization function from zero, delivered consistent portfolio value aligned to wider business strategy, and created repeatable framework for advertising optimization.",
+      "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Criteo", "team leadership", "strategic partnerships", "roadmap development", "stakeholder management", "portfolio management", "business transformation", "C-suite engagement"],
+      "relevance_tags": ["revenue strategy", "operational excellence", "team leadership", "strategic alignment", "commercial strategy"],
+      "faang_dimensions": ["scale_and_systems", "ownership"]
+    },
+    {
+      "id": "story-006",
+      "title": "OKR Framework - Organizational Transformation & Team Building",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "Organization needed to transition 4 product teams to new strategic mission. Existing work was misaligned with business priorities, teams lacked clear objectives, and cross-functional collaboration was fragmented. New department needed to be built from ground up.",
+      "task": "Lead organizational change management, implement OKR framework to drive strategic alignment, steer 4 teams through transition to new mission, and build high-performing team from scratch.",
+      "action": "Introduced and implemented Objectives and Key Results (OKRs) framework, gaining buy-in from senior leadership by demonstrating how methodology would connect team work directly to key business priorities. Orchestrated major departmental reorganization pivoting teams to new mission focused on developer productivity and internal system excellence. Recruited, coached, and mentored team of product managers, fostering culture of operational excellence. Established cadence of planning, execution, and retrospectives to drive continuous improvement.",
+      "result": "Successfully transitioned 4 teams to new mission with zero attrition, achieving full OKR adoption within 2 quarters and sustaining for 5+ quarters. Hired 3 PMs and developed 4 — 1 promoted to Senior PM, 2 transitioning into PM careers for the first time. Established strategic alignment across departments with executive quarterly reviews shifting from status reporting to outcome tracking.",
+      "keywords": ["OKRs", "change management", "organizational transformation", "strategic alignment", "cross-functional collaboration", "team leadership", "business priorities", "mission transition", "recruitment", "mentoring", "coaching", "leadership buy-in"],
+      "relevance_tags": ["operational excellence", "change management", "strategic alignment", "team leadership", "COO", "team building"],
+      "faang_dimensions": ["influence_without_authority", "ownership"]
+    },
+    {
+      "id": "story-007",
+      "title": "Design System - Multi-Domain UX Enhancement",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "eCommerce platform suffered from inconsistent user experience across multiple domains and products. Lack of cohesive design system resulted in duplicated effort, slower development cycles, and fragmented customer experience.",
+      "task": "Spearhead development of unified design system to enhance user experience consistency and improve operational efficiency across product portfolio.",
+      "action": "Led cross-domain initiative developing cohesive design system covering components, patterns, and guidelines. Sold vision across multiple stakeholder groups and technical domains. Established design system governance and contribution model. Coordinated implementation across teams ensuring adoption and consistency.",
+      "result": "Achieved 70% adoption across product teams — reducing UI inconsistency bugs by 80% in implemented areas and cutting front-end component build time by 60%. Established a governance and contribution model that sustained the design system beyond the initial rollout without requiring dedicated enforcement.",
+      "keywords": ["design systems", "user experience", "operational efficiency", "cross-domain collaboration", "stakeholder management", "design leadership", "component libraries", "UX consistency"],
+      "relevance_tags": ["product strategy", "operational excellence", "stakeholder management", "systems thinking"],
+      "faang_dimensions": ["technical_judgment", "influence_without_authority"]
+    },
+    {
+      "id": "story-008",
+      "title": "Checkout Optimization - £3.50 Basket Increase",
+      "company": "Ocado Technology Spain",
+      "date": "2020-2021",
+      "situation": "eCommerce checkout process had high friction points reducing basket size and creating development bottleneck. Each checkout modification required significant engineering effort, slowing feature delivery.",
+      "task": "Design configurable checkout solution reducing development overhead while optimizing for revenue growth through improved user experience.",
+      "action": "Spearheaded development of configurable checkout system enabling business-driven modifications without engineering changes. Conducted UX research identifying friction points. Implemented A/B testing framework measuring basket size impact. Established customer research working group with UX team integrating qualitative and quantitative feedback into product decisions.",
+      "result": "Increased average basket size by £3.50+, significantly reduced checkout roadmap work and engineering dependencies, accelerated feature iteration velocity, and established repeatable customer-centric decision-making framework.",
+      "keywords": ["checkout optimization", "revenue growth", "configurable systems", "A/B testing", "UX research", "customer-centric design", "development efficiency", "basket size optimization"],
+      "relevance_tags": ["product strategy", "revenue growth", "operational efficiency", "UX research", "data-driven"],
+      "faang_dimensions": ["technical_judgment", "customer_impact"]
+    },
+    {
+      "id": "story-009",
+      "title": "Quick Commerce - 30% TAM Expansion with Risk Mitigation",
+      "company": "Ocado Technology Spain",
+      "date": "2021",
+      "situation": "eCommerce platform had limited same-day delivery capability, constraining total addressable market and competitive positioning in rapidly growing quick commerce sector. Initiative carried high stakes for core revenue stream.",
+      "task": "Develop mobile-first go-to-market strategy for same-day grocery proposition to expand addressable market while de-risking technical implementation that could impact core revenue.",
+      "action": "Crafted comprehensive mobile-first GTM strategy for same-day delivery in partnership with C-suite executives. Led end-to-end technical discovery and systems analysis to identify key dependencies and implementation pathways, crucial for mitigating risks to core revenue stream. Collaborated with engineering and UX to design new customer journey intelligently leveraging existing architecture, significantly reducing development time. Presented strategic scenarios to C-suite with data-driven business cases.",
+      "result": "Expanded Total Addressable Market (TAM) for clients by 30%, secured C-suite buy-in for new market proposition, successfully de-risked high-stakes technical initiative protecting core revenue, accelerated time-to-market through architectural reuse, and established foundation for quick commerce product line.",
+      "keywords": ["go-to-market strategy", "mobile-first", "quick commerce", "TAM expansion", "C-suite presentations", "strategic planning", "market analysis", "data-driven decision making", "risk mitigation", "technical discovery"],
+      "relevance_tags": ["product strategy", "market expansion", "strategic planning", "executive communication", "risk management"],
+      "faang_dimensions": ["ambiguity", "technical_judgment"]
+    },
+    {
+      "id": "story-010",
+      "title": "International Expansion - 25 Engineer Team Leadership",
+      "company": "Ocado Technology UK",
+      "date": "2018-2020",
+      "situation": "Company required business-critical MVP functionality to enable international expansion into new markets. Large engineering team needed coordinated leadership to deliver complex technical platform on tight timeline.",
+      "task": "Direct team of 25 engineers to deliver international expansion MVP enabling market penetration in new territories.",
+      "action": "Led distributed team of 25 engineers through MVP development. Established regular hackathons to enhance MVP validation processes and accelerate customer feedback loops. Implemented agile delivery framework ensuring coordination across multiple technical workstreams. Prioritized features based on international market requirements and business criticality.",
+      "result": "Successfully launched business-critical MVP functionality on schedule, enabled international expansion and market penetration, improved feature prioritization through customer validation, and established scalable development practices for future market entries.",
+      "keywords": ["team leadership", "international expansion", "MVP development", "25 engineer team", "hackathons", "customer validation", "agile delivery", "market penetration", "technical leadership"],
+      "relevance_tags": ["team leadership", "operational excellence", "international expansion", "technical delivery"],
+      "faang_dimensions": ["scale_and_systems", "ownership"]
+    },
+    {
+      "id": "story-011",
+      "title": "UX Research Community - Customer-First Culture",
+      "company": "Ocado Technology UK",
+      "date": "2016-2018",
+      "situation": "Organization lacked customer research capability and customer-first mindset. Product decisions were made without user validation, resulting in features that didn't meet actual customer needs.",
+      "task": "Establish UX research practice and testing community to instill customer-first culture across organization.",
+      "action": "Employed UX research best practices including usability tests, user interviews, and feedback sessions to uncover latent customer needs. Created and managed testing community from scratch recruiting real customers for ongoing research. Promoted UX thinking and validation practices across product teams. Led workshops and discovery sessions internationally (UK and Poland) using techniques like Crazy 8s and Google's HEART framework. Provided actionable insights to business stakeholders demonstrating value of customer research.",
+      "result": "Established customer-first mindset across organization, created sustainable testing community providing ongoing customer insights, improved product-market fit through validated learning, influenced culture shift toward customer-centric decision-making, and secured budget for external testing to support international expansion.",
+      "keywords": ["UX research", "usability testing", "customer insights", "culture building", "user interviews", "testing community", "customer-first mindset", "organizational change", "international collaboration", "HEART framework", "Crazy 8s"],
+      "relevance_tags": ["UX research", "culture building", "operational excellence", "customer-centric", "change management"],
+      "faang_dimensions": ["influence_without_authority", "ambiguity"]
+    },
+    {
+      "id": "story-012",
+      "title": "Mobile SDK Strategy - Native Platform Foundation",
+      "company": "Ocado Technology Spain",
+      "date": "2020-2021",
+      "situation": "eCommerce platform lacked cohesive mobile strategy with fragmented native app development approach. No SDK framework to enable consistent feature delivery across iOS and Android platforms.",
+      "task": "Develop SDK strategy and streamlined release process to accelerate native mobile feature delivery.",
+      "action": "Directed delivery of multiple native mobile features including deep links integration and platform-specific optimizations. Architected SDK strategy enabling consistent cross-platform development. Implemented streamlined release process reducing deployment friction and accelerating time-to-market for mobile features.",
+      "result": "Established sustainable native mobile development foundation, accelerated feature delivery velocity, improved cross-platform consistency, and enabled product teams to independently deliver mobile features without platform team dependencies.",
+      "keywords": ["SDK strategy", "native mobile apps", "iOS", "Android", "deep links", "release process", "mobile platform", "cross-platform development"],
+      "relevance_tags": ["technical product management", "mobile strategy", "platform development", "operational efficiency"],
+      "faang_dimensions": ["technical_judgment", "scale_and_systems"]
+    },
+    {
+      "id": "story-013",
+      "title": "React Migration - 26% Page Load Improvement",
+      "company": "Ocado Technology UK",
+      "date": "2019-2020",
+      "situation": "eCommerce shopping experience suffered from slow page load times impacting user experience and conversion. Legacy front-end framework lacked modern performance optimizations and development velocity was hampered by outdated technology stack.",
+      "task": "Lead front-end framework migration to React to improve performance, enhance user experience, and modernize development capabilities.",
+      "action": "Led comprehensive front-end framework migration from legacy system to React. Built and communicated product roadmap to teams, senior management, and stakeholders ensuring alignment. Created effective analytics framework to measure performance impact and track improvements. Coordinated engineering teams through migration ensuring minimal disruption to ongoing feature delivery.",
+      "result": "Achieved average 26% improvement to page load time for 50th percentile of users, significantly enhanced user experience and conversion potential, modernized front-end technology stack enabling faster feature development, and established analytics framework for ongoing performance monitoring.",
+      "keywords": ["React", "front-end migration", "performance optimization", "page load improvement", "26% performance gain", "product roadmap", "analytics", "stakeholder communication", "technical product management", "framework migration"],
+      "relevance_tags": ["technical product management", "performance optimization", "product strategy", "stakeholder management", "data-driven"],
+      "faang_dimensions": ["technical_judgment", "scale_and_systems"]
+    },
+    {
+      "id": "story-014",
+      "title": "Franchise Business Model - Platform Enablement",
+      "company": "Ocado Technology Spain",
+      "date": "2020-2021",
+      "situation": "Ocado Smart Platform (OSP) needed to support franchise business model to expand market reach, but existing login and onboarding flow was designed for single-tenant operation and couldn't accommodate multi-franchise architecture.",
+      "task": "Design and implement login and onboarding flow enabling franchise business model on OSP Platform, unlocking new revenue stream and market expansion opportunity.",
+      "action": "Led development of new login and onboarding flow supporting multi-franchise architecture. Worked with engineering teams to architect technical solution enabling franchise differentiation while maintaining platform consistency. Designed user experience balancing franchise brand identity with platform standards. Coordinated with business stakeholders to define franchise onboarding requirements and success criteria.",
+      "result": "Successfully enabled Ocado's franchise business model on OSP Platform, with ICA Sweden — Scandinavia's leading grocery retailer — onboarding approximately 200 franchise stores. Established the multi-tenant authentication architecture that supported further franchise client onboarding beyond the initial deployment.",
+      "keywords": ["franchise business model", "platform architecture", "login flow", "onboarding", "multi-tenant", "business model innovation", "revenue stream", "market expansion", "OSP Platform"],
+      "relevance_tags": ["product strategy", "business model innovation", "technical product management", "revenue growth", "strategic alignment"],
+      "faang_dimensions": ["technical_judgment", "ownership"]
+    },
+    {
+      "id": "story-015",
+      "title": "Multi-Agent Systems - GDPR Compliance Research Acceleration",
+      "company": "SherpasDurden",
+      "date": "2024-2025",
+      "situation": "Complex research and implementation tasks (e.g., GDPR and EU AI Act compliance) required week-long manual research, synthesis, and client presentation preparation. Single-agent AI workflows couldn't handle multi-step reasoning, context management, and specialist output requirements, limiting delivery speed and quality for client projects.",
+      "task": "Architect reusable multi-agent system framework enabling complex research-to-delivery workflows with specialist agents, confined contexts, and orchestrated handoffs to dramatically accelerate client project delivery while maintaining quality.",
+      "action": "Built repeatable agentic team architecture using Claude Code subagents with specialist roles and tools. Designed research → implementation → presentation workflow with dedicated agents for: deep research (source crawling, synthesis), implementation planning (translating findings to actionable steps), and presentation generation (using Claude skills for formatted outputs). Implemented context management strategy confining each agent's scope to specialist tasks, reducing error rates through role-specific validation. Created orchestration layer enabling seamless agent handoffs and output integration. Evolved architecture from Custom GPTs → Make → N8N → Claude Code subagents to optimize performance and reusability.",
+      "result": "Reduced GDPR and EU AI Act compliance research from 1 week to 1 hour, enabling rapid client guidance delivery. Achieved 60-70% speed increase and 50% quality improvement across complex workflows through specialist agent architecture. Delivered client-ready outputs at 60-80% completion requiring minimal human refinement. Applied framework across 3-4 client projects as internal capability, enabling SherpasDurden to take on more projects and deliver faster. Open-sourced the reusable multi-agent framework as AI Workflow Starter (github.com/Jackrich78/project-starter), providing production patterns for Claude Code agentic orchestration.",
+      "keywords": ["multi-agent systems", "Claude Code", "agentic workflows", "AI orchestration", "context management", "specialist agents", "GDPR compliance", "EU AI Act", "research automation", "implementation planning", "RAG", "LLM orchestration", "production AI systems", "AI product management", "agent architecture"],
+      "relevance_tags": ["AI systems architecture", "AI product management", "multi-agent orchestration", "operational excellence", "client delivery", "research automation"],
+      "faang_dimensions": ["technical_judgment", "ownership"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["invent_and_simplify", "deliver_results", "ownership", "think_big"],
+          "notes": "Invent & Simplify is primary — built a reusable agentic architecture that replaced a week of manual work with one hour of automated output. Emphasise 'I built', 'I designed the orchestration', 'I evolved the architecture'. Think Big: framed as a reusable framework, not a one-off solution."
+        },
+        "meta": {
+          "notes": "Lead with the dramatic outcome: 1 week → 1 hour. Frame the evolution of architectures (Custom GPTs → N8N → Claude Code subagents) as evidence of moving fast and iterating. Meta values execution speed and measurable impact — this story has both."
+        },
+        "google": {
+          "notes": "Highlight the technical judgment in architecture evolution — each iteration had a rationale (performance, reusability, context management). Google values systematic problem-solving and cross-functional thinking. The human-in-the-loop design shows responsible AI judgment."
+        }
+      }
+    },
+    {
+      "id": "story-016",
+      "title": "AI Evaluation Framework - Production-Ready RAG System",
+      "company": "SherpasDurden (EVI Client)",
+      "date": "2025",
+      "situation": "EVI's occupational health RAG agent built on company data and government guidelines lacked evaluation framework, creating 'flying blind' risk for production deployment. Without systematic quality measurement, regression risks, hallucination detection, and GDPR compliance validation threatened agent reliability and client trust in production environment.",
+      "task": "Design and implement production-ready evaluation framework ensuring RAG agent meets 95% faithfulness threshold while preventing regressions, PII leakage, and compliance violations through systematic testing and monitoring.",
+      "action": "Architected a multi-dimensional evaluation pipeline for a production RAG agent in a regulated healthcare context. Structured a golden dataset across four question buckets — factual lookups, policy and eligibility nuances, multi-document synthesis, and unsupported edge cases — to test distinct failure modes rather than aggregate performance. Layered evaluation across three stages: retrieval (chunk hit rate — whether the right evidence was surfaced), generation (faithfulness and groundedness — whether the answer stayed within retrieved evidence), and safety (graceful refusal and boundary handling for out-of-scope queries). Set risk-tiered release gates tracking topic-slice performance and critical error rate, not just averages, because a system can score well overall and still fail on the cases that matter most. Calibrated thresholds over time with real production queries, targeting 85-90% per category to reflect the genuine difficulty of consistent performance across question types.",
+      "result": "Reduced regression risk through systematic golden dataset testing before each model/prompt change, preventing quality degradation. Achieved consistent 85-90% performance per evaluation category — retrieval, generation, and safety — with client reporting very high satisfaction with response quality. Prevented PII leakage and ensured GDPR compliance through automated guardrails and pre-processing validation. Established observability framework tracking live agent performance, costs, and quality metrics. Enabled confident production deployment with measurable quality guarantees, ongoing monitoring, and regression prevention.",
+      "keywords": ["AI evaluation", "RAG systems", "BERT score", "semantic similarity", "golden dataset", "faithfulness metrics", "context precision", "LLM-as-judge", "Hugging Face Transformers", "production ML", "PII detection", "GDPR compliance", "observability", "regression testing", "AI quality assurance", "model monitoring", "AI product management"],
+      "relevance_tags": ["AI product management", "ML evaluation", "production AI systems", "AI safety", "quality assurance", "compliance", "AI systems architecture"],
+      "faang_dimensions": ["technical_judgment", "ownership"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["ownership", "deliver_results", "invent_and_simplify", "customer_obsession"],
+          "notes": "Emphasise 'I architected', 'I set the thresholds', 'I caught the failure cases'. Frame the multi-stage approach as Invent & Simplify — a rigorous system that others in the organisation could adopt. Customer Obsession: built for a regulated healthcare client where failure = wrong advice to vulnerable people."
+        },
+        "meta": {
+          "notes": "Lead with the business outcome: prevented regression risk, enabled safe production deployment, maintained client satisfaction. Frame the 85-90% thresholds as practical, production-grade — not perfectionist. Show speed: evaluation system was operational before client go-live."
+        },
+        "google": {
+          "notes": "Highlight the systematic, evidence-based approach: golden datasets, topic-slice analysis, risk-tiered gates. Google values rigour in quality systems. Emphasise that this wasn't one number but a calibrated multi-dimensional framework — shows depth of thinking."
+        }
+      }
+    },
+    {
+      "id": "story-017",
+      "title": "Aireo Launch — Testing Gate Failure and Rapid Recovery",
+      "company": "Panda (Correla/Aireo)",
+      "date": "2025",
+      "situation": "With the product launch anchored to a conference appearance, the client pushed to release with full scope despite incomplete testing. Core functionality was working, but the product had not been through a full polish cycle.",
+      "task": "Accept the decision and make it work — get core functionality solid on core devices by the deadline, and have a rapid-recovery plan ready to execute the moment anything surfaced.",
+      "action": "Formally escalated the risk to the client and proposed cutting scope to create more testing headroom. They heard it, considered it, and decided to proceed with full scope anyway. I launched as planned. The happy path held, but visual and interaction bugs appeared across devices in the first days — nothing breaking core journeys, but below the quality bar we wanted at launch. I assembled a triage team immediately: two engineers and a UX designer. The team ran structured end-to-end testing across device types to surface issues fast; I triaged and sequenced resolution from highest user impact down. I owned the triage calls and handled progress communication directly so the team could stay heads-down. I also used the moment to have a real conversation with the client about process — got their buy-in to invest in better testing coverage of core journeys going forward. Implemented a code freeze three days before any similar launch to create space for testing and polish, and formalised what sign-off looks like if a client wants to override it.",
+      "result": "All critical issues resolved within two days. The process changes stuck — the code freeze and formalised override sign-off are now standard in every delivery contract. The client saw the recovery and engaged constructively on the process improvement rather than defensively. Retrospective: my escalation had proposed de-scoping, but I could have made the risk more vivid earlier — showing concretely what 'launch with device bugs at a flagship conference' would look like in practice. A more graphic framing might have changed the decision.",
+      "keywords": ["launch management", "quality assurance", "testing gates", "client management", "rapid recovery", "triage", "issue prioritisation", "delivery ownership", "process improvement", "stakeholder management"],
+      "relevance_tags": ["delivery ownership", "process improvement", "client management", "operational excellence", "testing discipline"],
+      "faang_dimensions": ["failure_and_recovery", "ownership"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["ownership", "deliver_results", "learn_and_be_curious"],
+          "notes": "Emphasise 'I' ownership throughout — I escalated, I assembled the team, I ran the sessions. Show the process change as systematic learning, not blame deflection."
+        },
+        "meta": {
+          "notes": "Lead with recovery speed and decisiveness. Meta values execution without waiting for permission. Show you moved fast to fix it."
+        },
+        "google": {
+          "notes": "Highlight the structured triage process — prioritisation by user impact, device coverage — as evidence of systematic, rigorous problem-solving."
+        }
+      }
+    },
+    {
+      "id": "story-018",
+      "title": "French Client Checkout — Holding Platform Integrity Under Client Pressure",
+      "company": "Ocado Technology Spain",
+      "date": "2021",
+      "situation": "A major French grocery partner operating on the shared eCommerce platform wanted bespoke saved-payment-card behaviour embedded in the shared codebase to address a documented French user preference: significantly lower comfort with storing card details compared to UK or US users. The proposed implementation required client-specific conditional logic in shared checkout infrastructure serving multiple international grocery clients.",
+      "task": "Protect platform architecture from a precedent that would embed client-specific logic into shared infrastructure — creating years of downstream technical debt — while genuinely solving the French user experience requirement rather than simply blocking the request.",
+      "action": "I pushed back on two things. First, the implementation. The client wanted client-specific conditional logic embedded in shared checkout infrastructure that serves ten or more international clients. Once you do that for one client, you own that code forever, and you do it again for every future client with a local market quirk. Second, the UX case. Our own data showed 30% of French users wanted to save their card. The proposal defaulted to hiding that option and ignored the third of users who did want to store their details. Rather than block it, I worked with our UX designer and tech lead to design three alternative approaches. All three addressed the French user preference through configurable platform behaviour rather than bespoke code, and put the decision in the user's hands rather than a preset default. When the conversation wasn't moving over email, I asked for an in-person session. We came in with designs already prepared and changed the question. Not whether we could do it. Which of the three options worked for them.",
+      "result": "The client accepted that our solution met their requirements and delivered a UX we all felt was optimal — and it incurred minimal tech debt. Platform architecture stayed intact and the precedent held for future client requests. Retrospective learning: bringing the client's UX team into the design process earlier — co-creating options rather than arriving with solutions — would have reduced friction and reached the same outcome faster.",
+      "keywords": ["stakeholder management", "platform architecture", "client negotiation", "technical trade-offs", "UX design", "in-person alignment", "conflict resolution", "design-led problem solving", "product strategy", "multi-tenant platform"],
+      "relevance_tags": ["conflict resolution", "platform integrity", "stakeholder management", "technical judgment", "client management"],
+      "faang_dimensions": ["conflict_disagree_and_commit", "technical_judgment", "influence_without_authority"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["have_backbone_disagree_and_commit", "customer_obsession", "ownership"],
+          "notes": "Maps directly to 'Have Backbone; Disagree and Commit'. Emphasise: I held a position, backed it with evidence (designs, data on platform debt), client committed. Use 'I' throughout — I proposed, I requested, I walked through."
+        },
+        "meta": {
+          "notes": "Frame around speed to resolution: didn't let debate drag, converted to design session, reached decision efficiently. Meta values directness and execution speed."
+        },
+        "google": {
+          "notes": "Highlight cross-functional collaboration (UX designer) and evidence-based persuasion over positional argument. Google values collaborative problem-solving."
+        }
+      }
+    }
+  ],
+  "interests": [
+    {
+      "name": "Sustainability & Regenerative Systems",
+      "keywords": ["circular economy", "lifecycle thinking", "regenerative agriculture", "climate action"]
+    },
+    {
+      "name": "Fitness & Consistency",
+      "keywords": ["weightlifting", "progressive overload", "healthy habits", "discipline"]
+    },
+    {
+      "name": "Outdoor Activities",
+      "keywords": ["hiking", "surfing", "nature exploration"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "English",
+      "fluency": "Native speaker"
+    },
+    {
+      "language": "Spanish",
+      "fluency": "Conversational"
+    }
+  ]
+}

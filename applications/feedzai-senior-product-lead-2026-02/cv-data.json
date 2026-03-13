@@ -1,0 +1,229 @@
+{
+  "name": "JACK RICH",
+  "title": "SENIOR AI PRODUCT LEADER",
+  "contact": {
+    "address": "08015 Barcelona, Spain",
+    "phone": "+34 623 101 789",
+    "email": "jackrich78@gmail.com",
+    "linkedin": "uk.linkedin.com/in/jackrich7"
+  },
+
+  "aboutMe": "A senior product leader specialising in AI-driven platform strategy and production agentic AI systems. Experienced in leading product teams across complex enterprise B2B platforms, with a track record of building and scaling products that drive measurable business outcomes. Architected a £100M/year revenue stream through data-driven product development at a global technology platform. Now co-founding an AI consultancy that designs and deploys production-grade autonomous agent systems for B2B clients, combining deep technical understanding of AI architectures with strategic product leadership.",
+
+  "coreSkills": [
+    "Architecting and deploying production agentic AI systems, including multi-agent orchestration, tool integration, and AI observability frameworks.",
+    "Leading and scaling product teams, coaching Product Managers and driving strategic alignment through OKRs and data-informed decision-making.",
+    "Defining platform product strategy for enterprise B2B SaaS, balancing scalability, multi-tenant requirements, and cross-functional priorities.",
+    "Driving data-driven product decisions through rigorous analytics, KPIs, and continuous experimentation to maximise business impact.",
+    "Managing complex stakeholder landscapes across C-suite, engineering, data science, and international enterprise clients.",
+    "Championing responsible AI practices, including governance frameworks, explainability, bias mitigation, and regulatory compliance."
+  ],
+
+  "additionalSkills": [
+    "Agentic AI Architecture",
+    "Machine Learning Products",
+    "Real-time Decisioning Systems",
+    "Responsible AI & Governance",
+    "Risk Management",
+    "OKRs",
+    "Continuous Discovery",
+    "SQL"
+  ],
+
+  "experience": [
+    {
+      "company": "sherpas durden",
+      "location": "remote",
+      "dateFrom": "2024",
+      "dateTo": "present",
+      "roles": [
+        {
+          "title": "product & ops director, co-founder",
+          "dateFrom": "2024",
+          "dateTo": "present",
+          "bullets": [
+            "Co-founded an AI strategic consultancy, architecting production agentic AI systems and multi-agent workflows for B2B clients transforming their operations through autonomous AI.",
+            "Designed end-to-end AI agent architectures including orchestration patterns, tool integration, guardrails, and observability frameworks, bridging the gap between experimental AI and reliable, production-grade autonomous systems.",
+            "Led product and technical strategy for client engagements, translating complex AI capabilities into scalable, measurable solutions that reduced manual workload and created lasting operational advantage."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "panda (for correla energy)",
+      "location": "remote",
+      "dateFrom": "2024",
+      "dateTo": "june 2025",
+      "roles": [
+        {
+          "title": "product consultant",
+          "dateFrom": "2024",
+          "dateTo": "june 2025",
+          "bullets": [
+            "Engaged to take a new SaaS product from concept to market launch, defining the product strategy, operational systems, and data-driven go-to-market approach for the UK renewable energy sector.",
+            "Established analytics frameworks and KPIs to drive iterative product development and evidence-based strategic decision-making across cross-functional teams."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "ocado technology spain",
+      "location": "barcelona, spain",
+      "dateFrom": "2020",
+      "dateTo": "october 2023",
+      "roles": [
+        {
+          "title": "group product manager - programmatic advertising",
+          "dateFrom": "2023",
+          "dateTo": "october 2023",
+          "bullets": [
+            "Led a cross-functional team of 5 Product Managers to architect and scale a data-driven advertising platform, transforming an untapped channel into a £100M/year revenue stream through real-time, auction-based decisioning systems.",
+            "Drove platform integration strategy across multiple technology partners, optimising decisioning logic and stakeholder alignment across a portfolio of multinational enterprise clients.",
+            "Established performance frameworks and KPIs to measure platform impact, enabling evidence-based prioritisation and continuous optimisation of the product portfolio."
+          ]
+        },
+        {
+          "title": "group product manager - web and mobile platforms",
+          "dateFrom": "2021",
+          "dateTo": "january 2023",
+          "bullets": [
+            "Orchestrated a major organisational transformation, steering 4 engineering teams through a strategic pivot to a new mission focused on platform excellence, developer productivity, and system resilience.",
+            "Championed and implemented the OKR framework to drive strategic alignment across product, engineering, and leadership, connecting team-level objectives directly to business-critical priorities.",
+            "Recruited, coached, and mentored a team of product managers, fostering a culture of operational excellence, continuous improvement, and data-informed decision-making."
+          ]
+        },
+        {
+          "title": "senior product manager - quick commerce",
+          "dateFrom": "2021",
+          "dateTo": "august 2021",
+          "bullets": [
+            "Co-developed a go-to-market strategy with C-suite executives for a new real-time commerce proposition, projected to expand the Total Addressable Market for clients by 30%.",
+            "Led end-to-end technical risk assessment and systems analysis to de-risk a high-stakes initiative, identifying critical dependencies and protecting the company's core revenue stream.",
+            "Designed a customer experience leveraging existing platform architecture, accelerating time-to-market and significantly reducing development risk."
+          ]
+        },
+        {
+          "title": "mobile product manager - native ecommerce apps",
+          "dateFrom": "2020",
+          "dateTo": "july 2021",
+          "bullets": [
+            "Directed the delivery of multiple native mobile features, including deep links, an SDK strategy, and an automated release process to scale the platform across international markets.",
+            "Led a configurable checkout solution that reduced roadmap complexity and increased basket size by over £3.50, demonstrating measurable impact through data-driven product decisions.",
+            "Founded and chaired a customer research working group in collaboration with UX, integrating qualitative and quantitative insights into product development to ensure customer-centric decision-making."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "ocado technology uk",
+      "location": "hatfield united kingdom",
+      "dateFrom": "2016",
+      "dateTo": "february 2020",
+      "roles": [
+        {
+          "title": "web product manager - ecommerce",
+          "dateFrom": "2018",
+          "dateTo": "february 2020",
+          "bullets": [
+            "Directed a team of 25 engineers to launch business-critical MVP functionality for the Ocado Smart Platform (OSP), enabling international expansion and market penetration across multiple enterprise clients.",
+            "Enhanced validation processes through hackathons and rapid experimentation, accelerating customer feedback loops and improving feature prioritisation through data-driven insights."
+          ]
+        },
+        {
+          "title": "user experience researcher",
+          "dateFrom": "2016",
+          "dateTo": "march 2018",
+          "bullets": [
+            "Established a company-wide user testing culture from scratch, designing research strategies and acquiring budgets to validate product decisions through rigorous qualitative and quantitative studies.",
+            "Planned and facilitated cross-functional discovery workshops across UK and international teams, using structured frameworks to uncover latent user needs and translate them into actionable product insights."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "birds eye",
+      "location": "surrey, united kingdom",
+      "dateFrom": "2015",
+      "dateTo": "september 2016",
+      "roles": [
+        {
+          "title": "fmcg - business analyst",
+          "dateFrom": null,
+          "dateTo": null,
+          "bullets": [
+            "Developed and maintained key performance indicators (KPIs) to monitor business performance, demonstrating strong analytical skills in measuring, interpreting, and acting upon data to drive continuous improvement."
+          ]
+        }
+      ]
+    },
+    {
+      "company": "telsonic uk",
+      "location": "poole, united kingdom",
+      "dateFrom": "2015",
+      "dateTo": "september 2016",
+      "roles": [
+        {
+          "title": "bespoke manufacturing - design engineer",
+          "dateFrom": null,
+          "dateTo": null,
+          "bullets": [
+            "Engineered custom ultrasonic welding machines for automotive, medical, and food packaging industries, adhering to stringent EU standards while balancing user experience and economic viability."
+          ]
+        }
+      ]
+    }
+  ],
+
+  "professionalDevelopment": [
+    {
+      "title": "Solar Energy Course",
+      "institution": "edX/DelftX University",
+      "dateFrom": null,
+      "dateTo": "february 2021",
+      "bullets": [
+        "Engaged in an in-depth solar energy course, mastering photovoltaic (PV) technology, solar cell fabrication, and PV system design. Acquired a comprehensive understanding of various solar cell technologies, their benefits, limitations, and the skills to devise complete solar systems tailored to specific applications."
+      ]
+    },
+    {
+      "title": "Sustainable Produce Bags - Founder and Director",
+      "institution": "Innate Nutrition",
+      "dateFrom": "july 2018",
+      "dateTo": "february 2020",
+      "bullets": [
+        "Conceptualised and launched a sustainable product line with zero-waste packaging, addressing the needs of eco-conscious families, to significantly reduce plastic waste.",
+        "Established a strong brand identity, cultivated a robust social media presence, and executed effective digital sales strategies, enhancing market visibility and consumer engagement.",
+        "Strategically pivoted to B2B sales, securing partnerships with farmers\u2019 markets, zero-waste stores, and garden centres, thereby broadening market reach and reinforcing brand presence in key sectors.",
+        "Oversaw all aspects of business administration and financial management for 18 months, concluding the venture with a wealth of experience in sustainable entrepreneurship and valuable business insights."
+      ]
+    }
+  ],
+
+  "education": [
+    {
+      "title": "2:1 BSc Product Design",
+      "institution": "Brunel University, London, United Kingdom",
+      "dateFrom": null,
+      "dateTo": "july 2014",
+      "bullets": [
+        "I learnt and applied design thinking principles throughout my degree. I partnered with an EU consortium to build a number of protoypes using a flexible OLED material to help rehabilitate elderly patients. This resulted in it being patented by my sponsoring company and taken to market.",
+        "Completed a module in sustainable design, which covered topics such as design for disassembly, life cycle analysis (LCA), and the circular economy."
+      ]
+    },
+    {
+      "title": "Foundations of Engineering",
+      "institution": null,
+      "dateFrom": null,
+      "dateTo": "july 2010",
+      "bullets": [
+        "Gained a strong foundation in engineering principles, including engineering mathematics, physics, mechanics, and materials science."
+      ]
+    },
+    {
+      "title": "Maths, Physics, Product Design",
+      "institution": "A Levels Poole, United Kingdom",
+      "dateFrom": null,
+      "dateTo": "june 2009",
+      "bullets": []
+    }
+  ]
+}

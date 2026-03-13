@@ -23,6 +23,7 @@ Thumbs.db
 
 # Dependencies (stack-agnostic)
 node_modules/
+cv-generator/node_modules/
 __pycache__/
 *.pyc
 venv/

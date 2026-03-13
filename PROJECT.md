@@ -1,81 +1,83 @@
 ---
-updated: 2026-03-06T18:00:00Z
-version: 1.0.0
+updated: 2026-03-13T00:00:00Z
+version: 0.2.0
 status: Active
 ---
 
-# Project Starter — Project Plan
+# jacks-outreach — Project Plan
 
 ## Vision
 
-<!-- CUSTOMIZE: Replace with your project's vision statement -->
-A lean, observable, reusable starter template for AI agent orchestration. Fork and customize for any project.
+AI-orchestrated outreach hub. Primary use: job search pipeline (FEAT-000) — JD intake, company research,
+strategy gating, CV generation, and application tracking. Secondary: BD and partnership outreach (future).
 
 ## Current State
 
-**Version:** 1.0.0
-**Phase:** Ready to use
+**Version:** 0.2.0
+**Phase:** Structure complete — pipeline commands to build
 
-<!-- CUSTOMIZE: Track your active features here -->
 ### Active Features
-- (Add your features as you build them)
+- **FEAT-000: Job Application Pipeline** — Phase 1 complete (base assets, structure, worked example)
+  - Phase 2: `/apply` and `/prep` commands (next `/build` session)
+  - Spec: `docs/features/FEAT-000_job-application-pipeline/working/recruitment-agent-design.md`
 
-### Capabilities
-- 12 specialized agents (including TDD subagents, QA reviewer, research, planning)
-- 13 workflow commands (explore, blueprint, build, qa, commit, etc.)
-- Skills system for learned patterns
-- Observability (SQLite + JSON logs)
-- Security hooks
-- SAST integration (Semgrep) with graceful degradation
+### Capabilities (Live)
+- Data files: `data/professional-profile.json` (18 STAR stories), `data/cv-data.base.json`
+- CV generator: `cv-generator/generate-cv.js` (Node.js DOCX, npm install required once)
+- Application tracker: `applications/applications.json` + Feedzai worked example
+- Brand identity: `content/` (voice, archetypes, audiences, pillars, lexicon)
+- Pipeline templates: `templates/` (9 blank templates for all pipeline stages)
+- Outreach placeholder: `outreach/README.md` (BD/partnerships/speaking — future FEAT)
 
 ## Roadmap
 
-<!-- CUSTOMIZE: Define your project milestones -->
-- [ ] Set up project (fork, configure, run `/prime`)
-- [ ] Define first feature (`/explore [topic]`)
-- [ ] Create implementation plan (`/blueprint FEAT-001`)
-- [ ] Build with TDD (`/build FEAT-001`)
+### FEAT-000: Job Application Pipeline
+- [x] Base assets finalised (`cv-data.base.json`, `professional-profile.json`)
+- [x] Runtime structure set up (`data/`, `cv-generator/`, `applications/`, `content/`, `templates/`)
+- [x] Worked example committed (`applications/feedzai-senior-product-lead-2026-02/`)
+- [ ] `/apply` command — 5-stage pipeline orchestrator (JD → research → strategy gate → CV → track)
+- [ ] `/prep` command — day-before interview brief generator (`/prep [slug] --stage [type]`)
+- [ ] Recruitment agent suite:
+  - [ ] JD Fit Evaluator (0–100 fit score)
+  - [ ] Resume & LinkedIn Optimizer (ATS keyword matching)
+  - [ ] Interview Drill Sergeant (simulation + coaching)
+  - [ ] Outreach & Networking Coach (LinkedIn DM + cold email)
+  - [ ] Offer & Negotiation Advisor
 
-## Architecture Overview
+### Future
+- [ ] FEAT-001: BD / Partnership Outreach — structure and workflow for non-job outreach campaigns
+
+## Key Files
+
+| File | Role |
+|------|------|
+| `CLAUDE.md` | Full project context: Jack's identity, pipeline spec, voice rules, STAR table |
+| `data/professional-profile.json` | Master KB — 18 STAR stories. **READ-ONLY** |
+| `data/cv-data.base.json` | Base CV template. **READ-ONLY** — always copy per application |
+| `cv-generator/generate-cv.js` | DOCX generator — invoke from project root |
+| `applications/applications.json` | Application tracker — source of truth |
+| `applications/feedzai-*/` | Worked example (reference for quality bar) |
+| `content/brand-voice-v3.md` | Voice rules — load JIT for writing tasks |
+| `templates/` | 9 blank pipeline templates |
+| `docs/features/FEAT-000_.../working/recruitment-agent-design.md` | Spec for `/apply` + `/prep` |
+
+## Architecture
 
 ```
-User → /command → Agent(s) → Skills → Documentation
-                     ↓                    ↓
-              Hooks (security, logging)   QA Review (SAST + LLM + semantic validation)
-                     ↓                    ↓
-              SQLite + JSON logs     docs/qa/ reports
+/apply (coming) → Stage 1: JD Parse → Stage 2: Research (WebSearch, main thread)
+               → Stage 3: Strategy Brief [REVIEW GATE] → Stage 4: CV Generation
+               → Stage 5: Log + Optional Outputs
+
+/prep  (coming) → Load candidacy-brief.md + professional-profile.json
+               → Generate interview-brief-[stage]-[date].md
 ```
-
-### Core Components
-- **Agents** (12): researcher, challenger, first-principles-thinker, specialist-creator, prompt-specialist, n8n-specialist, tech-product-lead, librarian, qa-reviewer, tdd-test-writer, tdd-implementer, tdd-refactorer
-- **Commands** (12): explore, blueprint, build, qa, commit, handover, prime, retro, logs, create-specialist, update-docs, debug
-- **Skills**: Extensible — add skills via `/retro` or manually in `.claude/skills/`
-- **Hooks** (5): pre_tool_use (security), post_tool_use (logging), pre_compact (state), stop (suggestions), send_event (observability)
-
-### CI/CD Structure
-
-**Monorepo Pattern:**
-- `.github/tests/` - Scaffold validation (isolated deps)
-- `test/` - Project tests (your code)
-- `stacks/[platform]/` - Self-contained with own tests
-
-**Extending CI:**
-- Edit `.github/workflows/validate.yml` (marked CUSTOMIZATION points)
-- Use `ci-validation` skill before pushing
-- See `.github/workflows/README.md` for guide
 
 ## Key Decisions
 
-<!-- CUSTOMIZE: Document your architectural decisions here -->
 | Decision | Choice | Rationale |
 |----------|--------|-----------|
-| Context strategy | Dual files (CLAUDE.md + PROJECT.md) | Startup vs. deep context |
-| Observability | SQLite + JSON | Structured queries + human readable |
-| Feature docs | 3 files (README, prd, plan) | Minimal overhead |
-
-## Documentation
-
-- `docs/features/` - Per-feature documentation
-- `docs/system/` - Architecture, connections, getting started
-- `.claude/skills/` - Learned patterns
-- `spikes/` - Temporary experimental code (deleted after learnings extracted)
+| Research in main thread | WebSearch in main thread, not sub-agents | Sub-agents have WebSearch auto-denied |
+| Strategy gate | Hard stop at Stage 3 | No CV or outreach until Jack approves narrative |
+| Base CV read-only | Never edit cv-data.base.json | Always copy → slug/cv-data.json to tailor |
+| Application slug | `[company]-[role]-[YYYY-MM]` | Sortable, unambiguous, consistent |
+| Outreach scope | Placeholder only for now | Jobs pipeline is priority; BD is future FEAT |
