@@ -51,7 +51,7 @@ strategy gating, CV generation, and application tracking. Secondary: BD and part
 
 | File | Role |
 |------|------|
-| `CLAUDE.md` | Full project context: Jack's identity, pipeline spec, voice rules, STAR table |
+| `CLAUDE.md` | Startup hub: Jack's identity, key conventions, brand voice rules, session context table |
 | `data/professional-profile.json` | Master KB — 18 STAR stories. **READ-ONLY** |
 | `data/cv-data.base.json` | Base CV template. **READ-ONLY** — always copy per application |
 | `cv-generator/generate-cv.js` | DOCX generator — invoke from project root |

@@ -289,7 +289,7 @@ Not all FAANG roles are equal probability. Optimise toward:
 
 ## Gap Analysis: What's Missing From Jack's Story Bank
 
-The 16 STAR stories in `professional-profile.json` are tagged by general theme (AI systems architecture, operational excellence, etc.) but **not** by FAANG hiring dimensions or company rubrics. This is the most important gap to close.
+The 18 STAR stories in `professional-profile.json` are tagged by general theme (AI systems architecture, operational excellence, etc.) but **not** by FAANG hiring dimensions or company rubrics. This is the most important gap to close.
 
 ### Missing FAANG Dimension Tags
 
@@ -301,16 +301,18 @@ Stories need tagging against these universal hiring dimensions:
 | **Technical Judgment** | Made system-level decisions with rigour | story-015, story-016, story-012 |
 | **Ambiguity** | Defined the problem when it wasn't clear | story-001, story-009, story-004 |
 | **Customer Impact** | Measurable user/customer outcome | story-008, story-002, story-003 |
-| **Conflict/Disagree & Commit** | Held a position under pressure, or changed course gracefully | *Gap — no story currently covers this* |
-| **Failure & Recovery** | Learned from something that went wrong | *Gap — no story currently covers this* |
+| **Conflict/Disagree & Commit** | Held a position under pressure, or changed course gracefully | story-018 |
+| **Failure & Recovery** | Learned from something that went wrong | story-017 |
 | **Influence Without Authority** | Moved people or decisions without direct control | story-006, story-007, story-013 |
 | **Scale & Systems** | Operated at significant scope or scale | story-005, story-010, story-014 |
 
-### Story Gaps to Fill
+### Story Coverage
 
-Two critical dimensions are **completely absent** from the story bank:
-1. **Failure/recovery story** — FAANG interviewers explicitly look for this. "Tell me about a time something didn't go as planned." Without this, Jack has to improvise under pressure.
-2. **Conflict/disagreement story** — "Tell me about a time you disagreed with your manager or a peer." Absence here is a red flag for senior hires.
+Both critical dimensions now have stories:
+- **Failure/recovery** → story-017 (Aireo Launch — Testing Gate Failure and Rapid Recovery)
+- **Conflict/Disagree & Commit** → story-018 (French Client Checkout Conflict)
+
+Both have only one story each — **zero margin at FAANG panel stage**. Prepare a second story for each dimension before any panel interview. These are the weakest spots in the story bank.
 
 ### Enrichment Needed on Existing Stories
 
@@ -326,12 +328,12 @@ Stories are currently thin on:
 
 | Pipeline Asset | Role | Recruitment Agent Connection |
 |---|---|---|
-| `data/professional-profile.json` | Master story bank (16 STAR stories) | Source for interview drill, story selection by company mode |
+| `data/professional-profile.json` | Master story bank (18 STAR stories) | Source for interview drill, story selection by company mode |
 | `data/cv-data.base.json` | Base CV template | Input to resume optimizer |
 | `applications/[slug]/cv-data.json` | Per-application CV | Output of JD fit + resume optimizer |
 | `applications/[slug]/strategy-brief.md` | Positioning doc | Built by orchestrator + JD fit evaluator |
 | `applications/[slug]/research-brief.md` | Company research | Input to outreach coach + interview drill |
-| `applications/[slug]/interview-prep.md` | Interview prep doc | Output of interview drill sergeant |
+| `applications/[slug]/interview-brief-[stage]-[date].md` | Interview prep doc (one per stage) | Output of interview drill sergeant |
 
 ### Priority: Re-tag the Story Bank
 
@@ -350,9 +352,9 @@ Before building agents, add FAANG dimension tags to `professional-profile.json` 
 ## What to Build Next
 
 **Phase 1 — Story Bank (do this before agents):**
-- [ ] Add `faang_dimensions` tags to all 16 stories
-- [ ] Add `company_modes` hints per story (Amazon LP mapping especially)
-- [ ] Write 1–2 new stories covering failure/recovery and conflict/disagree-and-commit
+- [x] All 18 stories have `faang_dimensions` and `company_modes` tags in `professional-profile.json`
+- [ ] Prepare a second failure/recovery story (story-017 is the only one — no margin at panel)
+- [ ] Prepare a second conflict/disagree story (story-018 is the only one — no margin at panel)
 
 **Phase 2 — Agent Files:**
 - [ ] `.claude/agents/recruitment-orchestrator.md` — coordinates all modes

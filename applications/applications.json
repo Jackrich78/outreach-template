@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0.0",
-    "description": "Application tracker. One entry per job application. Status flows: researching → drafting → applied → interview → offer/rejected/withdrawn.",
+    "description": "Application tracker. One entry per job application. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn.",
     "schema": {
       "slug": "Directory name under applications/ — format: [company]-[role-slug]-[YYYY-MM]",
       "company": "Company name",
@@ -10,7 +10,7 @@
       "contact": "Recruiter or hiring manager name and company",
       "date_found": "ISO date when role discovered",
       "date_applied": "ISO date when CV submitted (null if not yet applied)",
-      "status": "One of: researching | drafting | applied | interview | offer | rejected | withdrawn",
+      "status": "One of: discovered | researched | strategy-approved | applied | phone-screen | interview-1 | interview-2 | offer | rejected | withdrawn",
       "ats_score": "Keyword match % achieved (null until checked)",
       "cv_file": "Filename of the generated .docx",
       "notes": "Free text notes",

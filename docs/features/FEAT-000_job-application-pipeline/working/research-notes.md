@@ -124,8 +124,8 @@
 3. Generate predicted Q&A with prepared answers using context
 
 **Jack's data/professional-profile.json already has this structure:**
-- 16 STAR stories with `keywords[]` and `relevance_tags[]` — these are the retrieval hooks
-- Story IDs (story-001 to story-016) for reference
+- 18 STAR stories with `keywords[]`, `relevance_tags[]`, `faang_dimensions[]`, and `company_modes` — these are the retrieval hooks
+- Story IDs (story-001 to story-018) for reference
 - This file IS the knowledge base — no separate RAG infrastructure needed for MVP
 
 **For interview prep generation (MVP approach):**
@@ -167,9 +167,8 @@
 
 | File | Purpose | Notes |
 |---|---|---|
-| `data/professional-profile.json` | Master KB — 16 STAR stories, 10 skill categories, full work history | JSON Resume v1.2.0 + STAR extension. NEVER edit per application. |
-| `cv-generator/cv-data.json` | Current active CV (Feedzai-tailored) | To be replaced by cv-data.base.json workflow |
-| `cv-generator/cv-data.json.bak` | Pre-Feedzai original CV | Candidate for cv-data.base.json |
-| `cv-generator/generate-cv.js` | Node.js DOCX generator | Needs `--output [path]` parameter added |
+| `data/professional-profile.json` | Master KB — 18 STAR stories, 10 skill categories, full work history | JSON Resume v1.2.0 + STAR extension. NEVER edit per application. |
+| `data/cv-data.base.json` | Master CV template (ATS-optimised, clean narrative) | NEVER edit. Copy to applications/[slug]/cv-data.json per application. |
+| `cv-generator/generate-cv.js` | Node.js DOCX generator | `--data` and `--output` flags already implemented. Invoke from project root. |
 | `cv-generator/cv-structure.md` | Formatting spec for generator | Reference doc, no changes needed |
 | FEAT-015 docs (content-creation project) | 8-step tailoring process, validation checklist, Feedzai research | Learnings promoted to `templates/cv-tailoring-process.md` and `templates/validation-checklist.md`. FEAT-015 files not available in this repo. |

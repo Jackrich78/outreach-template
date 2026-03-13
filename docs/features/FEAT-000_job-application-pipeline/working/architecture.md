@@ -85,7 +85,7 @@ Jack types: /apply [pastes JD]
 │  - Regenerate applications.md                               │
 │  Optional (on request):                                     │
 │    - /outreach → LinkedIn DM + cold email drafts            │
-│    - /interview-prep → STAR mapping + Q&A from research     │
+│    - /prep [slug] --stage [type] → interview brief          │
 └─────────────────────────────────────────────────────────────┘
 ```
 
@@ -101,12 +101,12 @@ Jack types: /apply [pastes JD]
 - Absolute path to generate-cv.js
 - Input: cv-data.json structure (all fields, with descriptions)
 - Output: DOCX location and naming convention
-- How to invoke: `node /Users/builder/dev/content-creation/cv-generator/generate-cv.js [output-name] [--output path]`
+- How to invoke: `node cv-generator/generate-cv.js [output-name] --data applications/[slug]/cv-data.json --output applications/[slug]/` (run from project root)
 - Common tailoring changes by scenario (keyword focus, leadership framing, contract framing)
 - Known limitations (bullet colour = black not teal)
 - ATS compliance notes
 
-**Required code change:** Add `--output [directory]` flag to generate-cv.js so CVs are saved to `applications/[slug]/` not `cv-generator/`.
+**Note:** `--output [directory]` flag is already implemented in `generate-cv.js`. No code change needed.
 
 **Build using:** `/create-specialist` workflow per project standards.
 
@@ -114,17 +114,15 @@ Jack types: /apply [pastes JD]
 
 ## 3. Decision: cv-data.base.json as master template
 
-**Decision:** Create `cv-generator/cv-data.base.json` from `cv-data.json.bak` (pre-Feedzai original) as the starting point for all future applications.
+**Decision:** `data/cv-data.base.json` is the master CV template, copied per application.
 
-**Rationale:** Currently cv-data.json is the Feedzai-tailored version. If a new application starts from this, it will have Feedzai-specific language. We need a clean, un-tailored master.
+**Status:** Complete. `data/cv-data.base.json` exists and is ATS-optimised clean narrative. *(Note: file lives in `data/`, not `cv-generator/`.)*
 
 **Workflow:**
-1. Each new application copies cv-data.base.json to applications/[slug]/cv-data.json
+1. Each new application copies `data/cv-data.base.json` → `applications/[slug]/cv-data.json`
 2. Strategy brief changes are applied to the copy
-3. Generator reads from applications/[slug]/cv-data.json with --output flag
-4. cv-data.base.json is never modified by the pipeline
-
-**Open question:** Is cv-data.json.bak the right base, or does Jack want to do a clean pass first? (See PRD open questions.)
+3. Generator reads `applications/[slug]/cv-data.json` with `--data` and `--output` flags
+4. `data/cv-data.base.json` is never modified by the pipeline
 
 ---
 
@@ -145,9 +143,9 @@ Jack types: /apply [pastes JD]
 **Decision:** `data/professional-profile.json` is the authoritative source for STAR story matching in the pipeline. `linkedin-experience-profile.md` is legacy narrative and not the primary source.
 
 **Rationale:** professional-profile.json already has:
-- 16 STAR stories with `keywords[]` and `relevance_tags[]`
+- 18 STAR stories with `keywords[]`, `relevance_tags[]`, `faang_dimensions[]`, and `company_modes`
 - Machine-readable structure (JSON not prose)
-- Consistent IDs (story-001 to story-016) for reference
+- Consistent IDs (story-001 to story-018) for reference
 - 10 skill categories with levels
 
 **How the pipeline uses it:**
@@ -237,7 +235,7 @@ Jack types: /apply [pastes JD]
    c. Run generator → save DOCX to applications/[slug]/
    d. Run ATS check → save ats-report.md
    e. Update applications.json (status: applied or strategy-approved)
-   f. Offer: /outreach [slug] or /interview-prep [slug]
+   f. Offer: /outreach [slug] or /prep [slug] --stage [type]
 ```
 
 ---
@@ -255,14 +253,14 @@ All skills built using `/create-specialist` workflow.
 
 ---
 
-## 10. Code Changes Required
+## 10. Build Checklist
 
-| File | Change | Priority |
+| File | Change | Status |
 |---|---|---|
-| `cv-generator/generate-cv.js` | Add `--output [directory]` argument support | Phase 1 |
-| `cv-generator/cv-data.base.json` | Create from cv-data.json.bak (or clean pass) | Phase 1 |
-| `applications/` | Create directory with applications.json + applications.md | Phase 1 |
-| `.claude/commands/apply.md` | New command file | Phase 1 |
-| `.claude/skills/cv-generator/SKILL.md` | New skill | Phase 1 |
-| `.claude/skills/job-researcher/SKILL.md` | New skill | Phase 1 |
-| `.claude/skills/outreach-drafter/SKILL.md` | New skill | Phase 1 |
+| `cv-generator/generate-cv.js` | `--output [directory]` argument support | ✅ Done |
+| `data/cv-data.base.json` | Master CV template (ATS-optimised) | ✅ Done |
+| `applications/` | Directory with applications.json + applications.md | ✅ Done |
+| `.claude/commands/apply.md` | New command file | ⬜ Phase 1 |
+| `.claude/skills/cv-generator/SKILL.md` | New skill | ⬜ Phase 1 |
+| `.claude/skills/job-researcher/SKILL.md` | New skill | ⬜ Phase 1 |
+| `.claude/skills/outreach-drafter/SKILL.md` | New skill | ⬜ Phase 1 |

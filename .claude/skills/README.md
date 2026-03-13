@@ -50,6 +50,10 @@ What NOT to do
 - **[mcp-builder](mcp-builder/SKILL.md)** - MCP server creation guide
 - **[skill-creator](skill-creator/SKILL.md)** - Meta-skill for creating new skills
 
+### Job Application Skills
+
+- **[cv-generator](cv-generator/SKILL.md)** - Jack Rich's CV generator: invocation, cv-data.json tailoring, ATS rules, common errors
+
 ### Document & Brand Skills
 
 - **[docx](docx/SKILL.md)** - Word document creation and editing

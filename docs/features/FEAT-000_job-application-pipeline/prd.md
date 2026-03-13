@@ -1,7 +1,7 @@
 # PRD: Job Application Pipeline v2
 
 **Feature ID:** FEAT-000 *(previously FEAT-017 in the `content-creation` project)*
-**Status:** Phase 1 Complete — Phase 2 (build `/apply` + `/prep`) next
+**Status:** Scaffolding complete — Phase 1 (build `/apply` + `/prep`) pending
 **Created:** 2026-03-09
 **Last Updated:** 2026-03-13
 **Predecessor:** FEAT-015 in `content-creation` project (Job Application Assistant — prototype, single-application proof of concept)
@@ -55,20 +55,21 @@ Given Jack progresses to interview for a role, when he requests prep, then an in
 
 ## Scope
 
-### Phase 1 — MVP (Days 1–2, current sprint)
+### Phase 1 — MVP Build (`/apply` + `/prep` commands)
 
 | Component | Description | Output location |
 |---|---|---|
 | `/apply` command | Main pipeline trigger. Accepts pasted JD. Orchestrates all steps. | `.claude/commands/apply.md` |
+| `/prep` command | Day-before interview brief. Loads candidacy-brief.md + research-brief.md, maps STAR stories to role. | `applications/[slug]/interview-brief-[stage]-[date].md` |
 | JD parser | Extracts: role title, company, role type (perm/contract), seniority level, 20–25 keywords, required vs preferred skills, implied requirements | `applications/[slug]/jd-brief.md` |
 | Research pipeline | 3 parallel WebSearch threads: (A) company deep-dive, (B) role intelligence, (C) people/network manual hints + initial web scan. Runs in main thread. | `applications/[slug]/research-brief.md` |
 | Strategy brief | Synthesizes research: positioning angle, killer differentiator, 25 target keywords, CV sections needing update, outreach recommendation | `applications/[slug]/strategy-brief.md` |
 | CV tailoring | Guided: strategy brief tells Jack what to change, Jack edits application-specific cv-data.json. Generator invoked to output DOCX to application folder. | `applications/[slug]/cv-[company]-[date].docx` |
 | ATS keyword checker | Node.js script: counts keyword hits from jd-brief.md in cv-data.json. Reports match % and flags missing high-priority terms. | Terminal output + `applications/[slug]/ats-report.md` |
 | Application tracker | `applications.json` master log. Auto-regenerates `applications.md` after each update. | `applications/` |
-| Interview prep generator | Auto-populates from research-brief.md + professional-profile.json STAR stories mapped to role keywords. | `applications/[slug]/interview-prep.md` |
+| Candidacy brief | Full candidacy argument: story selection, gap bridges, positioning narrative. Always generated at Stage 5. | `applications/[slug]/candidacy-brief.md` |
 | Outreach drafts | LinkedIn DM + cold email drafts. Optional. Triggered by Jack after strategy approval. | `applications/[slug]/outreach/` |
-| cv-data.base.json | Clean master CV template. Never overwritten. Copied per application. | `cv-generator/cv-data.base.json` |
+| cv-data.base.json | Clean master CV template. Never overwritten. Copied per application. | `data/cv-data.base.json` |
 | cv-generator skill | Claude skill wrapper around generate-cv.js. Documents invocation, output path, common tailoring patterns. | `.claude/skills/cv-generator/SKILL.md` |
 
 ### Phase 2 — Near-term (Weeks 1–4)
@@ -107,7 +108,7 @@ data/professional-profile.json          ← Master KB (JSON Resume schema v1.2.0
                                            Full work history (10 roles)
                                            NEVER edited per application — source of truth
 
-cv-generator/cv-data.base.json          ← Master CV template (ATS-optimized, clean narrative)
+data/cv-data.base.json                  ← Master CV template (ATS-optimized, clean narrative)
                                            Copied per application, never overwritten
                                            Source for all CV tailoring
 
@@ -115,32 +116,43 @@ applications/[slug]/cv-data.json        ← Application-specific copy, edited fo
 applications/[slug]/cv-[co]-[date].docx ← Generated output
 ```
 
+> **Authority:** This section owns the `applications.json` schema definition and status flow vocabulary. CLAUDE.md and other files should defer here.
+
 ### applications.json schema
 
 ```json
 {
-  "version": "1.0",
+  "_meta": {
+    "version": "1.0.0",
+    "description": "Application tracker. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn.",
+    "schema": {
+      "slug": "Directory name under applications/ — format: [company]-[role-slug]-[YYYY-MM]",
+      "company": "Company name",
+      "role": "Job title as posted",
+      "source": "Where you found the role (LinkedIn / referral / recruiter / direct)",
+      "contact": "Recruiter or hiring manager name and company",
+      "date_found": "ISO date when role discovered",
+      "date_applied": "ISO date when CV submitted (null if not yet applied)",
+      "status": "One of: discovered | researched | strategy-approved | applied | phone-screen | interview-1 | interview-2 | offer | rejected | withdrawn",
+      "ats_score": "Keyword match % achieved (null until checked)",
+      "cv_file": "Filename of the generated .docx",
+      "notes": "Free text notes",
+      "outcome": "Final outcome once closed: offered | rejected | withdrawn | hired"
+    }
+  },
   "applications": [
     {
-      "id": "app-001",
-      "slug": "feedzai-senior-product-lead",
+      "slug": "feedzai-senior-product-lead-2026-02",
       "company": "Feedzai",
-      "role": "Senior Product Lead",
-      "roleType": "permanent",
+      "role": "Senior Product Lead (Agentic AI)",
       "source": "referral",
-      "jdUrl": null,
-      "recruiter": "Andy at MERJE",
-      "referral": "Jimmy",
-      "dateDiscovered": "2026-02-01",
-      "dateApplied": "2026-02-08",
+      "contact": "Andy at MERJE (via Jimmy referral)",
+      "date_found": "2026-02-08",
+      "date_applied": "2026-02-08",
       "status": "applied",
-      "cvVersion": "cv-jack-feedzai-2026-02.docx",
-      "atsMatchScore": null,
-      "keywordsTargeted": [],
-      "strategyAngle": "Production agentic AI builder at $2B fraud platform",
-      "followUpDate": "2026-02-15",
-      "notes": "No JD available. Research brief built from signals. CV generated.",
-      "interviews": [],
+      "ats_score": null,
+      "cv_file": "cv-jack-feedzai-2026-02.docx",
+      "notes": "Recruiter confirmed hiring manager will be in touch.",
       "outcome": null
     }
   ]
@@ -153,18 +165,19 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
 
 ```
 applications/
-├── applications.json              ← master tracker
-├── applications.md                ← auto-generated markdown view
-└── feedzai-senior-product-lead/
-    ├── jd.md                      ← original pasted JD
-    ├── jd-brief.md                ← parsed: keywords, requirements, role type
-    ├── research-brief.md          ← company + role + people (auto-generated)
-    ├── strategy-brief.md          ← positioning + keywords + CV changes (review gate)
-    ├── cv-data.json               ← application-specific cv-data copy
-    ├── cv-feedzai-2026-02.docx    ← generated CV
-    ├── ats-report.md              ← keyword match % + missing terms
-    ├── interview-prep.md          ← auto-generated from research + STAR mapping
-    └── outreach/
+├── applications.json                        ← master tracker
+├── applications.md                          ← auto-generated markdown view
+└── feedzai-senior-product-lead-2026-02/     ← slug format: [company]-[role]-[YYYY-MM]
+    ├── jd.md                                ← original pasted JD
+    ├── jd-brief.md                          ← parsed: keywords, requirements, role type
+    ├── research-brief.md                    ← company + role + people (auto-generated)
+    ├── strategy-brief.md                    ← positioning + keywords + CV changes (review gate)
+    ├── cv-data.json                         ← application-specific cv-data copy
+    ├── cv-[company]-[date].docx             ← generated CV
+    ├── ats-report.md                        ← keyword match % + missing terms
+    ├── candidacy-brief.md                   ← full candidacy argument + story selection (Stage 5)
+    ├── interview-brief-[stage]-[date].md    ← day-before interview prep (one per stage)
+    └── outreach/                            ← optional, generated on request
         ├── linkedin-dm.md
         └── cold-email.md
 ```
@@ -174,7 +187,7 @@ applications/
 ## Technical Constraints
 
 - **WebSearch in sub-agents**: Background agents (Task tool) cannot use WebSearch — all web research runs in the main Claude Code thread. Research pipeline uses parallel WebSearch calls inline. (Note: verify if this changes with permission mode updates.)
-- **CV generator engine**: `cv-generator/generate-cv.js` stays as-is. Needs one update: accept `--output [path]` argument so DOCX is written to `applications/[slug]/` not `cv-generator/`.
+- **CV generator engine**: `cv-generator/generate-cv.js` — `--output [path]` flag already implemented. Invoke from project root with `--data applications/[slug]/cv-data.json --output applications/[slug]/`.
 - **Known CV limitation**: Bullet colours render black not teal in docx-js (library limitation). Cosmetic only, ATS-compliant.
 - **ATS format**: Single-column .docx, Calibri font, standard headings — already compliant. Never switch to PDF for primary submission (ATS parsing inferior).
 - **Skills created using skill-creator**: Any new Claude skills built for this feature must use the `/create-specialist` workflow and follow existing skill patterns.
@@ -197,8 +210,8 @@ applications/
 | Dependency | Direction | Notes |
 |---|---|---|
 | FEAT-015 (content-creation) | Predecessor | Feedzai application = proof of concept. Docs in `content-creation` project. Learnings promoted to `templates/`. |
-| `data/professional-profile.json` | Source | Master KB for STAR story matching. 16 stories with keywords + relevance_tags already structured. |
-| `cv-generator/generate-cv.js` | Engine | Node.js DOCX generator. Needs `--output` parameter added. |
+| `data/professional-profile.json` | Source | Master KB for STAR story matching. 18 stories with keywords, relevance_tags, faang_dimensions, company_modes. |
+| `cv-generator/generate-cv.js` | Engine | Node.js DOCX generator. `--output` and `--data` flags already implemented. |
 | `cv-generator/cv-structure.md` | Spec | Formatting reference. No changes needed. |
 | `.claude/skills/docx/` | Related | DOCX skill exists for editing. CV generator skill is separate (generation not editing). |
 | FEAT-008 (Audience Deep Dive) | Context | Target audience profiles may inform role-type filtering. Low priority dependency. |

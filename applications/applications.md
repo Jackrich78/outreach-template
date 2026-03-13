@@ -29,4 +29,4 @@ Each application lives in `applications/[slug]/` and contains:
 | `strategy-brief.md` | Narrative angle, story selection, CV modifications plan |
 | `cv-data.json` | Tailored CV data for this application |
 | `cv-[company]-[date].docx` | Generated CV (output of cv-generator) |
-| `interview-prep.md` | Interview preparation notes (created after applying) |
+| `interview-brief-[stage]-[date].md` | Day-before interview prep, one file per stage |

@@ -106,7 +106,7 @@ Files with the most connections (high centrality):
 
 | File | Incoming | Outgoing | Role |
 |------|----------|----------|------|
-| `CLAUDE.md` | 6 | 0 | Startup context (no @-refs) |
+| `CLAUDE.md` | 6 | 5 | Startup hub (identity, conventions, session context) ~105 lines |
 | `docs/system/architecture.md` | 4 | 4 | Core technical reference (+ 2 modules) |
 | `.claude/agents/README.md` | 3 | 12 | Agent index |
 | `PROJECT.md` | 4 | 0 | State/roadmap |
@@ -195,7 +195,7 @@ Files with the most connections (high centrality):
 When Claude starts a session:
 
 ```
-1. CLAUDE.md             (~30 lines, always loaded)
+1. CLAUDE.md             (~105 lines, always loaded)
 2. /prime [mode]         → mode-aware loading:
    - bare:   git state + feature list only
    - think:  architecture.md + PROJECT.md
@@ -212,8 +212,8 @@ When Claude starts a session:
 
 ### Root Files
 
-**CLAUDE.md** (startup)
-- References: `.claude/agents/README.md` (pointer only, no longer @-loaded)
+**CLAUDE.md** (startup hub ~105 lines)
+- References: `data/professional-profile.json`, `docs/features/FEAT-000.../prd.md`, `.claude/skills/cv-generator/SKILL.md`, `content/brand-voice-v3.md`, `.claude/agents/README.md`
 - Referenced by: docs/README.md, agents/README.md, architecture.md
 
 **PROJECT.md** (roadmap)
