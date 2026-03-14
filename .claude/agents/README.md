@@ -1,5 +1,5 @@
 ---
-updated: 2026-03-06T18:00:00Z
+updated: 2026-03-13T00:00:00Z
 ---
 
 # Sub-Agent Index
@@ -9,6 +9,52 @@ Lists all sub-agents available in this project.
 ## Overview
 
 This directory contains specialized sub-agents that provide focused expertise. Each agent has a single responsibility and well-defined integration points.
+
+## Job Application Pipeline Agents
+
+Specialist agents for the `/apply` and `/prep` commands. These are **inline modal modes** — loaded into the main Claude Code thread as context (not spawned as Task sub-agents). WebSearch constraint applies: background Task agents have WebSearch auto-denied.
+
+### [JD Fit Evaluator](jd-fit-evaluator.md)
+**Status:** Active | **Color:** Blue
+**Description:** Analyzes job descriptions against Jack's professional profile to produce a 0–100 fit score, strengths/gaps breakdown, and Apply/Tweak/Skip recommendation.
+**Triggers:** Loaded at Stage 1 of `/apply` via `@.claude/agents/jd-fit-evaluator.md`
+**Outputs:** Inline fit score output (structured format) + flags for cover letter requirement and agency postings
+**Tools:** Read, Glob, Grep (inline)
+
+### [Resume Optimizer](resume-optimizer.md)
+**Status:** Active | **Color:** Green
+**Description:** ATS-aware CV bullet rewriting and keyword gap analysis. Produces before/after bullet suggestions and flags AI-generated language patterns.
+**Triggers:** Loaded at Stage 4 of `/apply`
+**Outputs:** Inline tailoring recommendations for cv-data.json
+**Tools:** Read, Glob, Grep (inline)
+
+### [Interview Drill Sergeant](interview-drill-sergeant.md)
+**Status:** Active | **Color:** Orange
+**Description:** Realistic interview simulation and coaching. Simulates recruiter phone screens (3 questions at a time), scores 1–10, provides praise + critique + improved answer.
+**Triggers:** Used by `/prep` command for phone-screen stage
+**Outputs:** Coaching context for interview-brief generation
+**Tools:** Read (inline)
+
+### [Outreach Coach](outreach-coach.md)
+**Status:** Planned (Phase 2 scaffold) | **Color:** Purple
+**Description:** LinkedIn DM and cold email drafting in Jack's voice. Multi-touch sequences (Day 0, Day 4, Day 10). Requires brand-voice-v3.md + voice-lexicon-v3.md.
+**Triggers:** Phase 2 — not yet active
+**Outputs:** Phase 2: outreach/ directory messages
+**Tools:** Read (inline)
+
+---
+
+## Consultant Panel Architecture
+
+At Stage 3 of `/apply`, the main agent synthesizes THREE consultant perspectives inline before generating the strategy brief:
+
+- **Recruiter lens:** Headline signals, positioning, opening hook — how a senior tech recruiter sees Jack's candidacy
+- **Hiring Manager lens:** What the HM cares about, gaps of concern, ideal candidate story
+- **Domain Expert lens:** Domain-specific signals for this exact role type, non-obvious foreground items
+
+This is not a multi-agent debate loop (Phase 2 roadmap) — it's a single inline synthesis step. Full `/panel` command with iterative debate is Phase 2.
+
+---
 
 ## Core Agents
 
@@ -283,6 +329,10 @@ Debug Report + Regression Test
 | **TDD Implementer** | ✅ | ✅ | ✅ | ✅ | ✅ | - | - |
 | **TDD Refactorer** | ✅ | ✅ | ✅ | ✅ | ✅ | - | - |
 | **QA Reviewer** | ✅ | - | ✅ | ✅ | ✅ | - | - |
+| **JD Fit Evaluator** | ✅ | - | ✅ | ✅ | - | - | - |
+| **Resume Optimizer** | ✅ | - | ✅ | ✅ | - | - | - |
+| **Interview Drill Sergeant** | ✅ | - | - | - | - | - | - |
+| **Outreach Coach** | ✅ | - | - | - | - | - | - |
 
 ## Related Documentation
 

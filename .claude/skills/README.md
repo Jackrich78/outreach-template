@@ -1,6 +1,6 @@
 ---
 created: 2026-01-24T10:00:00Z
-updated: 2026-01-24T10:00:00Z
+updated: 2026-03-13T00:00:00Z
 ---
 
 # Skills
@@ -53,6 +53,9 @@ What NOT to do
 ### Job Application Skills
 
 - **[cv-generator](cv-generator/SKILL.md)** - Jack Rich's CV generator: invocation, cv-data.json tailoring, ATS rules, common errors
+- **[job-researcher](job-researcher/SKILL.md)** - Company + role + people research methodology for Stage 2 of /apply. 3 sequential WebSearch batches (company deep-dive with Glassdoor, role intelligence, network signals). Handles company identity resolution for agency postings.
+- **[ats-checker](ats-checker/SKILL.md)** - Comprehensive ATS evaluation for tailored CVs: formatting compliance, semantic keyword match, PM-specific keyword library, quantified impact analysis. Threshold ≥70%.
+- **[outreach-drafter](outreach-drafter/SKILL.md)** - LinkedIn DM and cold email in Jack's voice. **Phase 2 scaffold — not yet implemented.** Voice rules and structure documented for future build.
 
 ### Document & Brand Skills
 

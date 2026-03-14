@@ -46,8 +46,11 @@ applications/[slug]/               ← One folder per application
 content/                           ← brand-voice-v3.md, voice-lexicon-v3.md, archetypes, audiences
 templates/                         ← 9 blank pipeline templates
 docs/features/FEAT-000_.../        ← prd.md, working/ (architecture, agent design, research notes)
-.claude/agents/README.md           ← Agent index
+.claude/agents/README.md           ← Agent index (incl. jd-fit-evaluator, resume-optimizer, interview-drill-sergeant)
 .claude/skills/cv-generator/       ← CV generator invocation, ATS rules, tailoring patterns
+.claude/skills/job-researcher/     ← Company + role + people research methodology (Stage 2)
+.claude/skills/ats-checker/        ← ATS evaluation: formatting + keywords + PM library (Stage 4)
+.claude/skills/outreach-drafter/   ← Outreach drafting scaffold (Phase 2)
 ```
 
 Per-application folder: `jd.md` · `research-brief.md` · `strategy-brief.md` · `cv-data.json` · `cv-[co]-[date].docx` · `ats-report.md` · `candidacy-brief.md` · `interview-brief-[stage]-[date].md` · `outreach/`
@@ -120,7 +123,9 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 | `templates/recruitment-best-practices.md` | 10 recruitment learnings + targeting door scores |
 | `templates/validation-checklist.md` | Pre-submission quality gate |
 | `.claude/agents/README.md` | Full agent index (load JIT for dev sessions) |
+| `.claude/skills/job-researcher/SKILL.md` | Research methodology: company, role, people — 3-batch WebSearch |
+| `.claude/skills/ats-checker/SKILL.md` | ATS scoring: formatting + semantic keywords + PM library |
 
 ---
 
-*Last updated: 2026-03-13*
+*Last updated: 2026-03-13 (Phase 2: /apply + /prep + specialist agent suite)*

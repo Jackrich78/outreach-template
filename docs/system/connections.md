@@ -1,5 +1,5 @@
 ---
-updated: 2026-03-09T00:00:00Z
+updated: 2026-03-13T00:00:00Z
 ---
 
 # File Connections Map
@@ -118,6 +118,25 @@ Files with the most connections (high centrality):
 ## Command → Agent Flow
 
 ```
+/apply ─────────► Stage 0: Setup (slug + folder + jd-raw.md)
+                     │
+                     ├──► Stage 1: jd-fit-evaluator (inline modal) → jd.md
+                     │
+                     ├──► Stage 2: job-researcher skill (WebSearch, 3 batches) → research-brief.md
+                     │
+                     ├──► Stage 3: Consultant Panel (inline) + strategy-brief.md
+                     │        ↑ AskUserQuestion gate (Approve / Request changes / Skip)
+                     │
+                     ├──► Stage 4: resume-optimizer (inline) + cv-generator skill → DOCX + ats-report.md
+                     │             ats-checker skill for scoring
+                     │
+                     └──► Stage 5: candidacy-brief.md + applications.json update
+
+/prep ──────────► Validate slug in applications.json
+                     │
+                     ├──► phone-screen → interview-drill-sergeant (inline) → interview-brief-phone-screen-[date].md
+                     └──► interview-1/2/offer → "Phase 2 — not yet implemented"
+
 /explore ──────► researcher (optional)
                      │
                      ▼
@@ -437,10 +456,10 @@ Main Agent (user-facing)
 | Root files | 4 |
 | System docs | 7 (architecture, architecture-tdd, architecture-qa, cicd-workflow, connections, integrations, observability) |
 | Guides | 9 (getting-started, working-with-claude, commands-reference, skills-reference, two-remote-sync, project-starter-explainer.pptx, mcp-configuration, upstream-workflow-contributions, creating-branded-presentations) |
-| Agent definitions | 12 + TEMPLATE + README |
-| Command definitions | 13 |
-| Skills | 21 |
-| Templates | 5 |
+| Agent definitions | 16 + TEMPLATE + README (added: jd-fit-evaluator, resume-optimizer, interview-drill-sergeant, outreach-coach) |
+| Command definitions | 15 (added: apply, prep) |
+| Skills | 24 (added: job-researcher, ats-checker, outreach-drafter) |
+| Templates | 9 |
 
 ---
 
