@@ -37,24 +37,20 @@ def scan_active_features():
         if feat_dir.is_dir() and feat_dir.name.startswith("FEAT-"):
             # Check if planning is complete
             has_prd = (feat_dir / "prd.md").exists()
-            has_research = (feat_dir / "research.md").exists()
-            has_architecture = (feat_dir / "architecture.md").exists()
+            has_plan = (feat_dir / "plan.md").exists()
 
             status = "unknown"
-            if has_architecture:
+            if has_plan:
                 status = "ready_for_implementation"
-            elif has_research:
-                status = "planning"
             elif has_prd:
-                status = "exploring"
+                status = "planning"
 
             active_features.append({
                 "id": feat_dir.name,
                 "path": str(feat_dir.relative_to(project_root)),
                 "status": status,
                 "has_prd": has_prd,
-                "has_research": has_research,
-                "has_architecture": has_architecture
+                "has_plan": has_plan
             })
 
     return active_features
