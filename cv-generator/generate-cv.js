@@ -26,7 +26,7 @@ const path = require("path");
 const {
   Document, Packer, Paragraph, TextRun, Header, Footer,
   AlignmentType, BorderStyle, LevelFormat, PageNumber,
-  TabStopType, TabStopPosition,
+  Table, TableRow, TableCell, WidthType, TableLayoutType,
 } = require("docx");
 
 // ============================================================
@@ -54,7 +54,8 @@ const CONFIG = {
     // A4 in twips
     width: 11906,
     height: 16838,
-    margin: 1134,      // ~2cm all sides
+    margin: 1134,        // ~2cm all sides
+    contentWidth: 9638,  // width - 2 * margin
   },
 };
 
@@ -88,9 +89,39 @@ function sectionHeader(text) {
   });
 }
 
-/** Company line: bold, smallCaps, teal with dates */
+/** Borderless 2-cell table for left/right layout (Google Docs compatible) */
+function twoColumnLine(leftRuns, rightRuns) {
+  const noBorder = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
+  const borders = { top: noBorder, bottom: noBorder, left: noBorder, right: noBorder };
+  const leftWidth = Math.floor(CONFIG.page.contentWidth * 0.7);
+  const rightWidth = CONFIG.page.contentWidth - leftWidth;
+
+  return new Table({
+    layout: TableLayoutType.FIXED,
+    width: { size: CONFIG.page.contentWidth, type: WidthType.DXA },
+    columnWidths: [leftWidth, rightWidth],
+    rows: [
+      new TableRow({
+        children: [
+          new TableCell({
+            borders,
+            width: { size: leftWidth, type: WidthType.DXA },
+            children: [new Paragraph({ children: leftRuns })],
+          }),
+          new TableCell({
+            borders,
+            width: { size: rightWidth, type: WidthType.DXA },
+            children: [new Paragraph({ alignment: AlignmentType.RIGHT, children: rightRuns })],
+          }),
+        ],
+      }),
+    ],
+  });
+}
+
+/** Company line: bold, smallCaps, teal with right-aligned dates */
 function companyLine(company, location, dateFrom, dateTo) {
-  const children = [
+  const leftRuns = [
     new TextRun({
       text: `${company} | ${location}`,
       bold: true,
@@ -100,32 +131,22 @@ function companyLine(company, location, dateFrom, dateTo) {
       color: CONFIG.colors.teal,
     }),
   ];
-  if (dateFrom && dateTo) {
-    children.push(
-      new TextRun({
-        text: dateFrom,
-        bold: true,
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.date,
-        color: CONFIG.colors.teal,
-      }),
-      new TextRun({
-        text: ` - ${dateTo}`,
-        bold: true,
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.body,
-        color: CONFIG.colors.teal,
-      }),
-    );
-  }
-  return new Paragraph({ children });
+  const rightRuns = (dateFrom && dateTo) ? [
+    new TextRun({
+      text: `${dateFrom} - ${dateTo}`,
+      bold: true,
+      smallCaps: true,
+      font: CONFIG.fonts.body,
+      size: CONFIG.sizes.date,
+      color: CONFIG.colors.teal,
+    }),
+  ] : [];
+  return twoColumnLine(leftRuns, rightRuns);
 }
 
-/** Role line: not bold, smallCaps, teal with dates */
+/** Role line: not bold, smallCaps, teal with right-aligned dates */
 function roleLine(title, dateFrom, dateTo) {
-  const children = [
+  const leftRuns = [
     new TextRun({
       text: title,
       smallCaps: true,
@@ -134,25 +155,39 @@ function roleLine(title, dateFrom, dateTo) {
       color: CONFIG.colors.teal,
     }),
   ];
-  if (dateFrom && dateTo) {
-    children.push(
-      new TextRun({
-        text: dateFrom,
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.date,
-        color: CONFIG.colors.teal,
-      }),
-      new TextRun({
-        text: ` - ${dateTo}`,
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.body,
-        color: CONFIG.colors.teal,
-      }),
-    );
+  const rightRuns = (dateFrom && dateTo) ? [
+    new TextRun({
+      text: `${dateFrom} - ${dateTo}`,
+      smallCaps: true,
+      font: CONFIG.fonts.body,
+      size: CONFIG.sizes.date,
+      color: CONFIG.colors.teal,
+    }),
+  ] : [];
+  return twoColumnLine(leftRuns, rightRuns);
+}
+
+/** Derive company-level months from child roles when company date is year-only */
+function resolveCompanyDates(employer) {
+  const roles = employer.roles || [];
+  let dateFrom = employer.dateFrom;
+  let dateTo = employer.dateTo;
+
+  // Year-only = no space (e.g., "2024" vs "march 2024")
+  if (dateFrom && !dateFrom.includes(" ") && dateFrom !== "present" && roles.length > 0) {
+    const earliestRole = roles[roles.length - 1];
+    if (earliestRole.dateFrom && earliestRole.dateFrom.includes(" ")) {
+      dateFrom = earliestRole.dateFrom;
+    }
   }
-  return new Paragraph({ children });
+  if (dateTo && !dateTo.includes(" ") && dateTo !== "present" && roles.length > 0) {
+    const latestRole = roles[0];
+    if (latestRole.dateTo && latestRole.dateTo.includes(" ")) {
+      dateTo = latestRole.dateTo;
+    }
+  }
+
+  return { dateFrom, dateTo };
 }
 
 /** Bullet point paragraph */
@@ -171,9 +206,49 @@ function bullet(text) {
   });
 }
 
-/** Education/PD entry line: title | institution + date */
+/** Borderless 3-column table for additional skills */
+function skillsTable(skills) {
+  const colWidth = Math.floor(CONFIG.page.contentWidth / 3);
+  const noBorder = { style: BorderStyle.NONE, size: 0, color: "FFFFFF" };
+  const borders = { top: noBorder, bottom: noBorder, left: noBorder, right: noBorder };
+
+  const rows = [];
+  for (let i = 0; i < skills.length; i += 3) {
+    const cells = [];
+    for (let j = 0; j < 3; j++) {
+      const text = skills[i + j] || "";
+      cells.push(
+        new TableCell({
+          borders,
+          width: { size: colWidth, type: WidthType.DXA },
+          children: [
+            new Paragraph({
+              children: text ? [
+                new TextRun({
+                  text,
+                  font: CONFIG.fonts.body,
+                  size: CONFIG.sizes.body,
+                }),
+              ] : [],
+            }),
+          ],
+        }),
+      );
+    }
+    rows.push(new TableRow({ children: cells }));
+  }
+
+  return new Table({
+    layout: TableLayoutType.FIXED,
+    rows,
+    width: { size: CONFIG.page.contentWidth, type: WidthType.DXA },
+    columnWidths: [colWidth, colWidth, colWidth],
+  });
+}
+
+/** Education/PD entry line: title | institution with right-aligned date */
 function entryLine(title, institution, dateFrom, dateTo) {
-  const children = [
+  const leftRuns = [
     new TextRun({
       text: title + " ",
       font: CONFIG.fonts.body,
@@ -181,7 +256,7 @@ function entryLine(title, institution, dateFrom, dateTo) {
     }),
   ];
   if (institution) {
-    children.push(
+    leftRuns.push(
       new TextRun({
         text: "| ",
         bold: true,
@@ -197,52 +272,24 @@ function entryLine(title, institution, dateFrom, dateTo) {
       }),
     );
   }
+
+  const rightParts = [];
   if (dateFrom) {
-    children.push(
-      new TextRun({
-        text: dateFrom,
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.body,
-      }),
-      new TextRun({
-        text: " - ",
-        smallCaps: true,
-        font: CONFIG.fonts.body,
-        size: CONFIG.sizes.body,
-      }),
-    );
+    rightParts.push(dateFrom, " - ");
   }
   if (dateTo) {
-    // Split date to make year slightly smaller
-    const parts = dateTo.split(" ");
-    if (parts.length === 2) {
-      children.push(
-        new TextRun({
-          text: parts[0] + " ",
-          smallCaps: true,
-          font: CONFIG.fonts.body,
-          size: CONFIG.sizes.body,
-        }),
-        new TextRun({
-          text: parts[1],
-          smallCaps: true,
-          font: CONFIG.fonts.body,
-          size: CONFIG.sizes.date,
-        }),
-      );
-    } else {
-      children.push(
-        new TextRun({
-          text: dateTo,
-          smallCaps: true,
-          font: CONFIG.fonts.body,
-          size: CONFIG.sizes.date,
-        }),
-      );
-    }
+    rightParts.push(dateTo);
   }
-  return new Paragraph({ children });
+  const rightRuns = rightParts.length > 0 ? [
+    new TextRun({
+      text: rightParts.join(""),
+      smallCaps: true,
+      font: CONFIG.fonts.body,
+      size: CONFIG.sizes.date,
+    }),
+  ] : [];
+
+  return twoColumnLine(leftRuns, rightRuns);
 }
 
 // ============================================================
@@ -331,27 +378,16 @@ function buildDocument(data) {
     );
   }
 
-  // --- Additional Skills ---
+  // --- Additional Skills (3-column borderless table) ---
   content.push(spacer(), sectionHeader("ADDITIONAL SKILLS"), spacer());
-  for (const skill of data.additionalSkills) {
-    content.push(
-      new Paragraph({
-        children: [
-          new TextRun({
-            text: skill,
-            font: CONFIG.fonts.body,
-            size: CONFIG.sizes.body,
-          }),
-        ],
-      }),
-    );
-  }
+  content.push(skillsTable(data.additionalSkills));
 
   // --- Experience ---
   content.push(spacer(), sectionHeader("EXPERIENCE"), spacer());
   for (const employer of data.experience) {
     if (employer.showByDefault === false) continue;
-    content.push(companyLine(employer.company, employer.location, employer.dateFrom, employer.dateTo));
+    const { dateFrom, dateTo } = resolveCompanyDates(employer);
+    content.push(companyLine(employer.company, employer.location, dateFrom, dateTo));
     for (const role of employer.roles) {
       content.push(roleLine(role.title, role.dateFrom, role.dateTo));
       for (const b of role.bullets) {
@@ -368,6 +404,45 @@ function buildDocument(data) {
     content.push(entryLine(entry.title, entry.institution, entry.dateFrom, entry.dateTo));
     for (const b of entry.bullets) {
       content.push(bullet(b));
+    }
+  }
+
+  // --- Open Source ---
+  if (data.openSource && data.openSource.length > 0) {
+    const visibleOS = data.openSource.filter(e => e.showByDefault !== false);
+    if (visibleOS.length > 0) {
+      content.push(spacer(), sectionHeader("OPEN SOURCE"), spacer());
+      for (const entry of visibleOS) {
+        const osLeftRuns = [
+          new TextRun({
+            text: entry.title,
+            font: CONFIG.fonts.body,
+            size: CONFIG.sizes.body,
+          }),
+        ];
+        if (entry.url) {
+          osLeftRuns.push(
+            new TextRun({
+              text: ` (${entry.url})`,
+              font: CONFIG.fonts.body,
+              size: CONFIG.sizes.date,
+              color: CONFIG.colors.teal,
+            }),
+          );
+        }
+        const osRightRuns = entry.date ? [
+          new TextRun({
+            text: entry.date,
+            smallCaps: true,
+            font: CONFIG.fonts.body,
+            size: CONFIG.sizes.date,
+          }),
+        ] : [];
+        content.push(twoColumnLine(osLeftRuns, osRightRuns));
+        for (const b of (entry.bullets || [])) {
+          content.push(bullet(b));
+        }
+      }
     }
   }
 
@@ -441,30 +516,20 @@ function buildDocument(data) {
           default: new Footer({
             children: [
               new Paragraph({
-                tabStops: [
-                  { type: TabStopType.CENTER, position: 5103 },
-                  { type: TabStopType.RIGHT, position: 9639 },
-                ],
+                alignment: AlignmentType.CENTER,
                 children: [
                   new TextRun({
-                    text: data.name,
+                    text: `${data.name}  |  ${data.contact.phone}  |  ${data.contact.email}  |  `,
                     font: CONFIG.fonts.body,
                     size: CONFIG.sizes.footer,
                   }),
-                  new TextRun({ text: "\t" }),
-                  new TextRun({
-                    text: `${data.contact.phone} | ${data.contact.email}`,
-                    font: CONFIG.fonts.body,
-                    size: CONFIG.sizes.footer,
-                  }),
-                  new TextRun({ text: "\t" }),
                   new TextRun({
                     children: [PageNumber.CURRENT],
                     font: CONFIG.fonts.body,
                     size: CONFIG.sizes.footer,
                   }),
                   new TextRun({
-                    text: " | ",
+                    text: " / ",
                     font: CONFIG.fonts.body,
                     size: CONFIG.sizes.footer,
                   }),

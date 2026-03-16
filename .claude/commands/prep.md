@@ -9,7 +9,7 @@ argument-hint: [slug] --stage [phone-screen|interview-1|interview-2|offer]
 Generating interview prep for: **$ARGUMENTS**
 
 Parse `$ARGUMENTS`:
-- `slug` — application slug (e.g., `stripe-senior-ai-pm-2026-03`)
+- `slug` — application slug (e.g., `2026-03-16-stripe-senior-ai-pm`)
 - `--stage` — interview stage
 
 ---

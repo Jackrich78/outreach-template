@@ -96,13 +96,13 @@
     {
       "company": "sherpas durden",
       "location": "barcelona, spain (remote)",
-      "dateFrom": "2024",
+      "dateFrom": "september 2024",
       "dateTo": "present",
       "showByDefault": true,
       "roles": [
         {
           "title": "product & ops director, co-founder",
-          "dateFrom": "2024",
+          "dateFrom": "september 2024",
           "dateTo": "present",
           "bullets": [
             "Deployed voice intake agent automating 45-minute patient questionnaire calls — reducing operational costs by 60% and reclaiming ~150 specialist hours per month in pilot, with the system designed to process 20,000 cases per month at full scale.",

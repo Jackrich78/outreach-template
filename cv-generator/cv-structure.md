@@ -60,7 +60,7 @@
 
 ### 3. Section Headers (repeating pattern)
 
-Used for: ABOUT ME, CORE SKILLS, ADDITIONAL SKILLS, EXPERIENCE, PROFESSIONAL DEVELOPMENT, EDUCATION
+Used for: ABOUT ME, CORE SKILLS, ADDITIONAL SKILLS, EXPERIENCE, PROFESSIONAL DEVELOPMENT, OPEN SOURCE, EDUCATION
 
 - Text: ALL CAPS
 - Font: Calibri, 10pt (size=20), color `#3b3838`
@@ -122,12 +122,16 @@ Used for: ABOUT ME, CORE SKILLS, ADDITIONAL SKILLS, EXPERIENCE, PROFESSIONAL DEV
 - Bullet points for description
 - Same formatting patterns as experience
 
-### 10. Footer
+### 10. Open Source Section
 
-- Three-column layout via tab stops:
-  - Left: "Jack Rich" (9pt)
-  - Center (tab pos 5103): "phone | email" (9pt)
-  - Right (tab pos 9639): PAGE | NUMPAGES fields (9pt)
+- Renders only if `openSource` data exists with visible entries
+- Title line: entry title + URL in parentheses (teal, 9pt) + right-aligned date via tab stop
+- Bullet points for description (same style as experience bullets)
+
+### 11. Footer
+
+- Center-aligned paragraph with pipe separators (no tab stops — tabs collapse in Google Docs)
+- Format: `NAME  |  PHONE  |  EMAIL  |  PAGE / TOTAL` (9pt)
 
 ---
 
@@ -153,12 +157,15 @@ Two numbering definitions exist (numId 1 and 2), both similar:
 
 ## Layout Notes
 
-- **No tables used for layout** - the document uses paragraph alignment (left vs right) for the header/contact split
-- **No columns** - single-column, ATS-friendly layout
+- **Additional Skills** use a borderless 3-column table for compact layout. ATS-compatible with modern systems (Greenhouse, Workday, Lever, iCIMS).
+- **No columns** in main content — single-column, ATS-friendly layout
 - **Dividers** are paragraph bottom-borders, not inserted shapes
-- **Emphasis pattern:** Some achievement bullets use bold+italic+smallCaps for the main sentence, ending with a plain period. This seems to be a stylistic choice for key achievements
+- **Emphasis pattern:** Some achievement bullets use bold+italic+smallCaps for the main sentence, ending with a plain period. Stylistic choice for key achievements.
 - **Company vs Role distinction:** Company lines are **bold** smallCaps; role lines are **non-bold** smallCaps. Both teal.
-- **Date formatting:** Years are 9pt, month names are 10pt smallCaps. Dates sit inline at end of company/role line.
+- **Date formatting:** Dates are 9pt smallCaps, right-aligned via `TabStopType.RIGHT` tab stop at content width (9638 twips). Title/location is left-aligned, tab character separates title from date.
+- **Company date derivation:** When company-level `dateFrom` is year-only, the generator derives the month from the earliest child role's `dateFrom` at render time.
+- **Open Source section** renders between Professional Development and Education. Title + URL (teal, 9pt) with right-aligned date via tab stop.
+- **Footer** uses center-aligned pipe separators (`NAME | PHONE | EMAIL | PAGE / TOTAL`) instead of tab stops, for reliable rendering in both Word and Google Docs.
 
 ---
 
@@ -172,5 +179,7 @@ Two numbering definitions exist (numId 1 and 2), both similar:
 | Section dividers | `border: { bottom: { style: BorderStyle.SINGLE, size: 4, color: "3b3838" } }` on paragraph |
 | Teal bullets | Numbering config with `style: { run: { color: "2a7b88" } }` |
 | SmallCaps text | `smallCaps: true` on TextRun |
-| Footer with tabs | `TabStopType.CENTER` + `TabStopType.RIGHT` in footer paragraph |
+| Right-aligned dates | `TabStopType.RIGHT` at `CONFIG.page.contentWidth` + `\t` separator |
+| 3-column skills | `Table` with `BorderStyle.NONE` cells, `WidthType.DXA` |
+| Footer | Center-aligned paragraph with pipe separators (no tab stops) |
 | Page numbers | `PageNumber.CURRENT` + `PageNumber.TOTAL_PAGES` |

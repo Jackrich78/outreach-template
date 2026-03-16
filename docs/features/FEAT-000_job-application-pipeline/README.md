@@ -120,7 +120,7 @@ Complete these 6 scenarios to verify the pipeline works end-to-end.
 ```
 
 **Verify:**
-- [ ] `applications/[slug]/` folder created with correct slug format (`[company]-[role]-[YYYY-MM]`)
+- [ ] `applications/[slug]/` folder created with correct slug format (`YYYY-MM-DD-[company]-[role]`)
 - [ ] `jd-raw.md` written with source URL preserved
 - [ ] `jd.md` structured with all template sections populated
 - [ ] Fit score surfaced (0–100) with Apply/Tweak/Skip recommendation
@@ -165,7 +165,7 @@ Complete these 6 scenarios to verify the pipeline works end-to-end.
 
 **Verify:**
 - [ ] Company identity resolution runs (1–2 searches to identify real employer)
-- [ ] If unresolved: slug uses `unknown-co-[role-slug]-[YYYY-MM]` format
+- [ ] If unresolved: slug uses `YYYY-MM-DD-unknown-co-[role-slug]` format
 - [ ] research-brief.md opens with "Real employer unknown — Batch A company research skipped"
 - [ ] Batch A is skipped; Batches B and C run normally
 - [ ] Gap-flagging language appears for missing company data

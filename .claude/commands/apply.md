@@ -21,16 +21,16 @@ Running the full application pipeline for: **$ARGUMENTS**
 
 ### Slug generation
 
-Format: `[company-slug]-[role-slug]-[YYYY-MM]`
+Format: `YYYY-MM-DD-[company-slug]-[role-slug]`
 
 Rules:
-- Use current month for `YYYY-MM`
+- Use today's date for `YYYY-MM-DD` (the day the application is created)
 - Slugify: lowercase, hyphens replace spaces, strip special characters and punctuation
-- If company identity is unknown (agency posting with no clear employer name): `unknown-co-[role-slug]-[YYYY-MM]`
+- If company identity is unknown (agency posting with no clear employer name): `YYYY-MM-DD-unknown-co-[role-slug]`
 
 Examples:
-- Stripe / Senior AI PM / March 2026 → `stripe-senior-ai-pm-2026-03`
-- Agency post / Product Lead / March 2026 → `unknown-co-product-lead-2026-03`
+- Stripe / Senior AI PM / 16 March 2026 → `2026-03-16-stripe-senior-ai-pm`
+- Agency post / Product Lead / 16 March 2026 → `2026-03-16-unknown-co-product-lead`
 
 ### Create folder and write raw JD
 

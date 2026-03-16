@@ -3,7 +3,7 @@
     "version": "1.0.0",
     "description": "Application tracker. One entry per job application. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn.",
     "schema": {
-      "slug": "Directory name under applications/ — format: [company]-[role-slug]-[YYYY-MM]",
+      "slug": "Directory name under applications/ — format: YYYY-MM-DD-[company]-[role-slug]",
       "company": "Company name",
       "role": "Job title as posted",
       "source": "Where you found the role (LinkedIn / referral / recruiter / direct)",
@@ -30,6 +30,51 @@
       "ats_score": null,
       "cv_file": "cv-jack-feedzai-2026-02.docx",
       "notes": "Recruiter (Andy at MERJE) confirmed hiring manager will be in touch. Awaiting hiring manager outreach. Senior Product Lead managing ~15 PMs. AI/agentic focus. Remote, Europe-preferred. £150k+ expected.",
+      "outcome": null
+    },
+    {
+      "slug": "alignerr-ai-safety-analyst-2026-03",
+      "company": "Alignerr",
+      "role": "AI Safety Analyst",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-16",
+      "date_applied": null,
+      "status": "strategy-approved",
+      "ats_score": null,
+      "cv_file": null,
+      "fit_score": 50,
+      "notes": "Fit 50/100 — Tweak. Borderline data labelling exclusion. Red-teaming angle differentiates slightly. Primary upside: income stacking + automation exploration. Entry-level, $40-120/hr. Two sibling roles (Product Review Analyst, AI Training Specialist) evaluated and skipped.",
+      "outcome": null
+    },
+    {
+      "slug": "quik-hire-staffing-product-validation-expert-2026-03",
+      "company": "Quik Hire Staffing (agency — real employer unknown)",
+      "role": "Product Validation Expert (Remote)",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-16",
+      "date_applied": null,
+      "status": "strategy-approved",
+      "ats_score": 100,
+      "cv_file": "cv-jack-quik-hire-staffing-2026-03.docx",
+      "fit_score": 68,
+      "notes": "Fit 68/100 — Apply. ATS 100%. Hourly contract, 15+ hrs/week, remote. Staffing agency (real employer unknown — likely companion AI company). Strong skills match on AI evaluation + UX research. Strategic value: high (skill building, automation potential, stackable). Compensation floor: €50/hr.",
+      "outcome": null
+    },
+    {
+      "slug": "humiint-fractional-cco-2026-03",
+      "company": "Humiint",
+      "role": "Fractional Chief Customer Officer",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-16",
+      "date_applied": null,
+      "status": "discovered",
+      "ats_score": null,
+      "cv_file": null,
+      "fit_score": null,
+      "notes": null,
       "outcome": null
     }
   ]

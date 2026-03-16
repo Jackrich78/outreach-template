@@ -101,5 +101,5 @@ strategy gating, CV generation, and application tracking. Secondary: BD and part
 | Research in main thread | WebSearch in main thread, not sub-agents | Sub-agents have WebSearch auto-denied |
 | Strategy gate | Hard stop at Stage 3 | No CV or outreach until Jack approves narrative |
 | Base CV read-only | Never edit cv-data.base.json | Always copy → slug/cv-data.json to tailor |
-| Application slug | `[company]-[role]-[YYYY-MM]` | Sortable, unambiguous, consistent |
+| Application slug | `YYYY-MM-DD-[company]-[role]` | Date-prefixed for chronological sorting |
 | Outreach scope | Placeholder only for now | Jobs pipeline is priority; BD is future FEAT |

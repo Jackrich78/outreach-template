@@ -27,7 +27,7 @@ Collect:
 
 Create application directory:
 ```
-applications/[company-slug]-[role-slug]-[YYYY-MM]/
+applications/YYYY-MM-DD-[company-slug]-[role-slug]/
 ```
 
 Copy `templates/jd-template.md` → `applications/[slug]/jd.md` and fill in.

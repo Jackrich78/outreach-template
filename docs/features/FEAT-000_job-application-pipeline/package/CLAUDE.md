@@ -78,7 +78,7 @@ templates/
 
 **Per-application folder structure:**
 ```
-applications/[company-slug]-[role-slug]-[YYYY-MM]/
+applications/YYYY-MM-DD-[company-slug]-[role-slug]/
   jd.md                   ← Pasted or reconstructed job description
   research-brief.md        ← Company + role + people research
   strategy-brief.md        ← Positioning + keywords + CV plan [REVIEW GATE]
@@ -167,7 +167,7 @@ have WebSearch auto-denied. Do not attempt to delegate research to background ag
 
 6. **NEVER generate cover letter unless the JD explicitly requires one.**
 
-7. **Application slug format:** `[company-slug]-[role-slug]-[YYYY-MM]`
+7. **Application slug format:** `YYYY-MM-DD-[company-slug]-[role-slug]` (date = day application created)
    Example: `stripe-senior-pm-payments-2026-04`
 
 8. **`applications.json` is the source of truth** for tracking. `applications.md` is auto-generated from

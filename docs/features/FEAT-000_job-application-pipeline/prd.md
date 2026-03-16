@@ -126,7 +126,7 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
     "version": "1.0.0",
     "description": "Application tracker. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn.",
     "schema": {
-      "slug": "Directory name under applications/ — format: [company]-[role-slug]-[YYYY-MM]",
+      "slug": "Directory name under applications/ — format: YYYY-MM-DD-[company]-[role-slug]",
       "company": "Company name",
       "role": "Job title as posted",
       "source": "Where you found the role (LinkedIn / referral / recruiter / direct)",
@@ -167,7 +167,7 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
 applications/
 ├── applications.json                        ← master tracker
 ├── applications.md                          ← auto-generated markdown view
-└── feedzai-senior-product-lead-2026-02/     ← slug format: [company]-[role]-[YYYY-MM]
+└── 2026-02-15-feedzai-senior-product-lead/   ← slug format: YYYY-MM-DD-[company]-[role]
     ├── jd.md                                ← original pasted JD
     ├── jd-brief.md                          ← parsed: keywords, requirements, role type
     ├── research-brief.md                    ← company + role + people (auto-generated)

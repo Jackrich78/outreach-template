@@ -12,7 +12,11 @@
 
 **Previous:** Group Product Manager, Ocado Technology — 4 product teams (~35 people), £100M/year eCommerce monetisation platform.
 
-**Target:** Senior AI PM / Technical PM / Internal Platform PM. Seniority: L6 (Amazon), IC5/IC6 (Meta), L5–L6 (Google), or equivalent at AI-native companies (Anthropic, Cohere, Glean). Permanent roles only.
+**Primary target:** Senior AI PM / Technical PM / Internal Platform PM. Seniority: L6 (Amazon), IC5/IC6 (Meta), L5–L6 (Google), or equivalent at AI-native companies (Anthropic, Cohere, Glean). Permanent roles preferred.
+
+**Also open to:** Contract/hourly AI-adjacent work — remote preferred, 10-30 hrs/week, stackable alongside consulting. Viable while searching for ideal permanent role. Jack runs SherpasDurden consulting concurrently, so contract stacking is natural.
+
+**Exclude:** Pure data labelling, content moderation, roles requiring non-Claude AI tech stacks (e.g., forced Azure/AWS AI services only).
 
 **Best angle:** Developer Tools / Internal Platform PM (72/100 fit score) via story-015 framed as platform product → AI Workflow Starter on GitHub (github.com/Jackrich78/project-starter). Feature in CV, candidacy brief, and outreach — it is the #1 external validation signal.
 
@@ -26,7 +30,7 @@
 4. **NEVER change company names, dates, or role titles on CV** — factual accuracy is non-negotiable.
 5. **NEVER skip the strategy-brief review gate** — no CV edits, no outreach, no candidacy brief until Jack approves in writing.
 6. **NEVER generate cover letter unless the JD explicitly requires one.**
-7. **Application slug format:** `[company-slug]-[role-slug]-[YYYY-MM]`
+7. **Application slug format:** `YYYY-MM-DD-[company-slug]-[role-slug]` (date = day application created)
 8. **`applications.json` is source of truth.** `applications.md` is auto-generated — regenerate after every status update.
 9. **Status flow:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen` → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn`
 10. **Amazon "I vs we":** Every action block in STAR stories must use "I" not "we". Review before any LP-heavy application.

@@ -62,7 +62,7 @@ Phase 2 scaffold only. When invoked, output Phase 2 stub message. Document: what
 **File 5: `.claude/commands/apply.md`** ← most complex, ~300 lines
 5-stage pipeline. Read `blueprint.md` for command formatting style. Key elements:
 - Frontmatter: `description:` orchestration summary, `argument-hint: [JD URL or paste JD text]`
-- Stage 0: URL (WebFetch) or paste → generate slug (`[company]-[role]-[YYYY-MM]`, unknown company → `unknown-co-[role]-[YYYY-MM]`) → mkdir → jd-raw.md → applications.json entry (status: `discovered`)
+- Stage 0: URL (WebFetch) or paste → generate slug (`YYYY-MM-DD-[company]-[role]`, unknown company → `YYYY-MM-DD-unknown-co-[role]`) → mkdir → jd-raw.md → applications.json entry (status: `discovered`)
 - Stage 1: Load `@.claude/agents/jd-fit-evaluator.md` → extract company/role/keywords/cover letter req → fit score → write jd.md
 - Stage 2: 3 sequential WebSearch batches (Batch A: company+Glassdoor, B: role+comp, C: people+network) — **ALL in main thread, never Task sub-agents** — write research-brief.md
 - Stage 3: Inline 3-perspective synthesis (Recruiter lens / HM lens / Domain Expert lens) → strategy-brief.md → **AskUserQuestion (3 options: Approved / Request changes / Skip)**
