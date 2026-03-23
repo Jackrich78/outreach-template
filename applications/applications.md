@@ -1,22 +1,23 @@
 # Job Applications
 
 *Auto-generated from applications.json — update that file, not this one.*
-*Last updated: 2026-03-16*
+*Last updated: 2026-03-17*
 
 ## Active Applications
 
 | Company | Role | Status | Applied | Fit | ATS | Notes |
 |---------|------|--------|---------|-----|-----|-------|
 | Feedzai | Senior Product Lead (Agentic AI) | applied | 2026-02-08 | — | — | Awaiting HM outreach. Via Andy at MERJE / Jimmy referral. |
-| Quik Hire Staffing (agency) | Product Validation Expert (Remote) | strategy-approved | — | 68 | 100% | Hourly contract, 15+ hrs/week, remote. Real employer unknown (likely companion AI co). €50/hr floor. |
-| Alignerr | AI Safety Analyst | discovered | — | 50 | — | Borderline data labelling exclusion. Red-teaming angle. Entry-level, $40-120/hr. |
+| Alignerr | AI Safety Analyst | strategy-approved | — | 50 | 100% | Borderline data labelling. Red-teaming angle. $40-120/hr (avg $29/hr). Glassdoor 2.1/5. |
+| Quik Hire Staffing (agency) | Product Validation Expert (Remote) | strategy-approved | — | 68 | 100% | Hourly contract, 15+ hrs/week, remote. Real employer unknown. €50/hr floor. |
+| Humiint | Fractional Chief Customer Officer | strategy-approved | — | 52 | 100% | Fractional CCO, two-sided marketplace. Critical gap: churn/retention. Clarify listing vs direct engagement before submitting. $12k-$25k/month market rate. |
 
 ## Stats
 
-- **Total applications:** 3
+- **Total applications:** 4
 - **Active (applied/interview):** 1
-- **Pipeline (researched/strategy-approved):** 1
-- **Discovered:** 1
+- **Pipeline (strategy-approved):** 3
+- **Discovered:** 0
 - **Offers:** 0
 - **Closed:** 0
 

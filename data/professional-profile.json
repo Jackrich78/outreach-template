@@ -382,6 +382,7 @@
       "roles": ["Founder", "Director"]
     }
   ],
+  "career_narrative": "At Ocado I learned that platform thinking creates leverage — a franchise platform enabling 200 stores, a monetisation architecture serving international grocery clients. When the AI wave arrived, I didn't want to just specify AI products from a distance — I wanted to build with the tools, understand the failure modes, and develop real production intuition. So with two co-founders, I started SherpasDurden: a specialist AI consultancy where I could go deep on RAG systems, voice agents, multi-agent orchestration, and evaluation frameworks in regulated industries. The biggest lesson from 18 months of hands-on AI building: AI products without structured evaluation aren't reliable at scale — they're just prototypes. I'm ready to take that production knowledge back to building at scale.",
   "stories": [
     {
       "id": "story-001",
@@ -390,7 +391,7 @@
       "date": "2025",
       "situation": "Dutch occupational health provider faced slow case resolution due to staff needing to manually search government guidelines and internal documentation. Training new staff was time-consuming and case advice quality was inconsistent.",
       "task": "Design and implement a searchable knowledge base system with AI agent layer to enable instant, accurate access to regulatory compliance information and internal service protocols.",
-      "action": "Architected RAG-based knowledge base combining government regulatory guidelines and internal company services. Deployed AI agent on top enabling natural language queries with citation-backed answers. Integrated with existing case management workflow to ensure seamless adoption.",
+      "action": "Architected RAG-based knowledge base combining government regulatory guidelines and internal company services. Designed a chunking and ingestion pipeline scaled to the document corpus, and implemented hybrid search combining semantic similarity with keyword matching to handle both natural language queries and precise regulatory terminology. Built an agent retrieval layer where the AI agent could decide which sources to query based on the question type, rather than searching everything. Deployed AI agent on top enabling natural language queries with citation-backed answers. Integrated with existing case management workflow to ensure seamless adoption.",
       "result": "Achieved 2-3x faster case advice delivery, significantly improved answer quality through consistent AI-assisted guidance, reduced training time for new staff, and increased case throughput without adding headcount.",
       "keywords": ["RAG systems", "knowledge management", "AI agent", "regulatory compliance", "operational efficiency", "case management", "training reduction", "quality improvement"],
       "relevance_tags": ["AI systems architecture", "operational excellence", "process automation", "COO", "business transformation"],
@@ -403,8 +404,8 @@
       "date": "2025",
       "situation": "Occupational health provider required 45-minute phone questionnaires for case intake, consuming significant staff time on routine data capture instead of complex casework requiring specialist expertise.",
       "task": "Automate intake questionnaire process to free specialist staff for high-value work while reducing operational costs and improving case throughput.",
-      "action": "Designed and deployed voice agent automating 45-minute intake calls. System captures and extracts required information through conversational AI, validates completeness, and routes complex cases to appropriate specialists. Integrated with case management system for seamless handoff.",
-      "result": "Reduced operational costs by 60% and reclaiming ~150 specialist hours per month in the current pilot phase — with the system designed to process 20,000 cases per month at full scale, enabling the client to expand capacity without proportional headcount growth.",
+      "action": "Designed and deployed voice agent on the ElevenLabs platform automating 45-minute intake calls. Set a latency budget of 1 second for conversational replies and 10 seconds for tool use operations to maintain natural conversation flow. Built escalation triggers routing to human specialists when edge cases were detected or when tool calls failed, ensuring no intake was lost to automation errors. System captures and extracts required information through conversational AI, validates completeness against mandatory fields, and routes complex cases to appropriate specialists. Integrated with case management system for seamless handoff.",
+      "result": "Reduced operational costs by 60% — calculated by comparing average specialist staff salary pro-rated to time per intake call against the token cost of delivering the same functionality via the voice agent, with the remaining 40% accounting for edge cases still requiring human handling. Reclaimed ~150 specialist hours per month in the current pilot phase. System architecture designed to handle 20,000 cases per month at full scale, enabling the client to expand capacity without proportional headcount growth.",
       "keywords": ["voice agents", "conversational AI", "cost optimization", "process automation", "staff optimization", "throughput improvement", "case management", "workflow automation"],
       "relevance_tags": ["AI systems architecture", "operational excellence", "cost reduction", "COO", "resource optimization", "business transformation"],
       "faang_dimensions": ["ownership", "customer_impact"]
@@ -416,7 +417,7 @@
       "date": "2024-2025",
       "situation": "Vertical farming business faced back-office bottleneck processing inbound quote requests via email. Manual product lookup, pricing retrieval, and quote generation consumed significant administrative time.",
       "task": "Automate back-office quote generation process to reduce processing time and free staff for higher-value customer interactions.",
-      "action": "Built AI agent that processes inbound quote requests via email, automatically looks up products in inventory system, retrieves current pricing, and generates accurate formatted quotes. Implemented validation layer to ensure pricing accuracy and product availability.",
+      "action": "Built AI agent that processes inbound quote requests via email. Chose LLM extraction with fuzzy matching for product identification from emails — accepting that models would improve over time and betting on accuracy gains — rather than brittle rule-based parsing that would break on typos and non-standard product names. For pricing, I chose the opposite: deterministic rules-based lookup across ~100 products with 3-5 price tiers each, because pricing errors were unacceptable and the product catalogue was stable enough for rules. When the system couldn't confidently match a product, it raised a human-in-the-loop flag rather than guessing — an acceptable trade-off that preserved trust. Implemented validation layer cross-checking extracted products against inventory for availability.",
       "result": "Reduced back-office processing time by 60%, improved quote turnaround speed from hours to minutes, eliminated pricing errors, and freed staff to focus on customer relationship building and complex enquiries.",
       "keywords": ["email automation", "AI agent", "back-office optimization", "quote generation", "pricing automation", "process efficiency", "workflow automation"],
       "relevance_tags": ["AI systems architecture", "operational excellence", "process automation", "efficiency gains"],
@@ -429,10 +430,10 @@
       "date": "2024-2025",
       "situation": "Energy provider Correla had SaaS concept (Aireo) for heat pump installation but no product strategy, go-to-market plan, or operational systems. Needed to launch from zero to market-ready for UK renewable energy sector within tight timeline.",
       "task": "Architect complete go-to-market strategy and operational foundation to enable successful product launch and market entry targeting heat pump installers and SMEs.",
-      "action": "Designed end-to-end user journey from property survey through specification design and compliance tracking. Established analytics framework, integrated HubSpot CRM for sales pipeline, mapped customer journey touchpoints, and led cross-functional team (UX, UI, product) through research and design iterations. Managed project timelines and stakeholder alignment.",
-      "result": "Successfully launched product to market on schedule. Client now expanding into new territories independently, demonstrating product-market fit and operational sustainability. Established scalable GTM foundation supporting growth beyond initial launch.",
-      "keywords": ["go-to-market strategy", "zero-to-launch", "SaaS", "product management", "HubSpot integration", "customer journey mapping", "analytics framework", "cross-functional leadership", "market launch", "renewable energy"],
-      "relevance_tags": ["product strategy", "operational excellence", "GTM strategy", "systems integration", "startup experience"],
+      "action": "Evaluated three subscription pricing models with the Product Director — credits-based, usage-based, and per-seat — and recommended per-seat monthly pricing. The reasoning: SME heat pump installers have unpredictable job volumes but predictable headcount, so usage-based would have penalised growth and credits-based would have created friction at exactly the wrong moment in trial conversion. Per-seat aligned cost to team size, which installers could budget for. Designed trial-to-paid conversion strategy using feature gating — giving full access to survey and design tools during trial, gating compliance tracking and export features behind the paywall to demonstrate value before asking for commitment. Scoped Stripe payment integration for subscription billing. Designed end-to-end user journey from property survey through specification design and compliance tracking, with post-sale onboarding including welcome sequences and activation milestones at key journey checkpoints. Established analytics framework, integrated HubSpot CRM for sales pipeline, and led cross-functional team (UX, UI, product) through research and design iterations.",
+      "result": "Successfully launched product to market on schedule. Client now expanding into new territories independently, demonstrating product-market fit and operational sustainability. Established scalable GTM foundation supporting growth beyond initial launch with subscription pricing model validated against SME market economics.",
+      "keywords": ["go-to-market strategy", "zero-to-launch", "SaaS", "product management", "HubSpot integration", "customer journey mapping", "analytics framework", "cross-functional leadership", "market launch", "renewable energy", "subscription economics", "onboarding design", "activation milestones", "trial-to-paid conversion", "Stripe", "pricing model", "feature gating", "post-sale experience"],
+      "relevance_tags": ["product strategy", "operational excellence", "GTM strategy", "systems integration", "startup experience", "subscription economics", "customer onboarding", "pricing strategy"],
       "faang_dimensions": ["ambiguity", "influence_without_authority"]
     },
     {
@@ -442,8 +443,8 @@
       "date": "2023",
       "situation": "eCommerce platform had untapped monetization potential through advertising but lacked cohesive strategy balancing ad revenue, user experience, and stakeholder requirements. No clear roadmap or organizational structure to capture opportunity.",
       "task": "Build new revenue stream from scratch by architecting comprehensive eCommerce monetization strategy and leading team to execute portfolio of advertising products.",
-      "action": "Realigned entire eCommerce monetization roadmap, balancing ad placement optimization, user experience preservation, programmatic advertising requirements, and diverse stakeholder priorities. Spearheaded selection and integration of Criteo advertising platform, enabling sophisticated auction-based ad capabilities. Led team of 5 Product Managers to design and launch multi-faceted advertising platform. Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions.",
-      "result": "Architected £100 million/year revenue stream for clients and drove consistent 1% annual revenue growth through Criteo platform. Established sustainable monetization function from zero, delivered consistent portfolio value aligned to wider business strategy, and created repeatable framework for advertising optimization.",
+      "action": "Realigned entire eCommerce monetization roadmap, balancing ad placement optimization, user experience preservation, programmatic advertising requirements, and diverse stakeholder priorities. Evaluated three advertising platforms — Criteo, Citrus Ad, and Microsoft's retail media solution — and selected Criteo based on platform maturity for grocery eCommerce and the most favourable economics for both the business and retail partners. Led team of 5 Product Managers to design and launch multi-faceted advertising platform. Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions respecting unique market maturities, technical capabilities, and strategic goals.",
+      "result": "Led the product roadmap for Ocado's £100M/year eCommerce monetisation platform, driving 1% annual revenue growth through Criteo integration. Established sustainable monetization function, delivered consistent portfolio value aligned to wider business strategy, and created repeatable framework for advertising optimization.",
       "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Criteo", "team leadership", "strategic partnerships", "roadmap development", "stakeholder management", "portfolio management", "business transformation", "C-suite engagement"],
       "relevance_tags": ["revenue strategy", "operational excellence", "team leadership", "strategic alignment", "commercial strategy"],
       "faang_dimensions": ["scale_and_systems", "ownership"]
@@ -468,7 +469,7 @@
       "date": "2021-2023",
       "situation": "eCommerce platform suffered from inconsistent user experience across multiple domains and products. Lack of cohesive design system resulted in duplicated effort, slower development cycles, and fragmented customer experience.",
       "task": "Spearhead development of unified design system to enhance user experience consistency and improve operational efficiency across product portfolio.",
-      "action": "Led cross-domain initiative developing cohesive design system covering components, patterns, and guidelines. Sold vision across multiple stakeholder groups and technical domains. Established design system governance and contribution model. Coordinated implementation across teams ensuring adoption and consistency.",
+      "action": "Led cross-domain initiative developing cohesive design system covering components, patterns, and guidelines. Drove adoption through a patient evangelism strategy: partnered with the UX team and front-end designers to champion the system, inserted myself into new feature kickoffs to advocate for using existing components or building new reusable ones, and made adoption progress visible to leadership. When teams resisted — usually citing scope pressure and roadmap timelines — I worked with them to show that building with the design system was faster than building from scratch once the initial components existed. Established governance and contribution model that sustained adoption beyond the initial rollout without requiring dedicated enforcement.",
       "result": "Achieved 70% adoption across product teams — reducing UI inconsistency bugs by 80% in implemented areas and cutting front-end component build time by 60%. Established a governance and contribution model that sustained the design system beyond the initial rollout without requiring dedicated enforcement.",
       "keywords": ["design systems", "user experience", "operational efficiency", "cross-domain collaboration", "stakeholder management", "design leadership", "component libraries", "UX consistency"],
       "relevance_tags": ["product strategy", "operational excellence", "stakeholder management", "systems thinking"],
@@ -481,21 +482,21 @@
       "date": "2020-2021",
       "situation": "eCommerce checkout process had high friction points reducing basket size and creating development bottleneck. Each checkout modification required significant engineering effort, slowing feature delivery.",
       "task": "Design configurable checkout solution reducing development overhead while optimizing for revenue growth through improved user experience.",
-      "action": "Spearheaded development of configurable checkout system enabling business-driven modifications without engineering changes. Conducted UX research identifying friction points. Implemented A/B testing framework measuring basket size impact. Established customer research working group with UX team integrating qualitative and quantitative feedback into product decisions.",
-      "result": "Increased average basket size by £3.50+, significantly reduced checkout roadmap work and engineering dependencies, accelerated feature iteration velocity, and established repeatable customer-centric decision-making framework.",
-      "keywords": ["checkout optimization", "revenue growth", "configurable systems", "A/B testing", "UX research", "customer-centric design", "development efficiency", "basket size optimization"],
+      "action": "Spearheaded development of configurable checkout system enabling business-driven modifications without engineering changes. Collaborated with the data science team to design cross-sell and upsell capabilities — 'frequently bought together' recommendations using machine learning algorithms trained on shopping behaviour data, and curated category suggestions for complementary products — configurable per retailer so each grocery partner could tune the experience to their market. Conducted UX research identifying checkout friction points. Implemented A/B testing framework measuring basket size impact across variants.",
+      "result": "Increased average basket size by £3.50, measured as an aggregate across A/B tests run over six months covering the full suite of checkout changes. The largest single contributor was the 'have you run out of' feature — surfacing previously purchased products for replenishment — followed by the cross-sell and upsell recommendations. Significantly reduced checkout roadmap work and engineering dependencies by enabling business-driven configuration, accelerated feature iteration velocity.",
+      "keywords": ["checkout optimization", "revenue growth", "configurable systems", "A/B testing", "UX research", "customer-centric design", "development efficiency", "basket size optimization", "cross-sell", "upsell", "product recommendations"],
       "relevance_tags": ["product strategy", "revenue growth", "operational efficiency", "UX research", "data-driven"],
       "faang_dimensions": ["technical_judgment", "customer_impact"]
     },
     {
       "id": "story-009",
-      "title": "Quick Commerce - 30% TAM Expansion with Risk Mitigation",
+      "title": "Quick Commerce — De-risking High-Stakes Technical Initiative",
       "company": "Ocado Technology Spain",
       "date": "2021",
       "situation": "eCommerce platform had limited same-day delivery capability, constraining total addressable market and competitive positioning in rapidly growing quick commerce sector. Initiative carried high stakes for core revenue stream.",
       "task": "Develop mobile-first go-to-market strategy for same-day grocery proposition to expand addressable market while de-risking technical implementation that could impact core revenue.",
-      "action": "Crafted comprehensive mobile-first GTM strategy for same-day delivery in partnership with C-suite executives. Led end-to-end technical discovery and systems analysis to identify key dependencies and implementation pathways, crucial for mitigating risks to core revenue stream. Collaborated with engineering and UX to design new customer journey intelligently leveraging existing architecture, significantly reducing development time. Presented strategic scenarios to C-suite with data-driven business cases.",
-      "result": "Expanded Total Addressable Market (TAM) for clients by 30%, secured C-suite buy-in for new market proposition, successfully de-risked high-stakes technical initiative protecting core revenue, accelerated time-to-market through architectural reuse, and established foundation for quick commerce product line.",
+      "action": "Developed mobile-first GTM strategy for same-day delivery and presented strategic scenarios to C-suite with data-driven business cases. Pushed for a reduced minimum viable feature set against C-suite preference for broader scope — for example, debated order size calculation approaches (weight-based, volume-based, bag-count) and successfully argued for bag-count as the MVP approach given engineering constraints. Identified that booking-slot teams lacked capacity for same-day slots, so explored UX alternatives to deliver a comparable customer experience without requiring new infrastructure. Led end-to-end technical discovery and systems analysis to identify dependencies and implementation risks to core revenue stream. Collaborated with engineering and UX to design new customer journey leveraging existing architecture, significantly reducing development time.",
+      "result": "Developed GTM strategy projecting 30% Total Addressable Market expansion for clients, secured C-suite buy-in for the proposition. Successfully de-risked the high-stakes technical initiative by identifying and mitigating dependencies on core revenue stream. Accelerated time-to-market through architectural reuse and established foundation for quick commerce product line.",
       "keywords": ["go-to-market strategy", "mobile-first", "quick commerce", "TAM expansion", "C-suite presentations", "strategic planning", "market analysis", "data-driven decision making", "risk mitigation", "technical discovery"],
       "relevance_tags": ["product strategy", "market expansion", "strategic planning", "executive communication", "risk management"],
       "faang_dimensions": ["ambiguity", "technical_judgment"]
@@ -507,7 +508,7 @@
       "date": "2018-2020",
       "situation": "Company required business-critical MVP functionality to enable international expansion into new markets. Large engineering team needed coordinated leadership to deliver complex technical platform on tight timeline.",
       "task": "Direct team of 25 engineers to deliver international expansion MVP enabling market penetration in new territories.",
-      "action": "Led distributed team of 25 engineers through MVP development. Established regular hackathons to enhance MVP validation processes and accelerate customer feedback loops. Implemented agile delivery framework ensuring coordination across multiple technical workstreams. Prioritized features based on international market requirements and business criticality.",
+      "action": "Led distributed team of 25 engineers through MVP development for international market launch. Made the hardest prioritisation call early: deprioritised the customisable checkout feature — which would have driven meaningful basket size improvements — in favour of internationalisation, localisation, and compliance requirements (terms and conditions, regulatory features) that were non-negotiable for market entry. Established regular hackathons to accelerate customer validation and feedback loops. Coordinated across multiple technical workstreams ensuring alignment on the reduced scope that would get us to market.",
       "result": "Successfully launched business-critical MVP functionality on schedule, enabled international expansion and market penetration, improved feature prioritization through customer validation, and established scalable development practices for future market entries.",
       "keywords": ["team leadership", "international expansion", "MVP development", "25 engineer team", "hackathons", "customer validation", "agile delivery", "market penetration", "technical leadership"],
       "relevance_tags": ["team leadership", "operational excellence", "international expansion", "technical delivery"],
@@ -546,7 +547,7 @@
       "date": "2019-2020",
       "situation": "eCommerce shopping experience suffered from slow page load times impacting user experience and conversion. Legacy front-end framework lacked modern performance optimizations and development velocity was hampered by outdated technology stack.",
       "task": "Lead front-end framework migration to React to improve performance, enhance user experience, and modernize development capabilities.",
-      "action": "Led comprehensive front-end framework migration from legacy system to React. Built and communicated product roadmap to teams, senior management, and stakeholders ensuring alignment. Created effective analytics framework to measure performance impact and track improvements. Coordinated engineering teams through migration ensuring minimal disruption to ongoing feature delivery.",
+      "action": "Led comprehensive front-end framework migration from legacy system to React using an incremental strangler-fig approach. Disagreed with engineering leadership's decision to spread migration work across multiple teams rather than concentrating it in one dedicated team — I believed a single team would move faster — but committed to the distributed approach, which ultimately enabled broader React knowledge sharing across the organisation. Championed completion by making migration progress visible to leadership and persuading engineers to pick up remaining component migrations. Built and communicated product roadmap to teams, senior management, and stakeholders ensuring alignment. Created effective analytics framework to measure performance impact and track improvements.",
       "result": "Achieved average 26% improvement to page load time for 50th percentile of users, significantly enhanced user experience and conversion potential, modernized front-end technology stack enabling faster feature development, and established analytics framework for ongoing performance monitoring.",
       "keywords": ["React", "front-end migration", "performance optimization", "page load improvement", "26% performance gain", "product roadmap", "analytics", "stakeholder communication", "technical product management", "framework migration"],
       "relevance_tags": ["technical product management", "performance optimization", "product strategy", "stakeholder management", "data-driven"],
@@ -559,7 +560,7 @@
       "date": "2020-2021",
       "situation": "Ocado Smart Platform (OSP) needed to support franchise business model to expand market reach, but existing login and onboarding flow was designed for single-tenant operation and couldn't accommodate multi-franchise architecture.",
       "task": "Design and implement login and onboarding flow enabling franchise business model on OSP Platform, unlocking new revenue stream and market expansion opportunity.",
-      "action": "Led development of new login and onboarding flow supporting multi-franchise architecture. Worked with engineering teams to architect technical solution enabling franchise differentiation while maintaining platform consistency. Designed user experience balancing franchise brand identity with platform standards. Coordinated with business stakeholders to define franchise onboarding requirements and success criteria.",
+      "action": "Led development of new login and onboarding flow supporting multi-franchise architecture. The hardest requirement was the store-switching mechanism — shoppers needed to select their franchise store, which would dynamically change product range, pricing, and availability. The store list was owned by the retailer (stores coming online and offline over time), so we couldn't build and maintain it ourselves. I worked with ICA's team to implement their store selector via an iframe integrated within our platform UX standards, preserving a consistent user experience while keeping store management where it belonged — with the retailer. Designed user experience balancing franchise brand identity with platform consistency across the broader multi-tenant architecture.",
       "result": "Successfully enabled Ocado's franchise business model on OSP Platform, with ICA Sweden — Scandinavia's leading grocery retailer — onboarding approximately 200 franchise stores. Established the multi-tenant authentication architecture that supported further franchise client onboarding beyond the initial deployment.",
       "keywords": ["franchise business model", "platform architecture", "login flow", "onboarding", "multi-tenant", "business model innovation", "revenue stream", "market expansion", "OSP Platform"],
       "relevance_tags": ["product strategy", "business model innovation", "technical product management", "revenue growth", "strategic alignment"],
@@ -573,7 +574,7 @@
       "situation": "Complex research and implementation tasks (e.g., GDPR and EU AI Act compliance) required week-long manual research, synthesis, and client presentation preparation. Single-agent AI workflows couldn't handle multi-step reasoning, context management, and specialist output requirements, limiting delivery speed and quality for client projects.",
       "task": "Architect reusable multi-agent system framework enabling complex research-to-delivery workflows with specialist agents, confined contexts, and orchestrated handoffs to dramatically accelerate client project delivery while maintaining quality.",
       "action": "Built repeatable agentic team architecture using Claude Code subagents with specialist roles and tools. Designed research → implementation → presentation workflow with dedicated agents for: deep research (source crawling, synthesis), implementation planning (translating findings to actionable steps), and presentation generation (using Claude skills for formatted outputs). Implemented context management strategy confining each agent's scope to specialist tasks, reducing error rates through role-specific validation. Created orchestration layer enabling seamless agent handoffs and output integration. Evolved architecture from Custom GPTs → Make → N8N → Claude Code subagents to optimize performance and reusability.",
-      "result": "Reduced GDPR and EU AI Act compliance research from 1 week to 1 hour, enabling rapid client guidance delivery. Achieved 60-70% speed increase and 50% quality improvement across complex workflows through specialist agent architecture. Delivered client-ready outputs at 60-80% completion requiring minimal human refinement. Applied framework across 3-4 client projects as internal capability, enabling SherpasDurden to take on more projects and deliver faster. Open-sourced the reusable multi-agent framework as AI Workflow Starter (github.com/Jackrich78/project-starter), providing production patterns for Claude Code agentic orchestration.",
+      "result": "Reduced GDPR and EU AI Act compliance research from 1 week to 1 hour, enabling rapid client guidance delivery. Delivered client-ready outputs at 60-80% completion requiring minimal human refinement. Applied framework across 3-4 client projects as internal capability, enabling SherpasDurden to take on more projects and deliver faster. Open-sourced the reusable multi-agent framework as AI Workflow Starter (github.com/Jackrich78/project-starter), providing production patterns for Claude Code agentic orchestration.",
       "keywords": ["multi-agent systems", "Claude Code", "agentic workflows", "AI orchestration", "context management", "specialist agents", "GDPR compliance", "EU AI Act", "research automation", "implementation planning", "RAG", "LLM orchestration", "production AI systems", "AI product management", "agent architecture"],
       "relevance_tags": ["AI systems architecture", "AI product management", "multi-agent orchestration", "operational excellence", "client delivery", "research automation"],
       "faang_dimensions": ["technical_judgment", "ownership"],
@@ -662,6 +663,94 @@
         },
         "google": {
           "notes": "Highlight cross-functional collaboration (UX designer) and evidence-based persuasion over positional argument. Google values collaborative problem-solving."
+        }
+      }
+    },
+    {
+      "id": "story-019",
+      "title": "NPS & CSAT Feedback Loops — Mobile App Quality Improvement",
+      "company": "Ocado Technology Spain",
+      "date": "2020-2021",
+      "situation": "Mobile shopping apps serving multiple international grocery retailers on the Ocado Smart Platform lacked a systematic approach to measuring and acting on customer satisfaction. Product decisions were driven by feature requests and business priorities without structured feedback loops connecting customer voice to the product backlog.",
+      "task": "Establish customer satisfaction measurement framework and feedback-driven improvement process for mobile apps, creating a closed loop between customer signals and product priorities.",
+      "action": "Implemented NPS and customer satisfaction score (CSAT) as lagging indicators for mobile product quality. Established quarterly review cadence analyzing satisfaction trends across both metrics. Systematically themed detractor feedback from app store reviews and user comments, grouping issues by category and severity. Fed themed feedback directly into feature prioritization and bug fix scheduling, creating a closed loop between customer voice and product backlog. Used app store review analysis to identify device-specific front-end issues — for example, surfacing rendering and alignment bugs on specific Android device types that were P2 severity but degrading user experience for a segment of customers.",
+      "result": "iOS App Store rating improved from 1.5 stars to 4 stars over the three years this process was active — driven by systematic identification and resolution of issues that mattered most to users. Detractor theming surfaced device-specific front-end issues (e.g., rendering bugs on specific Android device types) that were replicated and resolved, improving cross-device coverage and service quality. Established repeatable quarterly feedback-to-action process that remained the standard approach to customer-signal-driven prioritisation across multiple product cycles.",
+      "keywords": ["NPS", "CSAT", "customer satisfaction", "detractor analysis", "app store reviews", "feedback loops", "customer voice", "product improvement", "customer health metrics", "quarterly reviews", "cross-device testing"],
+      "relevance_tags": ["customer success", "customer advocacy", "data-driven", "product improvement", "operational excellence"],
+      "faang_dimensions": ["customer_impact", "ownership"]
+    },
+    {
+      "id": "story-020",
+      "title": "Platform Re-org — Disagreeing with VP on Team Structure",
+      "company": "Ocado Technology Spain",
+      "date": "2022",
+      "situation": "As Group Product Manager for Platform, I was defining the organisational structure for the new platform department. The VP proposed structuring teams by technology stack — a dedicated mobile team and a dedicated web team. I believed this would create dependencies and slow delivery.",
+      "task": "Advocate for the team structure I believed would deliver better outcomes, while respecting the VP's authority to make the final call.",
+      "action": "I argued for cross-functional product teams organised around product goals rather than tech stacks. My reasoning: stack-based teams would spread engineers across multiple priorities simultaneously rather than giving a focused team clear ownership of a specific outcome. I presented examples of how goal-oriented teams could move faster by owning the full stack for their domain, reducing handoffs and coordination overhead. When the VP presented the final decision to the department — stack-based teams — I challenged it in the follow-up questions, pushing on the cross-team dependency risk. Afterwards, I spoke to the VP directly. He was clear: the decision was made. I committed fully and executed within the structure as defined, channelling my energy into making the stack-based teams as effective as possible rather than relitigating the structure.",
+      "result": "In practice, the stack-based teams struggled with exactly the issue I had flagged — engineers spread across competing priorities rather than having clear focus. Delivery velocity was lower than it could have been. Retrospective: I was likely right on the structural point, but I could have been more effective by proposing a time-boxed pilot — running one goal-oriented team alongside the stack-based teams to generate evidence rather than relying on argument alone.",
+      "keywords": ["organisational design", "team structure", "disagree and commit", "cross-functional teams", "VP stakeholder management", "delivery velocity", "platform organisation"],
+      "relevance_tags": ["organisational design", "leadership", "disagree and commit", "strategic thinking", "change management"],
+      "faang_dimensions": ["conflict_disagree_and_commit", "ownership"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["have_backbone_disagree_and_commit", "ownership", "think_big"],
+          "notes": "Direct Have Backbone; Disagree and Commit story. Emphasise: I held a position backed by reasoning, was overruled, and committed fully. The retrospective shows Learn and Be Curious — I identified how I could have argued more effectively."
+        },
+        "meta": {
+          "notes": "Frame around conviction and speed of resolution. Didn't let the debate drag — made the case, accepted the outcome, moved forward."
+        },
+        "google": {
+          "notes": "Highlight the evidence-based reasoning and the retrospective learning. Google values collaborative problem-solving and self-awareness."
+        }
+      }
+    },
+    {
+      "id": "story-021",
+      "title": "Aireo Payments — Influencing a Resistant Senior Engineer",
+      "company": "Panda (Correla/Aireo)",
+      "date": "2025",
+      "situation": "On the Aireo project, a senior engineer responsible for the Stripe payments integration resisted all product ceremonies — sprint planning, standups, scope discussions. He would take his understanding of a problem and start building immediately, often creating features outside the agreed scope while missing requirements that were in scope.",
+      "task": "Find a way to work productively with the engineer to deliver the payments flow within scope, despite having no authority to change his working style.",
+      "action": "I stopped trying to pull the engineer into standard agile ceremonies — that approach wasn't working and was creating friction. Instead, I focused on the one thing that would limit scope drift: getting alignment on the core user journeys that the payments flow needed to support. I sat with him and walked through the essential scope requirements — which checkout steps were mandatory, what Stripe integration points were non-negotiable, what the user needed to see at each stage. Then I gave him full autonomy on implementation. This was a deliberate trade-off: I accepted that his working style would produce some rework, but by defining the boundaries clearly upfront, I could limit the blast radius.",
+      "result": "The engineer built the payments flow and Stripe integration. We still needed UX and UI rework on the output, but the core functionality was sound and the scope drift was significantly reduced compared to earlier in the project. The approach wasn't ideal — in a perfect world I would have had more ongoing checkpoints — but it was the best achievable outcome given the constraint. Retrospective: the experience reinforced that adapting your process to the person, rather than forcing the person into your process, often gets better results — especially when you lack direct authority.",
+      "keywords": ["stakeholder management", "influence without authority", "engineer collaboration", "scope management", "adaptive leadership", "payments integration", "Stripe", "conflict resolution"],
+      "relevance_tags": ["influence without authority", "adaptive leadership", "stakeholder management", "delivery ownership", "conflict resolution"],
+      "faang_dimensions": ["influence_without_authority", "conflict_disagree_and_commit"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["earn_trust", "deliver_results", "ownership"],
+          "notes": "Earn Trust through adapting approach. Deliver Results despite constraints. Ownership: didn't blame the engineer, found a way to make it work."
+        },
+        "meta": {
+          "notes": "Lead with pragmatism: identified what was achievable, optimised within constraints, shipped the feature. Meta values execution speed over process perfection."
+        },
+        "google": {
+          "notes": "Highlight the collaborative approach — adapted to the engineer's strengths rather than fighting them. Google values empathy and collaborative problem-solving."
+        }
+      }
+    },
+    {
+      "id": "story-022",
+      "title": "Voice Agent Language Failure — Dutch Tool Calling Reliability",
+      "company": "SherpasDurden (EVI Client)",
+      "date": "2025",
+      "situation": "The EVI voice agent system had multiple sub-agents with tool-calling edges (transition points between conversation stages). I had built and tested all edge transitions (the points where the agent decides a conversation stage is complete and moves to the next) in English, where they worked reliably. When I translated the system to Dutch — the client's native language — to enable more natural conversation, the tool calling at stage transitions became unreliable. The agent would miss edges or fire them at wrong moments, breaking the intake flow.",
+      "task": "Diagnose why the language change degraded tool-calling reliability and implement a fix that preserved Dutch natural language while restoring reliable stage transitions.",
+      "action": "I went back and systematically re-evaluated every tool-calling edge in the ElevenLabs pipeline. The root cause was that the Dutch conversational text created semantic ambiguity around the trigger phrases for stage transitions — the model couldn't reliably distinguish between a user's Dutch response and the transition signal. I redesigned the edge detection approach: instead of relying on natural language cues in Dutch, I hardcoded a semantically unique trigger phrase — 'section complete' — spoken in English even during Dutch conversations. The trade-off was explicit: a slightly unnatural moment in an otherwise Dutch conversation, in exchange for near-perfect reliability on stage transitions. I chose this approach because reliability at the edges was more important than conversational naturalness at transition points — a failed transition meant lost intake data, while an English phrase was a minor UX compromise the client accepted.",
+      "result": "Restored reliable tool calling across all stage transitions in the Dutch voice agent. The 'section complete' pattern became the standard approach for all multi-language voice agent deployments. Retrospective: I should have tested in the target language from the start rather than assuming English-validated edges would transfer. The failure taught me that LLM tool calling reliability is language-dependent in ways that are not obvious from English-only testing — a lesson I now apply to every multilingual AI deployment.",
+      "keywords": ["voice agents", "tool calling", "multilingual AI", "ElevenLabs", "edge detection", "production debugging", "AI failure", "language reliability", "Dutch", "conversation design"],
+      "relevance_tags": ["AI systems architecture", "production AI debugging", "failure and recovery", "multilingual AI", "voice agent design"],
+      "faang_dimensions": ["failure_and_recovery", "technical_judgment"],
+      "company_modes": {
+        "amazon": {
+          "lps": ["learn_and_be_curious", "ownership", "deliver_results"],
+          "notes": "Learn and Be Curious is primary — discovered a non-obvious failure mode (language-dependent tool calling) through production testing. Ownership: didn't blame the platform, diagnosed and fixed it. Deliver Results: restored reliability with an acceptable trade-off."
+        },
+        "meta": {
+          "notes": "Lead with speed of diagnosis and pragmatic fix. Meta values engineers and PMs who debug production issues fast. The trade-off decision (English phrase in Dutch conversation) shows practical judgment over perfectionism."
+        },
+        "google": {
+          "notes": "Highlight the systematic debugging approach and the learning about cross-language LLM behaviour. Google values depth of understanding — this story shows Jack went deep enough to understand why the failure happened, not just how to fix it."
         }
       }
     }

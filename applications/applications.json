@@ -41,10 +41,10 @@
       "date_found": "2026-03-16",
       "date_applied": null,
       "status": "strategy-approved",
-      "ats_score": null,
-      "cv_file": null,
+      "ats_score": 100,
+      "cv_file": "cv-jack-alignerr-2026-03.docx",
       "fit_score": 50,
-      "notes": "Fit 50/100 — Tweak. Borderline data labelling exclusion. Red-teaming angle differentiates slightly. Primary upside: income stacking + automation exploration. Entry-level, $40-120/hr. Two sibling roles (Product Review Analyst, AI Training Specialist) evaluated and skipped.",
+      "notes": "Fit 50/100 — Tweak. ATS 100%. Borderline data labelling exclusion. Red-teaming angle differentiates slightly. Primary upside: income stacking + automation exploration. Entry-level, $40-120/hr (Glassdoor avg $29/hr). Two sibling roles (Product Review Analyst, AI Training Specialist) evaluated and skipped. Glassdoor 2.1/5 — payment and deactivation concerns.",
       "outcome": null
     },
     {
@@ -70,11 +70,11 @@
       "contact": null,
       "date_found": "2026-03-16",
       "date_applied": null,
-      "status": "discovered",
-      "ats_score": null,
-      "cv_file": null,
-      "fit_score": null,
-      "notes": null,
+      "status": "strategy-approved",
+      "ats_score": 100,
+      "cv_file": "cv-jack-humiint-2026-03.docx",
+      "fit_score": 52,
+      "notes": "Fit 52/100 — Tweak. ATS 100%. Early-stage professional services marketplace (two-sided: businesses + professionals). Fractional CCO to build CS function from zero. Critical gap: no churn/retention strategy evidence — bridged via NPS detractor theming. Key ambiguity: 'set own pricing' may indicate marketplace listing vs direct engagement — clarify before submitting. Fractional CCO market rate: $12k-$25k/month.",
       "outcome": null
     }
   ]

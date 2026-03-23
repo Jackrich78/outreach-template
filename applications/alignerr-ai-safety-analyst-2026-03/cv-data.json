@@ -133,17 +133,6 @@
       "showByDefault": true,
       "roles": [
         {
-          "title": "group product manager - monetisation",
-          "dateFrom": "march 2023",
-          "dateTo": "october 2023",
-          "bullets": [
-            "Led the product roadmap for Ocado's £100M/year eCommerce advertising platform — balancing ad placement strategy, programmatic auction requirements, and retailer-specific constraints across a portfolio of multinational grocery clients.",
-            "Led 5 Product Managers to design and ship a multi-format eCommerce advertising platform — expanding from zero programmatic capability to a full auction-based ad system, becoming the primary monetisation channel for multinational grocery clients.",
-            "Spearheaded selection and integration of the Criteo advertising platform — adding auction-based ad capabilities that drove £1M+ in incremental annual revenue for retail clients and establishing programmatic-ready infrastructure for future monetisation growth.",
-            "Partnered with C-suite stakeholders at international grocery chains to define bespoke monetisation strategies — navigating differences in market maturity, regulatory environment, and technical readiness to maintain platform adoption across all accounts."
-          ]
-        },
-        {
           "title": "group product manager - platform",
           "dateFrom": "october 2021",
           "dateTo": "march 2023",
