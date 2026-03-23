@@ -99,8 +99,8 @@
       "source": "LinkedIn",
       "contact": null,
       "date_found": "2026-03-23",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-23",
+      "status": "applied",
       "ats_score": 65,
       "cv_file": "cv-jack-hopper-2026-03.docx",
       "fit_score": 52,
@@ -129,12 +129,12 @@
       "source": "LinkedIn",
       "contact": null,
       "date_found": "2026-03-23",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-23",
+      "status": "applied",
       "ats_score": 100,
       "cv_file": "cv-jack-hostaway-2026-03.docx",
       "fit_score": 70,
-      "notes": "Fit 70/100 — Tweak. ATS 100%. Skills match very strong (API, Python/JS, LLMs, prompt engineering, automation). Listed as entry-level but Jack massively overqualified. Positioning as fractional/part-time. Remote Europe, $1B unicorn vacation rental SaaS. Hostaway AI is #1 company priority. 22 days avg hiring process.",
+      "notes": "Fit 70/100 — Tweak. ATS 100%. Skills match very strong (API, Python/JS, LLMs, prompt engineering, automation). Listed as entry-level but Jack massively overqualified. Positioning as fractional/part-time. Remote Europe, $1B unicorn vacation rental SaaS. Hostaway AI is #1 company priority. 22 days avg hiring process. Cover letter + CV submitted via LinkedIn.",
       "outcome": null
     },
     {
@@ -144,12 +144,12 @@
       "source": "Indeed",
       "contact": null,
       "date_found": "2026-03-23",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-23",
+      "status": "applied",
       "ats_score": 73,
-      "cv_file": "cv-jack-best-practice-network-2026-03.docx",
+      "cv_file": "cv-jack-bpn-ai-automation-tutor-2026-03.docx",
       "fit_score": 28,
-      "notes": "Fit 28/100 — Tweak. ATS 73%. Education training company, DfE-accredited, 542 employees, $11.1M rev. Full-time tutor role £40-45k England. Jack's angle: fractional AI industry expert to elevate their apprenticeship programme. Gov Level 4 AI standard launched 17 Mar 2026. BPN actively launching AI apprenticeship programmes. Critical gaps: no teaching/assessor quals, no FE experience, UK location. Outreach-first strategy — direct pitch to apprenticeship programme lead, not standard Indeed application.",
+      "notes": "Fit 28/100 — Tweak. ATS 73%. Education training company, DfE-accredited, 542 employees, $11.1M rev. Fractional AI industry expert pitch via Indeed. Cover letter + CV submitted. Gov Level 4 AI standard launched 17 Mar 2026. BPN actively launching AI apprenticeship programmes.",
       "outcome": null
     }
   ]

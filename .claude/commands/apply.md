@@ -17,6 +17,7 @@ Running the full application pipeline for: **$ARGUMENTS**
 ### Input detection
 
 - **URL provided:** `WebFetch` the page → extract JD text. Preserve: source URL, site name, any recruiter or poster name visible on the page.
+  - **Thin JD check:** If the extracted JD has fewer than 150 words of requirements/responsibilities (common with LinkedIn), try to find the full posting on the company's careers page via `WebSearch` for `[Company] careers [role title]`. If found, `WebFetch` that page and merge any additional detail into `jd-raw.md` (cite both sources).
 - **Text pasted:** Accept raw JD text directly from `$ARGUMENTS`.
 
 ### Slug generation
@@ -306,11 +307,26 @@ Update `applications/applications.json`: set `atsScore` to the numeric percentag
 
 ### Cover letter
 
-If cover letter was flagged as required at Stage 1:
+If cover letter was flagged as required at Stage 1, or if Jack requests one:
 
 > "This JD explicitly requires a cover letter. Would you like me to draft one now?"
 
 Do not draft unless Jack confirms. (CLAUDE.md convention #6)
+
+**When Jack confirms**, load and follow `.claude/skills/cover-letter/SKILL.md`:
+
+1. The skill's "Step 0" (application resolution) is already satisfied — the slug is known from this pipeline run.
+2. Read the required inputs (strategy-brief.md, research-brief.md, jd.md, cv-data.json) — all already created by earlier stages.
+3. Draft the cover letter following the skill's Five Elements, voice rules, and formatting spec.
+4. Present the markdown draft to Jack for review. Iterate if requested.
+5. Save as `applications/[slug]/cover-letter.md`.
+6. Convert to PDF:
+   ```bash
+   node .claude/skills/md-to-pdf/scripts/md-to-pdf.cjs \
+     applications/[slug]/cover-letter.md \
+     applications/[slug]/cover-letter-[company]-[YYYY-MM].pdf
+   ```
+7. Add `cover-letter-[company]-[YYYY-MM].pdf` to the Stage 5 summary output file list.
 
 ---
 

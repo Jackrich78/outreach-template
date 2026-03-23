@@ -1,84 +1,28 @@
 # Cover Letter: [Company] — [Role Title]
 *Created: [YYYY-MM-DD]*
 
-> **When to generate:** Only when the JD or application form explicitly requires a cover letter.
-> **Gating rule:** If Section 3 (Company Connection) cannot be grounded in specific facts from the research brief,
-> do NOT generate. Return the flag below instead.
+> **Authority:** `.claude/skills/cover-letter/SKILL.md` — read that skill for methodology,
+> voice rules, quality checklist, and positioning variants. This file is just the output structure.
+>
+> **When to generate:** Only when the JD explicitly requires a cover letter, or Jack requests one.
+> **CLAUDE.md rule #6:** Never generate unprompted.
 
 ---
 
-## AI Agent Instructions
-
-**Required inputs:**
-- `strategy-brief.md` → `narrative_angle` (drives Sections 1 and 4), `star_stories_selected` (drives Section 2), `gaps_to_bridge`
-- `research-brief.md` → `recent_milestones`, `key_technical_details`, `reading_between_the_lines`, hiring manager name if known
-- `jd.md` → primary stated challenge or need; any specific language worth mirroring
-
-**Word limit:** 250–320 words total. Count before outputting. Do not exceed.
-
-**Banned phrases (hard block):**
-architecting, championing, leveraging, demonstrating measurable impact, passionate about,
-excited to, pleased to submit, I am writing to apply, To Whom It May Concern, transformative,
-a track record of, results-driven, thought leader
-
-**SherpasDurden rule (non-negotiable):** Every mention of SherpasDurden must be immediately
-followed by "(3-person specialist consultancy, regulated industries: healthcare, insurance)" —
-no exceptions, no judgment call.
-
-**Section 3 gate:** If the research brief does not contain specific, factual information about
-this company's current products, strategic bets, or technical challenges (generic mission
-statements do not count), stop and output this flag instead of the letter:
-
-> **COVER LETTER NOT GENERATED.** Research brief lacks sufficient company-specific material
-> for Section 3 (Company Connection). Enrich the brief with recent product announcements,
-> strategic moves, or technical context, then re-run.
+**Jack Rich**
+Barcelona, Spain | +34 623 101 789 | jackrich78@gmail.com | linkedin.com/in/jackrich7
 
 ---
 
-## Cover Letter
+[DD Month YYYY]
 
-[Salutation: Use "Dear [Hiring Manager First Name]," if name is found in research brief.
-Otherwise use: "Dear Hiring Team,"]
+[Recipient Name or "Hiring Team"]
+[Company Name]
+[City, Country]
 
-[SECTION 1 — HOOK: 40–60 words]
-[Open cold. Do not start with "I am writing to apply for" or any pleasantry. Begin with
-substance.]
-[Formula: [Company-specific challenge or strategic moment] + [the exact capability Jack has
-that addresses it.]]
-[The reader should know in two sentences why this letter exists. State it directly.]
+Dear [Name / Hiring Team],
 
-[SECTION 2 — PROOF: 80–100 words]
-[One STAR story, written as a narrative arc — not bullet points, not a list of achievements.]
-[Select the single most relevant story from strategy-brief's `star_stories_selected`. A metric
-is required. If no suitable story has a metric, select the next best story that does.]
-[Write it as: "I [built / led / shipped] X. It delivered Y. That experience [revealed / proved /
-taught me] Z — which maps directly to [what this company is doing right now]."
-The Z sentence is the bridge. Without it, the story is just a credential.]
-[If SherpasDurden appears: apply the context rule above immediately after the first mention.]
+[BODY — 250-400 words. See skill for the five elements: Cold Open, Who You Are, What You've Built, Why This Company, Close. Structure is flexible — merge, reorder, adjust lengths as needed.]
 
-[SECTION 3 — COMPANY CONNECTION: 60–80 words]
-[The gating section. Must contain one specific, factual observation about this company —
-drawn from research-brief: a product bet they're making, a market dynamic they're navigating,
-a technical challenge implied by their public strategy, a recent announcement.]
-[Not: "I admire your mission to..." Something precise. Show you understand what problem they
-are actually trying to solve right now, not what their About page says.]
-[Connect this observation to something specific in Jack's background — not generically, but
-showing how the experience maps to their specific situation.]
-[This section must be written from scratch for every application. Never reuse from a previous
-cover letter. If it could appear in a cover letter to a different company in the same sector,
-it is not specific enough.]
-
-[SECTION 4 — CLOSE: 40–60 words]
-[Confident, not supplicant. Oriented outward: what Jack brings to this team, not what Jack
-wants from this company.]
-[One forward-looking sentence. A direct, low-friction invitation to continue the conversation.]
-[Not: "I would be grateful for the opportunity to discuss." Not: "Please find my CV attached."]
-[End on agency, not deference. The last word the reader sees should leave them thinking the
-candidate is certain, not hopeful.]
-
+Best regards,
 Jack Rich
-[email from cv-data.json] | [LinkedIn URL from cv-data.json]
-
----
-
-*Cover letter generated by /apply pipeline | Review Section 3 before submitting*

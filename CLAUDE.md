@@ -44,6 +44,7 @@
 ```
 data/professional-profile.json     ← Master KB: 18 STAR stories + skills — READ-ONLY
 data/cv-data.base.json             ← Base CV template — READ-ONLY, copy per application
+data/qa-bank.json                  ← Q&A response bank — mutable (append/refine, never delete)
 cv-generator/generate-cv.js        ← Node.js DOCX generator (invoke from project root)
 applications/applications.json     ← Master tracker — source of truth
 applications/[slug]/               ← One folder per application
@@ -57,7 +58,7 @@ docs/features/FEAT-000_.../        ← prd.md, working/ (architecture, agent des
 .claude/skills/outreach-drafter/   ← Outreach drafting scaffold (Phase 2)
 ```
 
-Per-application folder: `jd.md` · `research-brief.md` · `strategy-brief.md` · `cv-data.json` · `cv-[co]-[date].docx` · `ats-report.md` · `candidacy-brief.md` · `interview-brief-[stage]-[date].md` · `outreach/`
+Per-application folder: `jd.md` · `research-brief.md` · `strategy-brief.md` · `cv-data.json` · `cv-[co]-[date].docx` · `ats-report.md` · `candidacy-brief.md` · `interview-brief-[stage]-[date].md` · `application-responses.md` · `outreach/`
 
 ---
 
@@ -100,8 +101,9 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 
 | Session type | Load at start | Load JIT |
 |---|---|---|
-| `/apply` | This file + `templates/strategy-brief-template.md` | `data/professional-profile.json` (story matching), `templates/validation-checklist.md` |
-| `/prep` | This file + `applications/[slug]/candidacy-brief.md` | Relevant stories from `professional-profile.json`, `research-brief.md` |
+| `/apply` | This file + `templates/strategy-brief-template.md` | `data/professional-profile.json` (story matching), `data/qa-bank.json` (Stage 5 candidacy brief + portal answers), `templates/validation-checklist.md` |
+| `/prep` | This file + `applications/[slug]/candidacy-brief.md` | Relevant stories from `professional-profile.json`, `data/qa-bank.json` (prior answers by theme), `research-brief.md` |
+| Portal answers | This file + `applications/[slug]/strategy-brief.md` | `data/qa-bank.json` (theme-matched prior answers), `applications/[slug]/candidacy-brief.md` |
 | Writing / outreach | This file (10 voice rules inline) | `content/voice-lexicon-v3.md` (>250 words); `content/brand-voice-v3.md` (positioning) |
 | STAR story / FAANG prep | This file | `data/professional-profile.json` → filter by `faang_dimensions` + `company_modes` |
 | Feature dev (`/build`) | This file + relevant PRD | `.claude/agents/README.md` |
@@ -120,6 +122,7 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 | Source | Authority for |
 |---|---|
 | `data/professional-profile.json` | 18 STAR stories, FAANG dimensions, company modes — READ-ONLY |
+| `data/qa-bank.json` | Q&A response bank — best portal answers + interview prep by theme. Mutable. |
 | `docs/features/FEAT-000_.../prd.md` | Full pipeline spec, applications.json schema, status vocabulary |
 | `.claude/skills/cv-generator/SKILL.md` | CV generator invocation, ATS rules, tailoring patterns |
 | `content/brand-voice-v3.md` | Full voice guide (load JIT for positioning work) |
@@ -132,4 +135,4 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 
 ---
 
-*Last updated: 2026-03-13 (Phase 2: /apply + /prep + specialist agent suite)*
+*Last updated: 2026-03-23 (Phase 2.1: + qa-bank.json for portal answers + interview prep)*
