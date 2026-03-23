@@ -38,6 +38,12 @@ Read `applications/applications.json`. If the slug is not found:
 
 Stop.
 
+If status is `skipped`:
+
+> "Application '[slug]' was evaluated and skipped (not pursued). Research is archived in `applications/archived/[slug]/`. To revisit, move the folder back to `applications/[slug]/` and update status in applications.json."
+
+Stop.
+
 Confirm the application has status `strategy-approved` or later. If status is `discovered` or `researched`:
 
 > "Application '[slug]' hasn't completed the /apply pipeline yet (status: [status]). Run `/apply` first to generate candidacy-brief.md, which this command depends on."

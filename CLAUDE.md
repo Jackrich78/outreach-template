@@ -32,7 +32,7 @@
 6. **NEVER generate cover letter unless the JD explicitly requires one.**
 7. **Application slug format:** `YYYY-MM-DD-[company-slug]-[role-slug]` (date = day application created)
 8. **`applications.json` is source of truth.** `applications.md` is auto-generated — regenerate after every status update.
-9. **Status flow:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen` → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn`
+9. **Status flow:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen` → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn` / `skipped` (terminal — evaluated and intentionally passed; folder moves to `applications/archived/`)
 10. **Amazon "I vs we":** Every action block in STAR stories must use "I" not "we". Review before any LP-heavy application.
 11. **Consultancy framing:** Always lead with "3-person specialist consultancy, regulated industries: healthcare and insurance." Never just "consultant."
 12. **GitHub signal:** The AI Workflow Starter repo (github.com/Jackrich78/project-starter) is the #1 external validation signal. Feature in CV, candidacy brief, and outreach.

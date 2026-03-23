@@ -174,7 +174,7 @@ have WebSearch auto-denied. Do not attempt to delegate research to background ag
    it — regenerate after every status update.
 
 9. **Status flow:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen`
-   → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn`
+   → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn` / `skipped` (terminal — evaluated and intentionally passed; folder moves to `applications/archived/`)
 
 ---
 

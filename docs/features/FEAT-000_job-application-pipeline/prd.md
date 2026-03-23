@@ -124,7 +124,7 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
 {
   "_meta": {
     "version": "1.0.0",
-    "description": "Application tracker. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn.",
+    "description": "Application tracker. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn/skipped.",
     "schema": {
       "slug": "Directory name under applications/ — format: YYYY-MM-DD-[company]-[role-slug]",
       "company": "Company name",
@@ -133,7 +133,7 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
       "contact": "Recruiter or hiring manager name and company",
       "date_found": "ISO date when role discovered",
       "date_applied": "ISO date when CV submitted (null if not yet applied)",
-      "status": "One of: discovered | researched | strategy-approved | applied | phone-screen | interview-1 | interview-2 | offer | rejected | withdrawn",
+      "status": "One of: discovered | researched | strategy-approved | applied | phone-screen | interview-1 | interview-2 | offer | rejected | withdrawn | skipped",
       "ats_score": "Keyword match % achieved (null until checked)",
       "cv_file": "Filename of the generated .docx",
       "notes": "Free text notes",
@@ -159,7 +159,9 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
 }
 ```
 
-**Status values:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen` → `interview-1` → `interview-2` → `offer` → `rejected` → `withdrawn`
+**Status values:** `discovered` → `researched` → `strategy-approved` → `applied` → `phone-screen` → `interview-1` → `interview-2` → `offer` → `rejected` / `withdrawn` / `skipped`
+
+**Terminal statuses:** `rejected`, `withdrawn`, `skipped`. Skipped applications have their folder moved to `applications/archived/[slug]/` — research is preserved but kept out of the active directory.
 
 ### Application folder structure (per role)
 

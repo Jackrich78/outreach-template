@@ -104,7 +104,32 @@ Score Jack's candidacy against this role using `data/professional-profile.json`:
 - **Gaps — minor:** Nice-to-haves Jack doesn't have — low risk
 - **Recommendation:** Apply / Tweak / Skip with rationale
 
-**If Skip is recommended:** Surface the recommendation inline with reasoning. Let Jack override if he chooses to proceed.
+**If Skip is recommended:** Surface the recommendation inline with reasoning, then gate:
+
+```
+1. "Override — proceed to research anyway"
+2. "Skip — archive and move on"
+```
+
+- **Option 1 selected:** Continue to Stage 2 as normal.
+- **Option 2 selected:** Execute skip procedure (see below).
+
+### Skip procedure (used at Stage 1 and Stage 3)
+
+When Jack confirms a skip:
+
+1. Update `applications/applications.json`: set `status` → `skipped`
+2. Move folder: `mv applications/[slug] applications/archived/[slug]`
+3. Regenerate `applications/applications.md`
+4. Output:
+```
+APPLICATION SKIPPED — [slug]
+Fit score:  [X]/100
+Reason:     [1-line from recommendation]
+Research:   preserved in applications/archived/[slug]/
+Tracker:    applications.json updated (status: skipped)
+```
+5. Stop pipeline.
 
 ### Write `applications/[slug]/jd.md`
 
@@ -210,7 +235,7 @@ After presenting the strategy brief, gate with 3 options:
 
 - **Option 1 selected:** Proceed to Stage 4.
 - **Option 2 selected:** Incorporate feedback, regenerate strategy-brief.md, re-present gate. Repeat until approved.
-- **Option 3 selected:** Update `applications/applications.json` status → `discovered`. Stop. Output: "Research saved. Application set to 'discovered'. Run `/apply [JD]` again to restart the pipeline."
+- **Option 3 selected:** Execute skip procedure (defined in Stage 1 above).
 
 **Do not proceed to Stage 4 until Option 1 is explicitly selected.**
 
