@@ -54,3 +54,22 @@ Run for **all applications** (known and unknown companies).
 - C2: Only run if an external recruitment agency is involved. Skip for direct applications.
 - C3: Always run — this surfaces process intelligence no JD will contain (timeline, format, number of rounds)
 - Jack's LinkedIn network connections at [company] require **manual check** — not automated. Flag this in research-brief.md.
+
+---
+
+## Batch D — Salary Intelligence (4 searches, run by salary-researcher agent)
+
+Not run in the main thread. After Batch C, `/apply` spawns the `salary-researcher` agent (foreground) with role context. The agent executes these queries and writes `applications/[slug]/salary-intel.md`.
+
+| Label | Query Pattern |
+|-------|--------------|
+| D1 — company Glassdoor | `site:glassdoor.com "[Company]" [role title] salary OR compensation` |
+| D2 — market benchmark | `"[role title]" [seniority] salary [city OR country] 2025 OR 2026` |
+| D3 — Levels.fyi | `[role title] [Company] salary site:levels.fyi` |
+| D4 — sector band | `"[role title]" [sector] salary range 2025 OR 2026` |
+
+**Notes:**
+- D3: Only useful for tech companies with PM data on Levels.fyi. If no results, note and move on.
+- D2: Use city if known (e.g. "Barcelona", "London"), country otherwise.
+- If JD states a salary range: include it in the synthesis as an anchor, note it explicitly.
+- Currency: infer from location (GBP/EUR/USD). Default EUR for Barcelona-based roles.

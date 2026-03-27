@@ -1,6 +1,6 @@
 ---
 name: job-researcher
-description: Research methodology for job applications — company intelligence, role signals, and network context. Use at Stage 2 of /apply to research the company, role, and people before the strategy brief is drafted. Runs 3 sequential WebSearch batches: Batch A (company deep-dive including Glassdoor), Batch B (role intelligence and compensation), Batch C (network and people signals). Also handles company identity resolution when the JD arrives from a recruitment agency.
+description: Research methodology for job applications — company intelligence, role signals, network context, and salary intelligence. Use at Stage 2 of /apply to research the company, role, and people before the strategy brief is drafted. Runs 3 sequential WebSearch batches in main thread: Batch A (company deep-dive including Glassdoor), Batch B (role intelligence and compensation), Batch C (network and people signals). Batch D (salary intelligence) is delegated to the salary-researcher agent (foreground invocation). Also handles company identity resolution when the JD arrives from a recruitment agency.
 ---
 
 # Job Researcher
@@ -72,6 +72,15 @@ Targets: hiring manager background, recruiter signals, process notes
 
 **Note:** Direct LinkedIn network scan (Jack's 1st/2nd-degree connections at this company) requires manual input from Jack — flag this as: "Jack's LinkedIn network connections at [company] require manual check — not automated."
 
+### Batch D — Salary Intelligence (delegated to salary-researcher agent)
+
+Not run in the main thread. After Batch C completes, `/apply` spawns the `salary-researcher` agent (foreground) with role context. The agent writes `applications/[slug]/salary-intel.md`.
+
+Main thread reads this file and incorporates findings into research-brief.md §7 (SALARY INTELLIGENCE).
+
+See `.claude/agents/salary-researcher.md` for agent definition and output format.
+See `references/query-sets.md` for D1–D4 query patterns.
+
 ## Output
 
 Write to `applications/[slug]/research-brief.md` using `templates/research-brief-template.md`.
@@ -83,7 +92,7 @@ Update `applications/applications.json` status → `researched` after writing.
 ## Quality Rules
 
 - NEVER hallucinate company data — every factual claim must trace to a search result
-- ALWAYS cite sources with URLs in Section 7 (Sources) of research-brief.md
+- ALWAYS cite sources with URLs in Section 8 (Sources) of research-brief.md
 - ALWAYS state what was NOT found — gaps are as useful as findings
 - If a search returns no usable results: note it explicitly and move on — never pad with speculation
 - Glassdoor-specific: extract interview experience reports, hiring timeline, culture reviews, and any interview questions visible in reviews (these are the highest-value signals for interview prep)

@@ -70,6 +70,21 @@
       "last_used": "2026-03-23",
       "times_used": 1,
       "quality_notes": "Authentic and current. Update tool references as they evolve."
+    },
+    {
+      "id": "qa-005",
+      "question_archetype": "Highlight your experience with AI platform or data infrastructure / production platform systems",
+      "themes": ["technical-depth", "hard-problem", "ai-exploration", "gap-bridge"],
+      "answer": "My most direct experience is with production AI systems. At SherpasDurden, a 3-person AI consultancy in regulated industries (healthcare, insurance), I designed and deployed several systems that sit at the platform layer:\n\nA RAG knowledge system for a Dutch occupational health provider: chunking and ingestion pipeline, hybrid semantic and keyword search, and an agent retrieval layer that routes queries to the right source based on question type. In production, handling live caseload with 2-3x throughput improvement.\n\nAn evaluation pipeline for that system covering retrieval accuracy, generation faithfulness, and safety boundaries — built on versioned golden datasets with regression gates that run before any model or prompt change goes live. Achieving 85-90% per-category performance across retrieval, generation, and safety in production.\n\nA reusable multi-agent orchestration framework, open-sourced as AI Workflow Starter (github.com/Jackrich78/project-starter), used across multiple client engagements.\n\nBefore SherpasDurden, I was Group Product Manager for Ocado Technology's Platform team (Oct 2021 – Mar 2023): 4 product teams, ~35 people, explicit mandate around developer productivity and internal platform systems. I owned the tooling and standards layer that engineering teams built on, tracked against deployment cadence and cycle time metrics.\n\nMy production AI experience comes from client engagements rather than an enterprise ML platform team — the scale Skyscanner operates at is part of what makes this role the right next step.",
+      "answer_generalized": "My most direct experience is with production AI systems. At SherpasDurden (3-person AI consultancy, regulated industries: healthcare, insurance), I designed and deployed several systems at the platform layer:\n\nA RAG knowledge system for a [INDUSTRY] provider: chunking and ingestion pipeline, hybrid semantic and keyword search, agent retrieval layer routing queries by question type. In production with [METRIC] improvement.\n\nAn evaluation pipeline covering retrieval accuracy, generation faithfulness, and safety — versioned golden datasets with regression gates before any model or prompt change goes live. [PERFORMANCE METRIC] across all evaluation categories.\n\nA reusable multi-agent orchestration framework, open-sourced as AI Workflow Starter (github.com/Jackrich78/project-starter).\n\nBefore SherpasDurden, Group Product Manager for [COMPANY]'s Platform team ([DATES]): [TEAM SIZE], developer productivity as the explicit mandate. Owned the tooling and standards layer that engineering teams built on, tracked against deployment cadence and cycle time metrics.\n\nMy production AI experience comes from client engagements rather than an enterprise ML platform team — [COMPANY]'s scale is part of what makes this role the right next step.",
+      "story_ids": ["story-001", "story-016", "story-015", "story-006"],
+      "source_application": "2026-03-26-skyscanner-principal-pm-ai-platform",
+      "source_type": "portal",
+      "word_count": 238,
+      "created": "2026-03-26",
+      "last_used": "2026-03-26",
+      "times_used": 1,
+      "quality_notes": "Good gap-bridge structure — leads with what's real, ends with honest scale framing that reframes the gap as motivation. Reusable for any AI platform PM or ML infrastructure role."
     }
   ]
 }

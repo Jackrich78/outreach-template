@@ -137,7 +137,8 @@ applications/[slug]/cv-[co]-[date].docx ← Generated output
       "ats_score": "Keyword match % achieved (null until checked)",
       "cv_file": "Filename of the generated .docx",
       "notes": "Free text notes",
-      "outcome": "Final outcome once closed: offered | rejected | withdrawn | hired"
+      "outcome": "Final outcome once closed: offered | rejected | withdrawn | hired",
+      "salary_range": "Structured salary intelligence (from salary-researcher agent). null = not researched. Object: { min (int), max (int), currency (GBP|EUR|USD), basis ('annual'), confidence ('low'|'medium'|'high'), sources (string[]), ask (int|null), notes (string) }"
     }
   },
   "applications": [

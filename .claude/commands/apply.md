@@ -8,7 +8,7 @@ argument-hint: [JD URL or paste JD text]
 
 Running the full application pipeline for: **$ARGUMENTS**
 
-**Critical constraint:** All research (WebSearch) and all file creation must run in the **main thread**. Never spawn Task sub-agents for any part of this pipeline.
+**Critical constraint:** All research (WebSearch) and all file creation must run in the **main thread**. Never spawn background Task sub-agents. Exception: the `salary-researcher` agent is invoked as a **foreground Agent** (main thread waits for completion) — this is not a background process.
 
 ---
 
@@ -67,7 +67,8 @@ Read `applications/applications.json`, append a new entry:
   "fitScore": null,
   "atsScore": null,
   "recruiterContact": null,
-  "referralNotes": null
+  "referralNotes": null,
+  "salary_range": null
 }
 ```
 
@@ -142,7 +143,7 @@ Update `applications/applications.json`: set `fitScore` to the numeric score.
 
 ## Stage 2: Research
 
-**3 sequential WebSearch batches. Main thread only. No Task sub-agents.**
+**3 sequential WebSearch batches run in main thread. Salary intelligence (Batch D) is delegated to the `salary-researcher` agent (foreground invocation — main thread waits for completion).**
 
 Reference: `@.claude/skills/job-researcher/SKILL.md` and `@.claude/skills/job-researcher/references/query-sets.md` for exact query patterns.
 
@@ -186,11 +187,29 @@ Targets: hiring manager background (if name identifiable), recruiter background 
 
 **Always flag in research-brief.md:** "Jack's LinkedIn network connections at [company] require manual check — not automated."
 
+### Batch D — Salary Intelligence (salary-researcher agent)
+
+Spawn `salary-researcher` agent (foreground — wait for completion before proceeding) with the following context:
+
+```
+- Company: [company name from Stage 1]
+- Role: [role title] | Seniority: [seniority level]
+- Location: [location / remote status from JD]
+- Currency: [infer from location — GBP for UK, EUR for EU/Barcelona, USD for US]
+- Sector: [sector from JD]
+- JD salary range: [stated range from Stage 1 parse, or "not disclosed"]
+- Output path: applications/[slug]/salary-intel.md
+```
+
+Wait for agent completion before writing research-brief.md.
+
 ### Write `applications/[slug]/research-brief.md`
 
 Use `templates/research-brief-template.md`. Section headers must match template exactly — do not rename or reorder.
 
-Cite all sources with URLs in Section 7 (Sources). Every factual claim must trace to a search result.
+Read `applications/[slug]/salary-intel.md` and populate §7 SALARY INTELLIGENCE. If salary-intel.md is missing or empty, note "Salary research unavailable" in §7.
+
+Cite all sources with URLs in Section 8 (Sources). Every factual claim must trace to a search result.
 
 Update `applications/applications.json` status → `researched`.
 
@@ -353,6 +372,23 @@ Update `applications/applications.json`:
 - Populate: recruiterContact, referralNotes (if applicable)
 - Confirm: fitScore and atsScore are populated
 
+Read `applications/[slug]/salary-intel.md` and populate `salary_range`:
+
+```json
+{
+  "min": [numeric min from "What to Quote" range],
+  "max": [numeric max from "What to Quote" range],
+  "currency": "[GBP|EUR|USD]",
+  "basis": "annual",
+  "confidence": "[low|medium|high]",
+  "sources": ["[source1]", "[source2]"],
+  "ask": null,
+  "notes": "[location/remote adjustment note, 1 sentence]"
+}
+```
+
+If salary-intel.md was not written (e.g. agent failed or returned no results), set `salary_range: null`.
+
 Regenerate `applications/applications.md` from the updated JSON. This file is auto-generated — regenerate completely, do not patch manually.
 
 ### Summary output
@@ -373,6 +409,7 @@ Files created:
   ✓ applications/[slug]/strategy-brief.md
   ✓ applications/[slug]/cv-data.json
   ✓ applications/[slug]/cv-jack-[company]-[YYYY-MM].docx
+  ✓ applications/[slug]/salary-intel.md
   ✓ applications/[slug]/ats-report.md
   ✓ applications/[slug]/candidacy-brief.md
 

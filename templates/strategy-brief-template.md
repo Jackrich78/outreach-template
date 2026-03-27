@@ -61,6 +61,17 @@ From `data/professional-profile.json` — pick 5-8 most relevant.
 
 ---
 
+## Salary Ask
+
+**Quote range:** [from research-brief §7]
+**Floor:** [minimum — below this, negotiate hard or withdraw]
+**Confidence:** [low | medium | high]
+**JD stated:** [Yes: X–Y | No: not disclosed]
+
+[ ] Confirmed — know what to quote before submitting
+
+---
+
 ## ATS Target
 
 **Target:** ≥70% keyword match

@@ -1,9 +1,9 @@
 {
   "_meta": {
     "version": "1.0.0",
-    "description": "Application tracker. One entry per job application. Status flows: discovered → researched → strategy-approved → applied → phone-screen → interview-1 → interview-2 → offer → rejected/withdrawn/skipped.",
+    "description": "Application tracker. One entry per job application. Status flows: discovered \u2192 researched \u2192 strategy-approved \u2192 applied \u2192 phone-screen \u2192 interview-1 \u2192 interview-2 \u2192 offer \u2192 rejected/withdrawn/skipped.",
     "schema": {
-      "slug": "Directory name under applications/ — format: YYYY-MM-DD-[company]-[role-slug]",
+      "slug": "Directory name under applications/ \u2014 format: YYYY-MM-DD-[company]-[role-slug]",
       "company": "Company name",
       "role": "Job title as posted",
       "source": "Where you found the role (LinkedIn / referral / recruiter / direct)",
@@ -14,7 +14,8 @@
       "ats_score": "Keyword match % achieved (null until checked)",
       "cv_file": "Filename of the generated .docx",
       "notes": "Free text notes",
-      "outcome": "Final outcome once closed: offered | rejected | withdrawn | hired"
+      "outcome": "Final outcome once closed: offered | rejected | withdrawn | hired",
+      "salary_range": "Structured salary intelligence (from salary-researcher agent). null = not researched. Object: { min (int), max (int), currency (GBP|EUR|USD), basis (annual), confidence (low|medium|high), sources (string[]), ask (int|null), notes (string) }"
     }
   },
   "applications": [
@@ -29,8 +30,9 @@
       "status": "applied",
       "ats_score": null,
       "cv_file": "cv-jack-feedzai-2026-02.docx",
-      "notes": "Recruiter (Andy at MERJE) confirmed hiring manager will be in touch. Awaiting hiring manager outreach. Senior Product Lead managing ~15 PMs. AI/agentic focus. Remote, Europe-preferred. £150k+ expected.",
-      "outcome": null
+      "notes": "Recruiter (Andy at MERJE) confirmed hiring manager will be in touch. Awaiting hiring manager outreach. Senior Product Lead managing ~15 PMs. AI/agentic focus. Remote, Europe-preferred. \u00a3150k+ expected.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "alignerr-ai-safety-analyst-2026-03",
@@ -44,12 +46,13 @@
       "ats_score": 100,
       "cv_file": "cv-jack-alignerr-2026-03.docx",
       "fit_score": 50,
-      "notes": "Fit 50/100 — Tweak. ATS 100%. Borderline data labelling exclusion. Red-teaming angle differentiates slightly. Primary upside: income stacking + automation exploration. Entry-level, $40-120/hr (Glassdoor avg $29/hr). Two sibling roles (Product Review Analyst, AI Training Specialist) evaluated and skipped. Glassdoor 2.1/5 — payment and deactivation concerns.",
-      "outcome": null
+      "notes": "Fit 50/100 \u2014 Tweak. ATS 100%. Borderline data labelling exclusion. Red-teaming angle differentiates slightly. Primary upside: income stacking + automation exploration. Entry-level, $40-120/hr (Glassdoor avg $29/hr). Two sibling roles (Product Review Analyst, AI Training Specialist) evaluated and skipped. Glassdoor 2.1/5 \u2014 payment and deactivation concerns.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "quik-hire-staffing-product-validation-expert-2026-03",
-      "company": "Quik Hire Staffing (agency — real employer unknown)",
+      "company": "Quik Hire Staffing (agency \u2014 real employer unknown)",
       "role": "Product Validation Expert (Remote)",
       "source": "LinkedIn",
       "contact": null,
@@ -59,8 +62,9 @@
       "ats_score": 100,
       "cv_file": "cv-jack-quik-hire-staffing-2026-03.docx",
       "fit_score": 68,
-      "notes": "Fit 68/100 — Apply. ATS 100%. Hourly contract, 15+ hrs/week, remote. Staffing agency (real employer unknown — likely companion AI company). Strong skills match on AI evaluation + UX research. Strategic value: high (skill building, automation potential, stackable). Compensation floor: €50/hr.",
-      "outcome": null
+      "notes": "Fit 68/100 \u2014 Apply. ATS 100%. Hourly contract, 15+ hrs/week, remote. Staffing agency (real employer unknown \u2014 likely companion AI company). Strong skills match on AI evaluation + UX research. Strategic value: high (skill building, automation potential, stackable). Compensation floor: \u20ac50/hr.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "humiint-fractional-cco-2026-03",
@@ -74,8 +78,9 @@
       "ats_score": 100,
       "cv_file": "cv-jack-humiint-2026-03.docx",
       "fit_score": 52,
-      "notes": "Fit 52/100 — Tweak. ATS 100%. Early-stage professional services marketplace (two-sided: businesses + professionals). Fractional CCO to build CS function from zero. Critical gap: no churn/retention strategy evidence — bridged via NPS detractor theming. Key ambiguity: 'set own pricing' may indicate marketplace listing vs direct engagement — clarify before submitting. Fractional CCO market rate: $12k-$25k/month.",
-      "outcome": null
+      "notes": "Fit 52/100 \u2014 Tweak. ATS 100%. Early-stage professional services marketplace (two-sided: businesses + professionals). Fractional CCO to build CS function from zero. Critical gap: no churn/retention strategy evidence \u2014 bridged via NPS detractor theming. Key ambiguity: 'set own pricing' may indicate marketplace listing vs direct engagement \u2014 clarify before submitting. Fractional CCO market rate: $12k-$25k/month.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "2026-03-23-elevenlabs-fde-strategist",
@@ -89,8 +94,9 @@
       "ats_score": 100,
       "cv_file": "cv-jack-elevenlabs-2026-03.docx",
       "fit_score": 82,
-      "notes": "Fit 82/100 — Apply. ATS 100%. Direct ElevenLabs platform production experience (voice agent + Dutch tool calling). SherpasDurden work IS the FDE role from the customer side. Barcelona location perfect match. $11B AI-native, $330M ARR, IPO trajectory. Interview: 5 rounds, ~4-5 weeks, case study + founder interview. No critical gaps.",
-      "outcome": null
+      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Direct ElevenLabs platform production experience (voice agent + Dutch tool calling). SherpasDurden work IS the FDE role from the customer side. Barcelona location perfect match. $11B AI-native, $330M ARR, IPO trajectory. Interview: 5 rounds, ~4-5 weeks, case study + founder interview. No critical gaps.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "2026-03-23-hopper-principal-pm-ai-travel",
@@ -104,8 +110,9 @@
       "ats_score": 65,
       "cv_file": "cv-jack-hopper-2026-03.docx",
       "fit_score": 52,
-      "notes": "Fit 52/100 — Tweak. ATS 65% (below 70% threshold — honest representation, missing predictive/anomaly/drift/pricing keywords that Jack hasn't demonstrated). Two critical gaps: no predictive systems/anomaly detection, no pricing/marketplace intelligence. Strong on AI-native product ownership, model evaluation, cross-functional leadership. Company in transition (Capital One acquiring tech + 150 employees). €90-150K + pre-IPO equity. 6-stage interview with take-home + VP bar raiser.",
-      "outcome": null
+      "notes": "Fit 52/100 \u2014 Tweak. ATS 65% (below 70% threshold \u2014 honest representation, missing predictive/anomaly/drift/pricing keywords that Jack hasn't demonstrated). Two critical gaps: no predictive systems/anomaly detection, no pricing/marketplace intelligence. Strong on AI-native product ownership, model evaluation, cross-functional leadership. Company in transition (Capital One acquiring tech + 150 employees). \u20ac90-150K + pre-IPO equity. 6-stage interview with take-home + VP bar raiser.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "2026-03-23-artificial-labs-forward-deployed-engineer",
@@ -119,8 +126,9 @@
       "ats_score": null,
       "cv_file": null,
       "fit_score": 38,
-      "notes": "Fit 38/100 — Skip. Two critical gaps: no professional software engineering experience, no functional programming (Brossa). Core role activity is writing code, not product strategy. London hybrid 2-3 days/week. ElevenLabs FDE-Strategist (82/100) is the stronger FDE match.",
-      "outcome": null
+      "notes": "Fit 38/100 \u2014 Skip. Two critical gaps: no professional software engineering experience, no functional programming (Brossa). Core role activity is writing code, not product strategy. London hybrid 2-3 days/week. ElevenLabs FDE-Strategist (82/100) is the stronger FDE match.",
+      "outcome": null,
+      "salary_range": null
     },
     {
       "slug": "2026-03-23-hostaway-internal-ai-tools-specialist",
@@ -130,12 +138,13 @@
       "contact": null,
       "date_found": "2026-03-23",
       "date_applied": "2026-03-23",
-      "status": "applied",
+      "status": "rejected",
       "ats_score": 100,
       "cv_file": "cv-jack-hostaway-2026-03.docx",
       "fit_score": 70,
-      "notes": "Fit 70/100 — Tweak. ATS 100%. Skills match very strong (API, Python/JS, LLMs, prompt engineering, automation). Listed as entry-level but Jack massively overqualified. Positioning as fractional/part-time. Remote Europe, $1B unicorn vacation rental SaaS. Hostaway AI is #1 company priority. 22 days avg hiring process. Cover letter + CV submitted via LinkedIn.",
-      "outcome": null
+      "notes": "Fit 70/100 \u2014 Tweak. ATS 100%. Skills match very strong (API, Python/JS, LLMs, prompt engineering, automation). Listed as entry-level but Jack massively overqualified. Positioning as fractional/part-time. Remote Europe, $1B unicorn vacation rental SaaS. Hostaway AI is #1 company priority. 22 days avg hiring process. Cover letter + CV submitted via LinkedIn.",
+      "outcome": "Rejected \u2014 did not progress past application stage.",
+      "salary_range": null
     },
     {
       "slug": "2026-03-23-best-practice-network-ai-automation-tutor",
@@ -149,8 +158,259 @@
       "ats_score": 73,
       "cv_file": "cv-jack-bpn-ai-automation-tutor-2026-03.docx",
       "fit_score": 28,
-      "notes": "Fit 28/100 — Tweak. ATS 73%. Education training company, DfE-accredited, 542 employees, $11.1M rev. Fractional AI industry expert pitch via Indeed. Cover letter + CV submitted. Gov Level 4 AI standard launched 17 Mar 2026. BPN actively launching AI apprenticeship programmes.",
-      "outcome": null
+      "notes": "Fit 28/100 \u2014 Tweak. ATS 73%. Education training company, DfE-accredited, 542 employees, $11.1M rev. Fractional AI industry expert pitch via Indeed. Cover letter + CV submitted. Gov Level 4 AI standard launched 17 Mar 2026. BPN actively launching AI apprenticeship programmes.",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-23-gitlab-principal-pm-ai-control-plane",
+      "company": "GitLab",
+      "role": "Principal Product Manager, AI Control Plane and Guardrails",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-23",
+      "date_applied": "2026-03-23",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-gitlab-2026-03.docx",
+      "fit_score": 62,
+      "notes": "Fit 62/100 \u2014 Tweak. ATS 100%. Applied via Greenhouse with CV + cover letter. Critical gap: no direct governance/admin/control-plane product experience. Strong bridges: design system governance, multi-tenant RBAC, AI compliance frameworks. GitLab all-remote, Spain eligible. $180-250K USD base (US) + equity. Reports to VP Product AI. Greenfield mandate \u2014 Enterprise Guardrails named as top pillar at Feb 2026 Transcend event. 99 applicants, ~32 day hiring process. Interview: recruiter screen \u2192 HM \u2192 deep dive \u2192 related team \u2192 VP Product. Take-home assignment likely.",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-23-acronis-senior-pm-ai",
+      "company": "Acronis",
+      "role": "Senior Product Manager - AI",
+      "source": "LinkedIn",
+      "contact": "Mihaela Contescu (Global TA @ Acronis)",
+      "date_found": "2026-03-23",
+      "date_applied": "2026-03-24",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-acronis-2026-03.docx",
+      "fit_score": 80,
+      "notes": "Fit 80/100 \u2014 Apply. ATS 100%. Applied via Workday portal. Strong match: LLM/agentic AI/multi-agent orchestration/RAG/AI evaluation all directly demonstrated. Platform thinking from Ocado GPM. Barcelona perfect match. Notable gaps: cybersecurity domain (preferred, bridgeable via regulated-industry transfer), 18 months vs 3+ years AI PM (depth compensates), no fine-tuning. Acronis 1,800+ employees, Swiss HQ, $658M raised, 20K MSP partners. AI is becoming core platform capability. Interview: ~25-33 days, expect broader scope than JD. Recruiter: Mihaela Contescu.",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-23-evinova-ai-solutions-architect",
+      "company": "Evinova (AstraZeneca)",
+      "role": "Associate Principal AI Solutions Architect",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-23",
+      "date_applied": "2026-03-24",
+      "status": "applied",
+      "ats_score": 78,
+      "cv_file": "cv-jack-evinova-2026-03.docx",
+      "fit_score": 52,
+      "notes": "Fit 52/100 \u2014 Tweak (override). ATS 78%. Notable gaps (not critical): Python framed as 'Rapid Prototyping for PoCs/MVPs'; pharma domain is 'willing to develop' (learnable). Strong on: Claude Code (explicitly listed), client-facing AI consulting, agentic AI/RAG production, regulated healthcare, Barcelona. Applied via AstraZeneca careers portal with CV + cover letter. Evinova AZ health-tech subsidiary, Feb 2026 Astellas/BMS partnerships. ~36 day avg hiring. Salary est \u20ac65-100K.",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-23-dow-jones-principal-pm-ai-platform",
+      "company": "Dow Jones",
+      "role": "Principal Product Manager, AI Platform",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-23",
+      "date_applied": "2026-03-24",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-dow-jones-2026-03.docx",
+      "fit_score": 84,
+      "notes": "Fit 84/100 \u2014 Apply. ATS 100% (15/15 JD must-haves). Applied via Workday 2026-03-24. Strong match: RAG production (story-001), AI evaluation frameworks (story-016), system prompt strategy (story-022/015), stakeholder mgmt (story-018/005), GPM leadership at scale (story-005/006). Product is almost certainly Factiva Smart Summary (RAG + Google Gemini, 8K+ licensed sources). Likely HM: Stefan Ritter (VP Product, B2B Platform, Barcelona \u2014 CPO Immersive Labs \u2192 VP SAP \u2192 Columbia MBA). Notable gaps: no news/media domain (bridgeable via regulated-industry framing), PM timeline 10 years product-adjacent. Barcelona office: 4.6/5 WLB, 83% recommend. Interview: ~39 days avg, difficulty 2.82/5. Salary: \u20ac92-124K (Principal PM Barcelona range).",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-24-payhawk-product-marketing-manager",
+      "company": "Payhawk",
+      "role": "Product Marketing Manager",
+      "source": "Wellfound",
+      "contact": null,
+      "date_found": "2026-03-24",
+      "date_applied": null,
+      "status": "skipped",
+      "ats_score": null,
+      "cv_file": null,
+      "fit_score": 39,
+      "notes": "Fit 39/100 \u2014 Skip. Product Marketing Manager role, not Product Manager. Two critical gaps: no product marketing experience (0 years PMM vs 7 years PM), no content creation portfolio (white papers, ROI calculators, sales enablement). AI tools requirement was a strong match but insufficient to bridge core PMM skill gaps. Barcelona, Payhawk (Lightspeed-backed fintech SaaS, 32 countries).",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-25-back-market-senior-pm-care-platform",
+      "company": "Back Market",
+      "role": "Senior Product Manager - Care Platform",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-25",
+      "date_applied": "2026-03-25",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-back-market-2026-03.docx",
+      "fit_score": 82,
+      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Applied via Ashby portal with CV + cover letter. No critical gaps. Strong: internal platform PM at Ocado (design system, franchise architecture), AI agent deployment in care contexts (SherpasDurden EVI voice + knowledge base), eCommerce at scale (\u00a3100M Ocado platform), sustainability authentic match (BSc Product Design, LCA, Innate Nutrition, genuine passion for circular economy). Notable: no prior care/support platform title \u2014 bridge via SherpasDurden AI-for-support deployments. Barcelona location confirmed eligible (Paris primary). B Corp 93.2. 32-day avg hiring, 2.65/5 difficulty. Comp rated 3.3/5 on Glassdoor \u2014 probe at offer stage.",
+      "outcome": null,
+      "salary_range": {
+        "min": 85000,
+        "max": 95000,
+        "currency": "EUR",
+        "basis": "annual",
+        "confidence": "medium",
+        "sources": [
+          "glassdoor.com/Salary/Back-Market-Salaries-E1780208.htm",
+          "glassdoor.com/Salaries/barcelona-senior-product-manager-salary",
+          "payscale.com/research/ES/Job=Senior_Product_Manager/Salary/1fb26f79/Barcelona",
+          "ravio.com/blog/product-manager-salary-trends"
+        ],
+        "ask": null,
+        "notes": "Barcelona Senior PM market \u20ac70\u201395K. Back Market comp rated 3.3/5 \u2014 below-market reputation; probe Paris vs Barcelona rate basis before accepting. Floor \u20ac75K."
+      }
+    },
+    {
+      "slug": "2026-03-25-semianalysis-research-analyst-energy",
+      "company": "SemiAnalysis",
+      "role": "Research Analyst - Energy",
+      "source": "Dover",
+      "contact": null,
+      "date_found": "2026-03-25",
+      "date_applied": null,
+      "status": "skipped",
+      "ats_score": null,
+      "cv_file": null,
+      "fit_score": 34,
+      "notes": "Fit 34/100 \u2014 Skip. Four critical gaps: no equity research experience, no U.S. power system domain expertise (ISOs, IPPs, PUCs, grid constraints), no energy financial modelling, no institutional investor research experience. Jack's AI/datacenter depth is the only strong match but covers ~30% of the role. SemiAnalysis network is excellent \u2014 cold outreach on AI infrastructure research is worth considering.",
+      "outcome": null,
+      "salary_range": null
+    },
+    {
+      "slug": "2026-03-26-skyscanner-principal-pm-ai-platform",
+      "company": "Skyscanner",
+      "role": "Principal Product Manager, AI Platform",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-26",
+      "date_applied": "2026-03-26",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-skyscanner-2026-03.docx",
+      "fit_score": 78,
+      "notes": "Fit 78/100 \u2014 Apply. ATS 100% (15/15 JD must-haves). Barcelona match. Strong: RAG/LLM/eval frameworks (story-016, story-001), developer productivity platform mandate at Ocado (GPM Platform, DORA-aligned OKR bullet), AI Workflow Starter (developer tooling credential). Notable gaps bridged: DORA/Core4 vocabulary added; model registry framed as eval-as-CI/CD. Internal developer platform PM at ~100M-user travel company. OpenAI partnership. 200+ applicants. Avg 32 days hiring, 2.82/5 difficulty. Salary not stated; quote \u20ac110-130K (market range \u20ac92-137K Barcelona Principal PM; Skyscanner 4/5 comp, +10% above market).",
+      "outcome": null,
+      "salary_range": "\u20ac110,000 \u2013 \u20ac130,000"
+    },
+    {
+      "slug": "2026-03-26-elastic-principal-pm-observability-ai",
+      "company": "Elastic",
+      "role": "Principal Product Manager AI-driven, Observability",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-26",
+      "date_applied": "2026-03-26",
+      "status": "applied",
+      "ats_score": 94,
+      "cv_file": "cv-jack-elastic-2026-03.docx",
+      "fit_score": 76,
+      "notes": "Fit 76/100 \u2014 Apply. ATS 94%. No critical gaps \u2014 JD explicitly offers OR condition (AI/ML OR Observability focus); Jack qualifies via AI/ML track. Strong on: production RAG/eval/multi-agent (stories 001, 015, 016), \u00a3100M GPM scope, Barcelona location confirmed eligible. Notable gaps: no IT observability domain (log analytics, SRE, APM) \u2014 bridged via AI observability framing and JD OR condition; no Elastic tooling experience. Likely HM: Tanya Bragin (VP Product, Observability). New VP PM Guido Deinhammer joined Sept 2025 from Dynatrace \u2014 direct competitor push. ~32 day hiring process, expect mock presentation (~60 min PM case). Elastic is Gartner Leader in 2026 Observability MQ. Multiple Observability PM hires happening simultaneously \u2014 team expansion signal. Barcelona HQ in Entegra building (new 2025). Salary not stated. Greenhouse ATS.",
+      "outcome": null,
+      "salary_range": {
+        "min": 100000,
+        "max": 145000,
+        "currency": "EUR",
+        "basis": "annual",
+        "confidence": "medium",
+        "sources": [
+          "glassdoor.com/Salary/Elastic-Principal-Product-Manager-Salaries-E751551",
+          "glassdoor.com/Salaries/barcelona-spain-principal-product-manager-salary",
+          "levels.fyi/companies/elastic/salaries/product-manager",
+          "digitaldefynd.com/IQ/ai-salaries-in-europe/"
+        ],
+        "ask": 130000,
+        "notes": "JD salary not disclosed. Barcelona Principal PM market median \u20ac104,750 (Glassdoor, 14 salaries, Oct 2025); 75th pct \u20ac124,375. AI specialisation +10-15%. Elastic US data ($198K-$304K base) not directly applicable. Elastic may use EMEA banding anchored to London \u2014 if so, effective rate could be 10-15% higher. Ask \u20ac130K base. If EMEA-banded to London, equivalent ask is \u00a3135K-\u00a3155K GBP. Do not trade base for equity without understanding ESTC vesting structure."
+      }
+    },
+    {
+      "slug": "2026-03-26-monzo-senior-pm-eu",
+      "company": "Monzo",
+      "role": "Senior Product Manager, EU",
+      "source": "referral",
+      "contact": "Ricardo (former Ocado manager, now at Monzo — shared role directly)",
+      "date_found": "2026-03-26",
+      "date_applied": null,
+      "status": "strategy-approved",
+      "ats_score": 92,
+      "cv_file": "cv-jack-monzo-2026-03.docx",
+      "fit_score": 77,
+      "notes": "Fit 77/100 — Apply. ATS 92%. Referral from Ricardo (former direct manager at Ocado, now at Monzo). EU banking licence secured Dec 2025; Barcelona hub active. Personalisation top ML investment area (Nov 2025 blog). Story calibration: story-008 honest (product experience layer for recommendations, observed £3.50 improvement — not A/B test); story-019 supporting context only (UX lead's domain, Ricardo was boss). No banking domain — bridge via regulated consumer platform. Interview: recruiter call → HM → 3 finals (project walkthrough + case study + leadership). ~4-6 weeks.",
+      "outcome": null,
+      "salary_range": {
+        "min": 95000,
+        "max": 115000,
+        "currency": "GBP",
+        "basis": "annual",
+        "confidence": "medium",
+        "sources": ["glassdoor.com/Salary/Monzo-Bank-Senior-Product-Manager-Salaries", "levels.fyi/companies/monzo/salaries/product-manager/levels/l5"],
+        "ask": 100000,
+        "notes": "London-benchmarked: £95K-£115K. Barcelona-scoped: €90K-€105K. Monzo EU hub too new for Barcelona-specific data. Do not open with Barcelona-local discount. Pre-IPO equity additive."
+      }
+    },
+    {
+      "slug": "2026-03-27-flyboard-ai-deployment-strategist",
+      "company": "Flyboard AI",
+      "role": "AI Deployment Strategist",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-27",
+      "date_applied": null,
+      "status": "strategy-approved",
+      "ats_score": 100,
+      "cv_file": "cv-jack-flyboard-2026-03.docx",
+      "fit_score": 62,
+      "notes": "Fit 62/100 — Tweak. ATS 100%. Founded 2024, 4-10 people, Barcelona. Elite founding team: Edu (BCG/Stanford MBA/Harvard MPA/Cruise/Fasty), Max (HV Capital/Stanford GSB), Jaime (21 Buttons founder, €10M raise). Production voice + text agents for mid-market/enterprise Europe + LATAM. EU-first data handling. Undisclosed funding. This role is a delivery-capacity hire. Jack's SherpasDurden work (EVI voice agent: ElevenLabs, Dutch, healthcare, 60% cost reduction) is direct evidence. CV title: FORWARD DEPLOYED ENGINEER. Notable: Jack runs a competing service — positioned as wanting proprietary platform + team over solo consulting. Salary: €70-85K + equity (low confidence). Interview: likely founder-led, practical deployment challenge.",
+      "outcome": null,
+      "salary_range": {
+        "min": 70000,
+        "max": 85000,
+        "currency": "EUR",
+        "basis": "annual",
+        "confidence": "low",
+        "sources": [
+          "ziprecruiter.com/Salaries/Forward-Deployed-Engineer-Salary",
+          "glassdoor.com/Salaries/barcelona-spain-ai-engineer-salary",
+          "elevenlabs.io/careers/deployment-strategist-spain"
+        ],
+        "ask": null,
+        "notes": "No Flyboard salary data. Range derived from Barcelona AI engineer baseline (~€51K) + FDE premium (25-40%) + ElevenLabs Spain comparable (undisclosed). Equity is the intended upside — push for clarity on stake %, cliff, vest schedule before any base trade-off."
+      }
+    },
+    {
+      "slug": "2026-03-26-preply-senior-manager-product-strategy-operations",
+      "company": "Preply",
+      "role": "Senior Product Strategy & Operations Manager",
+      "source": "LinkedIn",
+      "contact": null,
+      "date_found": "2026-03-26",
+      "date_applied": "2026-03-26",
+      "status": "applied",
+      "ats_score": 100,
+      "cv_file": "cv-jack-preply-2026-03.docx",
+      "fit_score": 74,
+      "notes": "Fit 74/100 \u2014 Apply. CPO direct report (Josh Crossick \u2014 CPO since ~2022, ex-letgo CPO, Hotels.com VP Product). First hire for this function. $1.2B unicorn, $150M Series D Jan 2026, EBITDA-positive. Barcelona hub. Jack has previously interviewed at Preply (aptitude/cognitive testing process). Glassdoor Barcelona 3.9/5, 74% recommend, ~19 day avg hiring, 2.62/5 difficulty. Salary est \u20ac90-110K + equity.",
+      "outcome": null,
+      "salary_range": {
+        "min": 90000,
+        "max": 110000,
+        "currency": "EUR",
+        "basis": "annual",
+        "confidence": "medium",
+        "ask": 100000,
+        "notes": "JD salary not disclosed. Preply PM median ~\u20ac82-116K (Levels.fyi). CPO direct report + first hire for function justifies upper band. Ask \u20ac100K base. Equity confirmed in JD."
+      }
     }
   ]
 }

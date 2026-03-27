@@ -95,7 +95,21 @@
 
 ---
 
-## 7. SOURCES
+## 7. SALARY INTELLIGENCE
+*(Sourced from salary-intel.md — populated by salary-researcher agent)*
+
+**Market range:** [currency] X – Y (annual)
+**Company signal:** [Glassdoor data for this employer | "Limited data"]
+**Location factor:** [Barcelona/remote adjustment vs base market]
+**JD stated:** [X – Y | "Not disclosed"]
+**Confidence:** [low | medium | high]
+
+**What to quote:** [currency] X,000 – Y,000
+**Rationale:** [1–2 sentences from salary-intel.md]
+
+---
+
+## 8. SOURCES
 
 - [Source name](URL)
 - [Source name](URL)

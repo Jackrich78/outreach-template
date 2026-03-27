@@ -1,0 +1,255 @@
+================================================================================
+AI EVALUATION FRAMEWORKS: 30-MINUTE PRE-INTERVIEW BRIEFING
+================================================================================
+
+READ THIS 30 MINUTES BEFORE YOUR INTERVIEW.
+
+================================================================================
+YOUR CORE STORY (2 minutes, no notes)
+================================================================================
+
+"I led evaluation for a production RAG system serving customer support.
+
+Problem: Offline metrics showed 92% faithfulness, but users reported
+hallucinations. Gap between offline and online.
+
+Diagnosis: I ran shadow eval on production traffic. Found that 20% of real
+queries were outside the domain of my golden dataset. My judge LLM was
+overconfident on out-of-distribution examples.
+
+Solution: I separated eval and optimization teams to prevent label leakage.
+I evolved the golden dataset with production failures: 50 initial examples
+→ 200+ examples over 3 months. I measured offline-to-online correlation.
+
+Impact: Correlation improved from 0.6 → 0.82. We felt confident shipping
+changes based on offline evals because we validated the correlation.
+
+Trade-off: The cost was longer iteration cycles (2 weeks instead of 3 days).
+The benefit: zero user-facing quality regressions over 6 months."
+
+Practice this now. Say it out loud. Time yourself (target: 90 seconds).
+
+================================================================================
+THE 4 RAGAS METRICS (MEMORIZE THIS)
+================================================================================
+
+Context Precision:   Retriever ranking (relevant chunks at top?)     ≥0.75
+Context Recall:     Retriever completeness (all needed info found?) ≥0.80
+Faithfulness:       Generation grounding (no hallucinations?)        ≥0.85
+Answer Relevance:   Does answer address the query?                  ≥0.80
+
+Quick diagnostic:
+- Low precision/recall → retrieval problem
+- Low faithfulness → generation problem (model ignoring context)
+- Low answer relevance → wrong question answered
+
+================================================================================
+THE 3-LAYER EVALUATION STACK
+================================================================================
+
+OFFLINE (Pre-Deployment)
+  │ Golden dataset (50-200 examples)
+  │ RAGAS metrics + latency/cost
+  │ CI/CD gates fail if metrics regress >5%
+  └─> Benefit: fast feedback, catch regressions before users see them
+
+ONLINE (Post-Deployment)
+  │ Shadow mode: agent predicts, judge compares to human action
+  │ A/B testing: 50/50 split, measure business metrics (completion, retention)
+  │ Canary deployment: 5% traffic, 24-hour monitoring
+  └─> Benefit: ground truth on user outcomes, catch distribution shift
+
+CONTINUOUS (Production)
+  │ Real-time monitoring (latency, cost, user feedback)
+  │ Weekly eval on production samples to detect drift
+  │ Monthly dataset refresh with new failure cases
+  └─> Benefit: catch silent failures, stay representative
+
+Key principle: OFFLINE IS FOR SPEED. ONLINE IS FOR TRUTH.
+Never ship based on offline alone. Validate offline-to-online correlation.
+
+================================================================================
+PM vs ENGINEER: KNOW YOUR LANE
+================================================================================
+
+PM OWNS:
+  • Define SLOs (0.85 faithfulness, <300ms latency, <$0.05 per query)
+  • Business metrics (task completion, user satisfaction, cost)
+  • Golden dataset distribution (is it representative of real users?)
+  • Ship/no-ship decisions based on A/B tests
+  • Human-in-the-loop strategy (when do users escalate?)
+
+ENGINEER OWNS:
+  • Implementing metrics (RAGAS, judge LLM, latency tracking)
+  • Retrieval optimization (embedding model, chunking, vector DB)
+  • Prompt engineering (context utilization, hallucination reduction)
+  • CI/CD gates and monitoring infrastructure
+  • Production observability and alerting
+
+If PM doesn't set SLOs, no one knows what "done" means.
+If engineers own SLO definition, they optimize for measurable metrics, not users.
+
+================================================================================
+4 GOTCHAS INTERVIEWERS WILL TEST
+================================================================================
+
+GOTCHA #1: LABEL LEAKAGE
+Problem: Eval prompts leak; team games the metric (94% offline, users unhappy)
+Defense: Separate eval team from optimization team. Rotate golden datasets.
+Validate offline-to-online correlation.
+Strong answer: "Evals should be versioned like A/B tests. Eval team is separate
+from optimization team. We measure correlation quarterly."
+
+GOTCHA #2: OFFLINE-ONLINE GAP
+Problem: 92% offline, users see hallucinations
+Defense: Run shadow eval on production first. Compare query distributions.
+Strong answer: "I'd shadow-deploy on 100+ production queries. If I see a gap,
+it signals distribution shift. Then I add production failures to the golden
+dataset and retrain the judge."
+
+GOTCHA #3: DISTRIBUTION SHIFT
+Problem: Golden dataset from 6 months ago; user queries evolved
+Defense: Monitor production query distribution. Add real failure cases weekly.
+Strong answer: "Golden dataset should evolve with production. We add 5-10
+production failure cases weekly. We monitor if query distribution shifts."
+
+GOTCHA #4: METRIC EXPLOSION
+Problem: 50 metrics tracked; no clear signal
+Defense: Actionable metrics (tie to user outcomes) vs. diagnostic metrics.
+Strong answer: "We track 2 tiers. Actionable: faithfulness, context recall,
+latency (fail builds if these regress). Diagnostic: context precision, answer
+relevance (inform engineers, don't ship-block)."
+
+================================================================================
+TOOL QUICK PICK
+================================================================================
+
+Need metrics fast?                    → RAGAS (free, 30 min setup)
+Already LangChain-heavy?              → LangSmith (tight integration)
+Non-engineers reviewing evals?        → Braintrust (UI + experiment comparison)
+Need custom rubrics?                  → DeepEval (flexible LLM-as-judge)
+
+Honest answer: "Depends on your bottleneck. If metrics are blocking, RAGAS.
+If org alignment is blocking, Braintrust. Which matters more for you?"
+
+================================================================================
+NUMBERS TO HAVE READY
+================================================================================
+
+Golden dataset size:        10-20 to start, 100-200+ for production
+Faithfulness SLO:          0.85-0.90 (depends on risk tolerance)
+Context recall SLO:        0.80+ (missing 20%+ is too much)
+Latency SLO:               <300ms typical (varies by use case)
+Cost SLO:                  <$0.05 per query
+A/B test duration:         7 days minimum
+Offline-to-online corr:    R² > 0.75 before relying on offline
+Weekly dataset updates:    5-10 production failures added
+Labeling cost:             ~10 hours/week to maintain golden dataset
+
+================================================================================
+PHRASES THAT IMPRESS
+================================================================================
+
+"We validate offline-to-online correlation before trusting offline metrics."
+"We separate the eval team from the optimization team to prevent label leakage."
+"Low faithfulness and low context recall have different root causes; we diagnose
+before optimizing."
+"Our golden dataset evolves; we add production failure cases weekly."
+"We don't maximize a metric; we optimize for the SLO (faithfulness AND latency
+AND cost)."
+"A/B testing is our ground truth; offline evals are necessary but not sufficient."
+"We measure the offline-to-online correlation; if it breaks, we revert to
+A/B-first policy."
+
+================================================================================
+IF YOU GET STUCK
+================================================================================
+
+Q: "How would you design an eval framework from scratch?"
+A: Start with user outcomes → map to metrics → build offline (golden dataset +
+RAGAS + CI gates) → validate online (shadow → A/B test) → maintain (continuous
+monitoring, dataset evolution)
+
+Q: "Offline looks good, users unhappy. What went wrong?"
+A: Run shadow eval on production. Compare distributions. Look for out-of-domain
+queries. Retrain judge on expanded dataset.
+
+Q: "When do you ship offline vs. A/B test?"
+A: Offline alone for low-risk changes (guardrails, bug fixes). Offline + canary
+for moderate-risk changes. Offline + A/B for high-risk changes. Always validate
+correlation.
+
+Q: "Golden dataset strategy?"
+A: Start with 50 hand-labeled examples. Grow with production failures (5-10/week).
+Separate eval and optimization teams. Version and rotate to prevent overfitting.
+
+Q: "RAGAS vs. LangSmith vs. Braintrust?"
+A: "Depends on your bottleneck. If metrics, RAGAS. If organization, Braintrust.
+If LangChain-heavy, LangSmith. What's blocking you most?"
+
+Q: "Walk me through an eval mistake."
+A: Use your core story (offline-online gap, distribution shift, label leakage,
+human bias, or metric gaming). Show: problem → diagnosis → solution → impact →
+reflection.
+
+================================================================================
+RED FLAGS: WHAT NOT TO SAY
+================================================================================
+
+❌ "We ship based on offline metrics alone."
+   (No online validation = overconfident)
+
+❌ "Our golden dataset is comprehensive."
+   (Implies no drift monitoring; will fail on distribution shift)
+
+❌ "We measure 50+ metrics."
+   (Metric explosion; no prioritization)
+
+❌ "Evals are just for engineers."
+   (PMs should own SLOs and business metrics)
+
+❌ "LLM-as-judge is fair because it's objective."
+   (Judge LLMs have biases too)
+
+❌ "[Tool] solves all our eval problems."
+   (Tools are infrastructure; strategy matters more)
+
+❌ "Prompt-based guardrails prevent hallucinations."
+   (Code-based guards are more reliable)
+
+❌ "We can't validate offline-to-online correlation."
+   (Shadow deployment is always possible)
+
+================================================================================
+30-SECOND SELF-CHECK BEFORE WALKING IN
+================================================================================
+
+Can I say my core story in 90 seconds without notes?
+   ✓ Yes → Good. You're ready.
+   ✗ No → Practice it 3 more times. Takes 5 minutes.
+
+Do I know the 4 RAGAS metrics?
+   ✓ Yes → You're ready.
+   ✗ No → Read the table above 3 times. Takes 2 minutes.
+
+Can I explain the 3-layer evaluation stack?
+   ✓ Yes → You're ready.
+   ✗ No → Read the stack section above. Takes 3 minutes.
+
+Do I understand why offline-online correlation matters?
+   ✓ Yes → You're ready.
+   ✗ No → Think: offline can be gamed, online is truth. Takes 1 minute to internalize.
+
+If all ✓: Walk in with confidence. You've got this.
+
+================================================================================
+
+Remember: Interviewers don't expect you to know everything. They expect you to
+think clearly, use concrete examples, and admit gaps. You just did all three by
+reading this.
+
+Good luck.
+
+================================================================================
+Last updated: 2026-03-26
+For: Senior PM / Technical Lead interviews at AI-native companies
