@@ -70,12 +70,11 @@
       "endDate": "2023-10",
       "summary": "Recruited to build and lead monetisation function for global eCommerce platform. Architected advertising strategy and technical systems to create significant new revenue stream from portfolio of multinational grocery clients.",
       "highlights": [
-        "Led advertising and monetisation product roadmap within Ocado's £100M/year eCommerce platform, delivering £1M+ in new advertising revenue through programmatic integration",
-        "Drove 1% annual revenue growth for retail clients by spearheading selection and integration of Criteo advertising platform, enabling sophisticated auction-based ad capabilities",
-        "Led team of 5 Product Managers to design and launch multi-faceted advertising platform, transforming untapped channel into key revenue driver",
+        "Led 5 Product Managers to design and launch Ocado's eCommerce advertising platform — delivering £1M+ in new advertising revenue through the Citrus Ad auction integration across 3 retailers, transforming an untapped channel into the primary monetisation vehicle for multinational grocery clients",
+        "Led strategic vendor evaluation selecting Criteo as the long-term advertising platform — negotiated contract and initiated SDK integration to unlock next-generation retail media capabilities (closed-loop measurement, audience targeting)",
         "Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions respecting unique market maturities, technical capabilities, and strategic goals"
       ],
-      "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Criteo", "team leadership", "strategic partnerships", "stakeholder management", "product portfolio management", "C-suite engagement"]
+      "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Citrus Ad", "Criteo", "retail media", "team leadership", "strategic partnerships", "stakeholder management", "product portfolio management", "C-suite engagement"]
     },
     {
       "name": "Ocado Technology Spain",
@@ -88,8 +87,9 @@
       "highlights": [
         "Led strategic change management: orchestrated major departmental reorganization, pivoting multiple teams to new mission focused on developer productivity and internal system excellence",
         "Introduced and implemented OKR framework to drive strategic alignment, gaining buy-in from senior leadership by demonstrating how methodology would connect team work directly to key business priorities",
-        "Recruited, coached, and mentored team of product managers, fostering culture of operational excellence and continuous improvement",
-        "Spearheaded development of cohesive design system, significantly enhancing user experience and operational efficiency across multiple domains"
+        "Established DORA metrics and SLO dashboard across the platform team — going from untracked delivery health to ~4–5 weekly deployments measured, MTTR within 12 hours baseline, and SLO breach detection in production",
+        "Recruited, coached, and mentored team of product managers; coached one PM to Senior PM by delegating design system initiative leadership — initiative reached 70% adoption under their ownership",
+        "Spearheaded development of cohesive design system, achieving 70% adoption across product teams (measured as at least one component used in the feature), ~80% reduction in front-end UI consistency bugs, and ~60% faster front-end component build time"
       ],
       "keywords": ["change management", "OKRs", "strategic alignment", "design systems", "cross-functional leadership", "organizational transformation", "stakeholder management", "team building", "recruitment", "mentoring"]
     },
@@ -115,11 +115,11 @@
       "url": "https://www.ocadotechnology.com",
       "startDate": "2020-03",
       "endDate": "2021-06",
-      "summary": "Directed delivery of native mobile features and configurable checkout solution driving revenue growth and enabling new business models.",
+      "summary": "Directed delivery of native mobile features for Ocado's B2B2C platform — enabling franchise models for international retailers, protecting multi-tenant architecture under client pressure, and building release trust with retail partners who controlled version acceptance.",
       "highlights": [
-        "Directed delivery of multiple native mobile features including deep links, SDK strategy, and streamlined release process to successfully scale apps",
-        "Led login and onboarding flow to enable franchise business model on OSP Platform, unlocking new revenue stream",
-        "Spearheaded configurable checkout solution that drastically reduced roadmap work and increased basket size by £3.50+, driving significant revenue impact",
+        "Led mobile app login, onboarding, and store selector experience enabling ICA Sweden's franchise model — Scandinavia's leading grocery retailer onboarding approximately 200 stores; built deep linking across approximately 100 stores with negotiated ownership boundary",
+        "Built fail-forward release trust with B2B2C retailer partners — established same-day hotfix track record to reduce update friction in a platform where retailers controlled version acceptance",
+        "Held platform integrity against client pressure to embed bespoke logic in shared checkout infrastructure; delivered configurable alternative protecting multi-tenant architecture",
         "Founded and chaired customer research working group with UX, evangelising voice of customers through qualitative/quantitative studies"
       ],
       "keywords": ["mobile product management", "native apps", "checkout optimization", "SDK strategy", "UX research", "customer-centric design", "revenue growth", "franchise model", "business model innovation"]
@@ -134,6 +134,7 @@
       "summary": "Led shopping experience product area, focusing on performance optimization and analytics-driven product decisions.",
       "highlights": [
         "Led front-end framework migration to React, achieving average 26% improvement to page load time for 50th percentile of users",
+        "Owned configurable checkout and basket optimisation: integrated HYRO replenishment prompts and cross-sell recommendations, observing £3.50 average basket increase over the course of the role",
         "Built and communicated product roadmap to teams, senior management, and stakeholders",
         "Created effective analytics framework across product area enabling data-driven decision making"
       ],
@@ -386,6 +387,7 @@
   "stories": [
     {
       "id": "story-001",
+      "shortname": "evi-knowledge-base",
       "title": "EVI Knowledge Base - 3x Case Processing Speed",
       "company": "SherpasDurden",
       "date": "2025",
@@ -399,6 +401,7 @@
     },
     {
       "id": "story-002",
+      "shortname": "evi-intake-voice",
       "title": "EVI Intake Voice Agent - 60% Cost Reduction",
       "company": "SherpasDurden",
       "date": "2025",
@@ -412,6 +415,7 @@
     },
     {
       "id": "story-003",
+      "shortname": "vertical-farming-quotes",
       "title": "Vertical Farming Quote Automation - 60% Time Savings",
       "company": "SherpasDurden",
       "date": "2024-2025",
@@ -425,6 +429,7 @@
     },
     {
       "id": "story-004",
+      "shortname": "aireo-gtm",
       "title": "Aireo SaaS - Zero-to-Launch GTM Strategy",
       "company": "Panda (Correla/Aireo)",
       "date": "2024-2025",
@@ -438,19 +443,21 @@
     },
     {
       "id": "story-005",
-      "title": "Programmatic Advertising - £100M Revenue + 1% Annual Growth",
+      "shortname": "retail-media-citrus-ad",
+      "title": "Retail Media Auction Platform — Citrus Ad",
       "company": "Ocado Technology Spain",
       "date": "2023",
       "situation": "eCommerce platform had untapped monetization potential through advertising but lacked cohesive strategy balancing ad revenue, user experience, and stakeholder requirements. No clear roadmap or organizational structure to capture opportunity.",
       "task": "Build new advertising revenue stream within Ocado's eCommerce monetisation platform by developing programmatic advertising capabilities and leading a team to deliver the product roadmap.",
-      "action": "Realigned entire eCommerce monetization roadmap, balancing ad placement optimization, user experience preservation, programmatic advertising requirements, and diverse stakeholder priorities. Evaluated three advertising platforms — Criteo, Citrus Ad, and Microsoft's retail media solution — and selected Criteo based on platform maturity for grocery eCommerce and the most favourable economics for both the business and retail partners. Led team of 5 Product Managers to design and launch multi-faceted advertising platform. Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions respecting unique market maturities, technical capabilities, and strategic goals.",
-      "result": "Led the advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform, delivering £1M+ in new advertising revenue through programmatic integration. Established the advertising function from zero, created a repeatable optimisation framework, and aligned multinational grocery clients with different market maturities to a consistent monetisation strategy.",
+      "action": "Realigned entire eCommerce monetization roadmap, balancing ad placement optimization, user experience preservation, and diverse stakeholder priorities. Selected Citrus Ad as the delivery platform for auction-based advertising — configured 7–8 auction placements across 3 retailers using a deal-based revenue share model. Monitoring visibility was limited due to operating inside retailer-controlled environments, so I tracked performance through deal-level revenue share data rather than impression-level analytics. Led team of 5 Product Managers to design and launch the advertising platform. Worked directly with senior leadership at international grocery chains to create tailored monetisation solutions respecting unique market maturities, technical capabilities, and strategic goals.",
+      "result": "Led the advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform, delivering £1M+ in new advertising revenue through the Citrus Ad integration. Established the advertising function from zero, created a repeatable optimisation framework, and aligned multinational grocery clients with different market maturities to a consistent monetisation strategy.",
       "keywords": ["revenue generation", "programmatic advertising", "eCommerce monetization", "Criteo", "team leadership", "strategic partnerships", "roadmap development", "stakeholder management", "portfolio management", "business transformation", "C-suite engagement"],
       "relevance_tags": ["revenue strategy", "operational excellence", "team leadership", "strategic alignment", "commercial strategy"],
       "faang_dimensions": ["scale_and_systems", "ownership"]
     },
     {
       "id": "story-006",
+      "shortname": "okr-transformation",
       "title": "OKR Framework - Organizational Transformation & Team Building",
       "company": "Ocado Technology Spain",
       "date": "2021-2023",
@@ -464,32 +471,35 @@
     },
     {
       "id": "story-007",
+      "shortname": "design-system",
       "title": "Design System - Multi-Domain UX Enhancement",
       "company": "Ocado Technology Spain",
       "date": "2021-2023",
       "situation": "eCommerce platform suffered from inconsistent user experience across multiple domains and products. Lack of cohesive design system resulted in duplicated effort, slower development cycles, and fragmented customer experience.",
       "task": "Spearhead development of unified design system to enhance user experience consistency and improve operational efficiency across product portfolio.",
-      "action": "Led cross-domain initiative developing cohesive design system covering components, patterns, and guidelines. Drove adoption through a patient evangelism strategy: partnered with the UX team and front-end designers to champion the system, inserted myself into new feature kickoffs to advocate for using existing components or building new reusable ones, and made adoption progress visible to leadership. When teams resisted — usually citing scope pressure and roadmap timelines — I worked with them to show that building with the design system was faster than building from scratch once the initial components existed. Established governance and contribution model that sustained adoption beyond the initial rollout without requiring dedicated enforcement.",
-      "result": "Achieved 70% adoption across product teams — measured as teams actively using the component library. UI component bug tickets dropped by approximately 80% in areas where the design system was adopted, tracked over six months of ticket data. Engineers reported approximately 60% faster build time for new components, supported by throughput data and self-reported feedback. Established a governance and contribution model that sustained the design system without requiring dedicated enforcement.",
+      "action": "Led cross-domain initiative developing cohesive design system covering components, patterns, and guidelines. Drove adoption through a patient evangelism strategy: partnered with the UX team and front-end designers to champion the system, inserted myself into new feature kickoffs to advocate for using existing components or building new reusable ones — influencing front-end engineers and UX designers alike. When a new component was coming onto the roadmap, I pushed to have it built as a reusable component from the start rather than a one-off. When teams resisted — usually citing scope pressure and roadmap timelines — I worked with them to show that building with the design system was faster than building from scratch once the initial components existed. Established governance and contribution model that sustained adoption beyond the initial rollout without requiring dedicated enforcement.",
+      "result": "Achieved 70% adoption across product teams — measured as at least one component actively used in the feature. UI component bug tickets dropped by approximately 80% in areas where the design system was adopted, tracked over six months of ticket data. Engineers reported approximately 60% faster front-end component build time, supported by throughput data and self-reported feedback. Established a governance and contribution model that sustained the design system without requiring dedicated enforcement.",
       "keywords": ["design systems", "user experience", "operational efficiency", "cross-domain collaboration", "stakeholder management", "design leadership", "component libraries", "UX consistency"],
       "relevance_tags": ["product strategy", "operational excellence", "stakeholder management", "systems thinking"],
       "faang_dimensions": ["technical_judgment", "influence_without_authority"]
     },
     {
       "id": "story-008",
+      "shortname": "checkout-basket",
       "title": "Checkout Optimization - £3.50 Basket Increase",
-      "company": "Ocado Technology Spain",
-      "date": "2020-2021",
+      "company": "Ocado Technology UK",
+      "date": "2019-2020",
       "situation": "eCommerce checkout process had high friction points reducing basket size and creating development bottleneck. Each checkout modification required significant engineering effort, slowing feature delivery.",
       "task": "Design configurable checkout solution reducing development overhead while optimizing for revenue growth through improved user experience.",
-      "action": "Spearheaded development of configurable checkout system enabling business-driven modifications without engineering changes. Worked with the data science team to integrate existing ML-powered cross-sell and upsell recommendations — surfacing 'frequently bought together' suggestions and 'have you run out of' replenishment prompts — and owned the product decisions: which recommendation types to show at each checkout stage, how to present them, and how to configure them per retailer. The data science team owned the ML model and training; I owned the product experience layer on top. Conducted UX research identifying checkout friction points.",
-      "result": "Observed a £3.50 average basket size improvement over the twelve months following the launch of the checkout changes. The largest single contributor was the 'have you run out of' feature — surfacing previously purchased products for replenishment — followed by the cross-sell and upsell recommendations. Significantly reduced checkout roadmap work and engineering dependencies by enabling business-driven configuration.",
+      "action": "Spearheaded development of configurable checkout system enabling business-driven modifications without engineering changes. Worked with the data science team to integrate existing ML-powered cross-sell and upsell recommendations — surfacing 'frequently bought together' suggestions and HYRO ('Have You Run Out Of') replenishment prompts — and owned the product decisions: which recommendation types to show at each checkout stage, how to present them, and how to configure them per retailer. The data science team owned the ML model and training; I owned the product experience layer on top. I categorised tests by purpose upfront: uplift tests where I expected new revenue from a change, regression monitors where the goal was to confirm a change didn't harm existing baseline metrics — applying different success criteria to each. Three examples of this testing discipline in practice: (1) HYRO product count optimisation — tested how many replenishment items to surface, found the point of diminishing returns where too many products hurt conversion; the optimal count varied by retailer goal so I communicated the trade-off to each retailer rather than setting a single platform default. (2) Checkout summary redesign — I had high design confidence, so I ran it as a regression monitor, not an uplift experiment; the goal was to confirm no harm rather than prove a lift. Two months, statistical significance confirmed. (3) T&Cs link — a call centre complaint about confusion with pre-checked terms flagged a UX issue; I used call centre complaint data as the product signal — not just analytics — to trigger a fix and test for no regression in conversion or complaint volume. Conducted UX research identifying additional checkout friction points.",
+      "result": "Observed a £3.50 average basket size improvement over the twelve months following the launch of the checkout changes. The largest single contributor was HYRO — surfacing previously purchased products for replenishment — followed by the cross-sell and upsell recommendations. Significantly reduced checkout roadmap work and engineering dependencies by enabling business-driven configuration.",
       "keywords": ["checkout optimization", "revenue growth", "configurable systems", "A/B testing", "UX research", "customer-centric design", "development efficiency", "basket size optimization", "cross-sell", "upsell", "product recommendations"],
       "relevance_tags": ["product strategy", "revenue growth", "operational efficiency", "UX research", "data-driven"],
       "faang_dimensions": ["technical_judgment", "customer_impact"]
     },
     {
       "id": "story-009",
+      "shortname": "quick-commerce-derisking",
       "title": "Quick Commerce — De-risking High-Stakes Technical Initiative",
       "company": "Ocado Technology Spain",
       "date": "2021",
@@ -503,6 +513,7 @@
     },
     {
       "id": "story-010",
+      "shortname": "international-expansion",
       "title": "International Expansion - Cross-Team Product Leadership",
       "company": "Ocado Technology UK",
       "date": "2018-2020",
@@ -516,6 +527,7 @@
     },
     {
       "id": "story-011",
+      "shortname": "ux-research-community",
       "title": "UX Research Community - Customer-First Culture",
       "company": "Ocado Technology UK",
       "date": "2016-2018",
@@ -529,6 +541,9 @@
     },
     {
       "id": "story-012",
+      "shortname": "mobile-sdk",
+      "status": "retired",
+      "retired_reason": "Process claims only, no measurable outcomes. Deep linking content merged into story-014. Release process content superseded by story-027.",
       "title": "Mobile SDK Strategy - Native Platform Foundation",
       "company": "Ocado Technology Spain",
       "date": "2020-2021",
@@ -542,32 +557,35 @@
     },
     {
       "id": "story-013",
+      "shortname": "react-migration",
       "title": "React Migration - 26% Page Load Improvement",
       "company": "Ocado Technology UK",
       "date": "2019-2020",
       "situation": "eCommerce shopping experience suffered from slow page load times impacting user experience and conversion. Legacy front-end framework lacked modern performance optimizations and development velocity was hampered by outdated technology stack.",
       "task": "Lead front-end framework migration to React to improve performance, enhance user experience, and modernize development capabilities.",
       "action": "Led comprehensive front-end framework migration from legacy system to React using an incremental strangler-fig approach. Disagreed with engineering leadership's decision to spread migration work across multiple teams rather than concentrating it in one dedicated team — I believed a single team would move faster — but committed to the distributed approach, which ultimately enabled broader React knowledge sharing across the organisation. Championed completion by making migration progress visible to leadership and persuading engineers to pick up remaining component migrations. Built and communicated product roadmap to teams, senior management, and stakeholders ensuring alignment. Created effective analytics framework to measure performance impact and track improvements.",
-      "result": "Achieved average 26% improvement to page load time for 50th percentile of users, significantly enhanced user experience and conversion potential, modernized front-end technology stack enabling faster feature development, and established analytics framework for ongoing performance monitoring.",
+      "result": "Achieved average 26% improvement to page load time for 50th percentile of users, significantly enhanced user experience and conversion potential, modernized front-end technology stack enabling faster feature development, and established analytics framework for ongoing performance monitoring. Retrospective: The same architectural choices that enabled a fast, clean migration later created constraints when multi-retailer customisation requirements emerged — ICA franchise theming and future B2B2C flexibility required significant rework to accommodate within the React architecture. Designed for performance and consistency; should have designed for extensibility in a multi-tenant platform context.",
       "keywords": ["React", "front-end migration", "performance optimization", "page load improvement", "26% performance gain", "product roadmap", "analytics", "stakeholder communication", "technical product management", "framework migration"],
       "relevance_tags": ["technical product management", "performance optimization", "product strategy", "stakeholder management", "data-driven"],
       "faang_dimensions": ["technical_judgment", "scale_and_systems"]
     },
     {
       "id": "story-014",
+      "shortname": "ica-franchise",
       "title": "Franchise Business Model - Platform Enablement",
       "company": "Ocado Technology Spain",
       "date": "2020-2021",
       "situation": "Ocado Smart Platform (OSP) needed to support franchise business model to expand market reach, but existing login and onboarding flow was designed for single-tenant operation and couldn't accommodate multi-franchise architecture.",
       "task": "Design and implement login and onboarding flow enabling franchise business model on OSP Platform, unlocking new revenue stream and market expansion opportunity.",
-      "action": "Led development of the mobile app login, onboarding, and store selector experience that enabled the franchise model — this was specifically the consumer-facing mobile app layer, not the broader platform franchise architecture. The hardest requirement was the store-switching mechanism — shoppers needed to select their franchise store, which would dynamically change product range, pricing, and availability. The store list was owned by the retailer (stores coming online and offline over time), so we couldn't build and maintain it ourselves. I worked with ICA's team to implement their store selector via an iframe integrated within our platform UX standards, preserving a consistent user experience while keeping store management where it belonged — with the retailer. Designed user experience balancing franchise brand identity with platform consistency across the broader multi-tenant architecture.",
-      "result": "Successfully enabled Ocado's franchise business model on OSP Platform, with ICA Sweden — Scandinavia's leading grocery retailer — onboarding approximately 200 franchise stores. Established the multi-tenant authentication architecture that supported further franchise client onboarding beyond the initial deployment.",
+      "action": "Led development of the mobile app login, onboarding, and store selector experience that enabled the franchise model — this was specifically the consumer-facing mobile app layer, not the broader platform franchise architecture. The hardest requirement was the store-switching mechanism — shoppers needed to select their franchise store, which would dynamically change product range, pricing, and availability. The store list was owned by the retailer (stores coming online and offline over time), so we couldn't build and maintain it ourselves. I worked with ICA's team to implement their store selector via an iframe integrated within our platform UX standards, preserving a consistent user experience while keeping store management where it belonged — with the retailer. Designed user experience balancing franchise brand identity with platform consistency across the broader multi-tenant architecture. Also built deep linking on iOS and Android to enable seamless navigation between the new shopping app and ICA's legacy system — across approximately 100 stores. The ownership boundary was a deliberate negotiation: I delivered the linking mechanism itself, but negotiated that ICA owned the front-end widget managing the store list. Their store count was dynamic and would grow; maintaining it on our side would have created an ongoing operational dependency with no strategic value. Clean ownership boundary protected the platform team from being in the critical path of ICA's store operations.",
+      "result": "Successfully enabled Ocado's franchise business model on OSP Platform, with ICA Sweden — Scandinavia's leading grocery retailer — onboarding approximately 200 franchise stores overall; deep linking live across approximately 100 stores. Established the multi-tenant authentication architecture that supported further franchise client onboarding beyond the initial deployment.",
       "keywords": ["franchise business model", "platform architecture", "login flow", "onboarding", "multi-tenant", "business model innovation", "revenue stream", "market expansion", "OSP Platform"],
       "relevance_tags": ["product strategy", "business model innovation", "technical product management", "revenue growth", "strategic alignment"],
       "faang_dimensions": ["technical_judgment", "ownership"]
     },
     {
       "id": "story-015",
+      "shortname": "multi-agent-gdpr",
       "title": "Multi-Agent Systems - GDPR Compliance Research Acceleration",
       "company": "SherpasDurden",
       "date": "2024-2025",
@@ -593,6 +611,7 @@
     },
     {
       "id": "story-016",
+      "shortname": "ai-eval-framework",
       "title": "AI Evaluation Framework - Production-Ready RAG System",
       "company": "SherpasDurden (EVI Client)",
       "date": "2025",
@@ -618,6 +637,7 @@
     },
     {
       "id": "story-017",
+      "shortname": "aireo-launch-recovery",
       "title": "Aireo Launch — Testing Gate Failure and Rapid Recovery",
       "company": "Panda (Correla/Aireo)",
       "date": "2025",
@@ -643,9 +663,10 @@
     },
     {
       "id": "story-018",
+      "shortname": "french-client-checkout",
       "title": "French Client Checkout — Holding Platform Integrity Under Client Pressure",
       "company": "Ocado Technology Spain",
-      "date": "2021",
+      "date": "2020-2021",
       "situation": "A major French grocery partner operating on the shared eCommerce platform wanted bespoke saved-payment-card behaviour embedded in the shared codebase to address a documented French user preference: significantly lower comfort with storing card details compared to UK or US users. The proposed implementation required client-specific conditional logic in shared checkout infrastructure serving multiple international grocery clients.",
       "task": "Protect platform architecture from a precedent that would embed client-specific logic into shared infrastructure — creating years of downstream technical debt — while genuinely solving the French user experience requirement rather than simply blocking the request.",
       "action": "I pushed back on two things. First, the implementation. The client wanted client-specific conditional logic embedded in shared checkout infrastructure that serves ten or more international clients. Once you do that for one client, you own that code forever, and you do it again for every future client with a local market quirk. Second, the UX case. Our own data showed 30% of French users wanted to save their card. The proposal defaulted to hiding that option and ignored the third of users who did want to store their details. Rather than block it, I worked with our UX designer and tech lead to design three alternative approaches. All three addressed the French user preference through configurable platform behaviour rather than bespoke code, and put the decision in the user's hands rather than a preset default. When the conversation wasn't moving over email, I asked for an in-person session. We came in with designs already prepared and changed the question. Not whether we could do it. Which of the three options worked for them.",
@@ -668,6 +689,7 @@
     },
     {
       "id": "story-019",
+      "shortname": "nps-csat-ios",
       "title": "NPS & CSAT Feedback Loops — Mobile App Quality Improvement",
       "company": "Ocado Technology Spain",
       "date": "2020-2021",
@@ -681,6 +703,7 @@
     },
     {
       "id": "story-020",
+      "shortname": "platform-reorg-vp",
       "title": "Platform Re-org — Disagreeing with VP on Team Structure",
       "company": "Ocado Technology Spain",
       "date": "2022",
@@ -706,6 +729,7 @@
     },
     {
       "id": "story-021",
+      "shortname": "aireo-payments-engineer",
       "title": "Aireo Payments — Influencing a Resistant Senior Engineer",
       "company": "Panda (Correla/Aireo)",
       "date": "2025",
@@ -731,12 +755,13 @@
     },
     {
       "id": "story-022",
+      "shortname": "voice-agent-dutch",
       "title": "Voice Agent Language Failure — Dutch Tool Calling Reliability",
       "company": "SherpasDurden (EVI Client)",
       "date": "2025",
       "situation": "The EVI voice agent system had multiple sub-agents with tool-calling edges (transition points between conversation stages). I had built and tested all edge transitions (the points where the agent decides a conversation stage is complete and moves to the next) in English, where they worked reliably. When I translated the system to Dutch — the client's native language — to enable more natural conversation, the tool calling at stage transitions became unreliable. The agent would miss edges or fire them at wrong moments, breaking the intake flow.",
       "task": "Diagnose why the language change degraded tool-calling reliability and implement a fix that preserved Dutch natural language while restoring reliable stage transitions.",
-      "action": "I went back and systematically re-evaluated every tool-calling edge in the ElevenLabs pipeline. The root cause was that the Dutch conversational text created semantic ambiguity around the trigger phrases for stage transitions — the model couldn't reliably distinguish between a user's Dutch response and the transition signal. I redesigned the edge detection approach: instead of relying on natural language cues in Dutch, I hardcoded a semantically unique trigger phrase — 'section complete' — spoken in English even during Dutch conversations. The trade-off was explicit: a slightly unnatural moment in an otherwise Dutch conversation, in exchange for near-perfect reliability on stage transitions. I chose this approach because reliability at the edges was more important than conversational naturalness at transition points — a failed transition meant lost intake data, while an English phrase was a minor UX compromise the client accepted.",
+      "action": "I went back and systematically re-evaluated every tool-calling edge in the ElevenLabs pipeline. The root cause was that the Dutch conversational text created semantic ambiguity around the trigger phrases for stage transitions — the model couldn't reliably distinguish between a user's Dutch response and the transition signal. I redesigned the edge detection approach by hardening the prompt for each stage transition — defining precisely when the sub-agent should call the tool rather than leaving it to contextual interpretation. The key distinction: the agent's decision to call the tool remained generative (the LLM decided based on conversation context when a stage was complete), but the conditions under which it should call were made explicit enough to make the execution deterministic. I hardcoded a semantically unique trigger phrase — 'section complete' — spoken in English even during Dutch conversations, as one expression of this: a semantically unambiguous marker the model could recognise regardless of surrounding Dutch dialogue. The trade-off was explicit: a slightly unnatural moment in an otherwise Dutch conversation, in exchange for near-perfect reliability on stage transitions. I chose this approach because reliability at the edges was more important than conversational naturalness at transition points — a failed transition meant lost intake data, while an English phrase was a minor UX compromise the client accepted.",
       "result": "Restored reliable tool calling across all stage transitions in the Dutch voice agent. The 'section complete' pattern became the standard approach for all multi-language voice agent deployments. Retrospective: I should have tested in the target language from the start rather than assuming English-validated edges would transfer. The failure taught me that LLM tool calling reliability is language-dependent in ways that are not obvious from English-only testing — a lesson I now apply to every multilingual AI deployment.",
       "keywords": ["voice agents", "tool calling", "multilingual AI", "ElevenLabs", "edge detection", "production debugging", "AI failure", "language reliability", "Dutch", "conversation design"],
       "relevance_tags": ["AI systems architecture", "production AI debugging", "failure and recovery", "multilingual AI", "voice agent design"],
@@ -753,6 +778,156 @@
           "notes": "Highlight the systematic debugging approach and the learning about cross-language LLM behaviour. Google values depth of understanding — this story shows Jack went deep enough to understand why the failure happened, not just how to fix it."
         }
       }
+    },
+    {
+      "id": "story-023",
+      "shortname": "catalan-kill-story",
+      "title": "Catalan Language Support — Data-Backed Kill Decision",
+      "company": "Ocado Technology UK",
+      "date": "2019-2020",
+      "situation": "A grocery retailer on the platform pushed for Catalan language support in the mobile app — a culturally and politically significant request in a market where language is a live political issue. The real challenge: in a B2B2C platform serving 10+ international retailers, any decision on a single-retailer local market request sets a precedent for every future request of the same type. A 'yes' would mean committing to comparable requests from every other retailer with local market requirements. A 'no' had to be data-backed, commercially sensitive, and structured to preserve the relationship rather than just close the door — and in a market where cultural identity is politically charged, the risk of being seen as dismissing the request was real. The technical constraint compounded this: Motorola devices, which held significant market share in the Catalan market at the time, didn't natively support Catalan, meaning any solution would require building custom language infrastructure from scratch.",
+      "task": "Evaluate whether to build custom Catalan language support for a single retailer. Make a principled platform decision on whether the investment was justified.",
+      "action": "I ran a device market share analysis top-down for the Catalonia market to understand what proportion of users would actually benefit given the Motorola constraint. I modelled the build cost: custom Catalan language library, ongoing maintenance overhead, single-retailer scope with no platform reuse. I calculated the TAM impact: approximately 3% of the Catalan addressable market could access the feature given device constraints — building it wouldn't solve the problem for most users who wanted it. I built the data case and aligned the account manager on the recommendation before taking it to the retailer. I delivered the decision directly, with a constructive path: the right resolution was for Motorola and the Play Store to add native Catalan support, not for us to build a one-off workaround that would age badly.",
+      "result": "Decision not to build upheld. Retailer accepted the recommendation with the data rationale. The Motorola/Play Store escalation path gave them forward motion rather than a closed door. By grounding the refusal in data — 3% TAM accessibility given device constraints — rather than policy, I preserved the commercial relationship while establishing the precedent that single-retailer feature requests require platform-level justification. That precedent is the lasting outcome: every future local market request across 10+ retailers points to the same analytical framework rather than requiring a fresh political negotiation each time.",
+      "keywords": ["data-driven decisions", "stakeholder management", "platform thinking", "kill decision", "TAM analysis", "device market share", "single-retailer requests", "platform integrity"],
+      "relevance_tags": ["platform thinking", "data-driven decisions", "stakeholder management", "product strategy"],
+      "faang_dimensions": ["technical_judgment", "ownership"],
+      "calibration": "Sensitivity: Jack is based in Barcelona. Deprioritise for roles at Catalan-identity companies or any context where this story could read as dismissive of Catalan cultural identity. Decision authority: Jack delivered the decision directly to the retailer — his recommendation, not ratified above him."
+    },
+    {
+      "id": "story-024",
+      "shortname": "browser-support-policy",
+      "title": "Browser Support Policy — Engineering Clarity from Data",
+      "company": "Ocado Technology UK",
+      "date": "2019-2020",
+      "situation": "Engineering teams were resolving identical browser compatibility bugs with no consistent standard — some fixing edge-case browsers affecting under 1% of users, others refusing mainstream browsers claiming out-of-scope. The hidden cost was QA duplication and unresolvable tech debt across multiple product teams and web/mobile properties. The political cost was sharper: any policy I set would create winners and losers across teams who each had valid reasons to prefer different thresholds, and would need to hold up to challenge from engineers, call centre leads, and retailer account managers simultaneously — with no mandate to force compliance.",
+      "task": "Define a principled, data-backed browser support policy that gave engineering a clear mandate and reduced unnecessary QA scope and tech debt.",
+      "action": "I pulled both top-down data (industry browser market share benchmarks) and bottom-up data (actual browser usage across Ocado's web and mobile properties). I modelled coverage vs support cost trade-offs with engineering — identifying the 80/20 point where we covered the vast majority of users at the least ongoing maintenance cost. I built a clear recommendation, facilitated stakeholder sign-off, and communicated the policy to both engineering and the call centre so each had a concrete reference.",
+      "result": "Policy adopted as company standard. Engineering had a clear in/out mandate for bug triage — reduced QA scope, faster resolution on in-scope issues, no more ambiguous decisions. By setting the 80/20 threshold, engineering could stop spending cycles on edge-case browsers affecting under 1% of users and redirect that capacity to higher-value work. The call centre gained a practical reference for browser complaint escalation. The three-year durability — maintained and updated across multiple product teams, products, and two role transitions — is the outcome signal that matters: a policy still cited and updated three years later is infrastructure.",
+      "keywords": ["engineering partnership", "data-driven decisions", "technical credibility", "browser support", "QA reduction", "tech debt", "cross-functional alignment", "policy design"],
+      "relevance_tags": ["engineering partnership", "data-driven decisions", "platform thinking", "operational excellence"],
+      "faang_dimensions": ["technical_judgment", "influence_without_authority"],
+      "calibration": "Process/infrastructure story — the impact is operational clarity and engineering capacity, not a revenue metric. Three-year durability is the headline signal. Scale context: applied across all Ocado web and mobile properties, multiple engineering teams."
+    },
+    {
+      "id": "story-025",
+      "shortname": "passed-over-pm",
+      "title": "Managing a Passed-Over Senior PM — Building Trust After Promotion",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "I was promoted to Group Product Manager. An experienced Senior PM on the team had also competed for the role and wasn't selected. From day one, the tension was visible — he was clearly uncomfortable reporting to someone who had beaten him to the promotion.",
+      "task": "Build a functional, professional working relationship and create conditions for him to continue growing — without forcing the issue or making the discomfort worse.",
+      "action": "I didn't force the relationship early. Managers who rush to 'fix' this kind of tension usually amplify it. I gave him time to adjust without pressure, and in our 1:1s I leaned into his experience and knowledge rather than asserting authority. I made his development goals explicit and visible, so there was no ambiguity about where he could grow. I set clear ownership boundaries across the team so there was no confusion about decision rights or remit — removing a potential source of ongoing friction.",
+      "result": "Trust rebuilt over 1–2 months. The shift was visible in cross-functional settings — there was a moment in a broader meeting where he publicly backed my direction and bought into my decision, having come round through the collaborative process of working together rather than being managed into it. He continued to grow in his role with clear expectations in place. The initial tension didn't affect team output or team dynamics.",
+      "keywords": ["team leadership", "emotional intelligence", "org design", "manager transition", "promotion", "people management", "trust building"],
+      "relevance_tags": ["team leadership", "leadership", "people management", "emotional intelligence"],
+      "faang_dimensions": ["influence_without_authority", "ownership"],
+      "calibration": "No hard metrics — this is a leadership/EQ story. Appropriate for the dimension. This is a different individual from the PM coached to Senior PM (story-026)."
+    },
+    {
+      "id": "story-026",
+      "shortname": "coaching-pm-to-senior",
+      "title": "Coaching a PM to Senior PM — Creating the Evidence Through Delegation",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "A PM on the platform team had the capability for Senior PM level but lacked the track record — specifically around cross-functional influence and taking ownership beyond their immediate product area. The promotion path required demonstrating impact at a team level, not just delivery in their own lane.",
+      "task": "Develop the PM to the point where they could make a credible case for Senior PM within the year, with a concrete track record of cross-functional leadership as the evidence.",
+      "action": "I ran a gap analysis against the career framework. Influence and cross-functional ownership were the gaps. I created a concrete opportunity: I had started the design system initiative and established its strategic direction — I delegated ongoing leadership of the initiative to this PM. This gave them a real mandate: influencing front-end engineers, UX designers, and product teams across the organisation without formal authority, in a context where results were visible to senior leadership. Weekly 1:1s over nine months, monthly structured development sessions to work through the decisions they were making, challenges they were navigating, and their confidence in senior stakeholder situations.",
+      "result": "The design system initiative reached 70% adoption across product teams, an approximately 80% reduction in UI consistency bugs in areas using it, and approximately 60% faster front-end component build time — all delivered under this PM's leadership of the initiative. Promoted to Senior PM. A promoted Senior PM represents retained expertise, expanded product capacity, and a signal about the platform team's development culture — the lasting value of creating the right conditions for someone to grow.",
+      "keywords": ["coaching", "talent development", "team leadership", "promotion", "delegation", "career development", "design system", "cross-functional influence"],
+      "relevance_tags": ["team leadership", "coaching", "talent development", "organisational excellence"],
+      "faang_dimensions": ["ownership", "scale_and_systems"],
+      "calibration": "The adoption metrics are the PM's achievement — accurate framing: 'I created the opportunity and coached through it; they drove the adoption numbers.' Story-007 (Design System) and this story cover the same initiative from two angles: story-007 is Jack's story, this is the coaching story. Confirmed: 70% adoption landed during Jack's GPM Platform tenure."
+    },
+    {
+      "id": "story-027",
+      "shortname": "mobile-release-trust",
+      "title": "Mobile Release Process — Building Fail-Forward Trust in B2B2C",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "In a B2B2C platform model, retailers controlled whether to accept app updates. Some were reluctant, others lacked the technical operations to manage version updates comfortably. The consequence: bug fixes couldn't reach end users unless the retailer pushed the update. Platform velocity was constrained not by engineering but by partner risk tolerance — and there was no contractual lever to compel update acceptance.",
+      "task": "Build enough trust with retailers to adopt a fail-forward release approach — more frequent releases, faster fixes, less friction at version acceptance.",
+      "action": "I focused on two things: transparency and recovery speed. When bugs occurred, I pushed for same-day or 1–2 day hotfixes — consistently. I used that track record to make the case: the risk isn't in releasing frequently, it's in slow recovery, and we'd demonstrated we could recover fast. I communicated proactively ahead of each release — what was changing, what the risk was, what to do if something surfaced. For retailers who simply wouldn't push new versions due to internal approval cycles or low-tech operations, I accepted that as a structural constraint rather than a failure to persuade.",
+      "result": "1–2 retailers adopted the fail-forward model. Others didn't. Partial win — and the honest outcome. The B2B2C lesson: platform velocity isn't just an engineering problem. You can only move as fast as your partners' risk tolerance allows, and building that tolerance takes time and a demonstrated track record.",
+      "keywords": ["B2B2C", "stakeholder management", "change management", "release management", "partner trust", "platform velocity", "fail-forward", "hotfix"],
+      "relevance_tags": ["stakeholder management", "B2B2C", "change management", "platform thinking"],
+      "faang_dimensions": ["influence_without_authority", "ownership"],
+      "calibration": "Partial success is the honest and more credible result — overclaiming full adoption would invite immediate challenge. Best used as a B2B2C complexity / change management story, not a delivery story with a hard metric. Structural blocker for non-adopting retailers: internal approval cycles and procurement processes, not trust failures."
+    },
+    {
+      "id": "story-028",
+      "shortname": "monolith-dora-slos",
+      "title": "Breaking the Monolith — DORA Metrics and SLO Guardrails",
+      "company": "Ocado Technology Spain",
+      "date": "2021-2023",
+      "situation": "As GPM for the Platform team, the front-end had become monolithic despite a microservice backend. Feature teams were blocked waiting on shared components, engineering velocity was low, and ownership was fragmented. There was no shared measurement framework to track delivery health or surface where the platform was slowing teams down.",
+      "task": "Define an architectural direction enabling teams to move faster with clearer ownership, and establish a measurement framework to track progress — without waiting for a perfect definition before starting.",
+      "action": "I worked closely with software architects to evaluate front-end architectural options, optimising for maintainability, scalability, and extensibility. I introduced DORA metrics as the measurement framework. The defining moment: architects became absorbed in debating the perfect definition of 'lead time' — when does work actually start? Rather than let the debate stall instrumentation, I redirected: 'What can we start measuring now so we can learn?' The pragmatic subset we could instrument immediately was worth more than a theoretically perfect framework we'd never ship. I built an SLO dashboard with engineering for key user journey interactions — first meaningful paint, time to interactivity — with per-journey benchmarks as guardrails.",
+      "result": "Measurement framework established and operational. Before: deployment frequency was untracked — roughly consistent but no baseline. After: approximately 4–5 deployments per week instrumented and visible. MTTR: the team was already recovering well, and we established that most production issues were resolved within 12 hours — a baseline the team could now track and improve against. Lead time remained in progress at handoff — defining when work 'starts' was the hardest problem and we agreed on an approach but needed more data to establish trends. The SLO dashboard worked as designed: a feature shipped by another PM later caused a categories page SLO breach — the dashboard surfaced it, the team refactored quickly.",
+      "keywords": ["DORA metrics", "SLO", "platform architecture", "engineering measurement", "deployment frequency", "MTTR", "monolith", "front-end architecture", "observability"],
+      "relevance_tags": ["technical product management", "engineering partnership", "platform thinking", "data-driven decisions"],
+      "faang_dimensions": ["technical_judgment", "scale_and_systems"],
+      "calibration": "DORA data confirmed: ~4–5 deployments/week; MTTR within 12 hours for most production issues; lead time approach agreed but in progress at handoff. Honest framing: 'went from not knowing to knowing' — the before/after is visibility, not performance transformation. The strongest signal is the judgment call — redirecting architects from perfect to pragmatic."
+    },
+    {
+      "id": "story-029",
+      "shortname": "criteo-evaluation",
+      "title": "Criteo Strategic Evaluation — Long-Term Advertising Platform Direction",
+      "company": "Ocado Technology Spain",
+      "date": "2023",
+      "situation": "The Citrus Ad integration was live and delivering advertising revenue. The question of long-term platform direction was open: was Citrus Ad the right foundation for future retail media growth, or should the platform commit to a different vendor? Three options were in play: Citrus Ad (current), Criteo, and Promote IQ (Microsoft's retail media offering).",
+      "task": "Lead the vendor evaluation to establish the long-term advertising platform strategy — and build the commercial and technical case to commit to a direction.",
+      "action": "I led the vendor evaluation end-to-end. I worked directly with strategy managers and senior leadership at the grocery retail client teams to gather the intelligence I needed on each platform's real-world proposition — not just the vendor pitch: auction mechanics, pricing economics, technical integration requirements, and how each was positioned for the grocery eCommerce vertical specifically. I ran the structured comparison across Criteo, Citrus Ad, and Promote IQ. I built the commercial and technical case to commit to Criteo as the strategic platform: better pricing economics for both Ocado and retail partners, more mature auction capabilities for grocery, and a stronger product roadmap for where retail media was heading.",
+      "result": "Criteo contract signed during my tenure. First features of the Criteo SDK integration were being scoped and initial implementation was underway as I transitioned out of the role. Citrus Ad had proven the advertising concept and delivered the first £1M+, but its auction capabilities weren't built for where retail media was heading — closed-loop measurement, audience segment targeting, cross-retailer attribution. Committing to Criteo positioned the advertising function for the next generation of retail media capabilities, not just the current revenue stream.",
+      "keywords": ["commercial strategy", "vendor selection", "retail media", "advertising platform", "Criteo", "auction mechanics", "strategic partnerships", "eCommerce monetisation"],
+      "relevance_tags": ["commercial strategy", "platform thinking", "strategic partnerships", "revenue strategy"],
+      "faang_dimensions": ["technical_judgment", "ownership"],
+      "calibration": "Strategy and commercial deal story, not a full delivery story — contract signed, integration starting. The delivery story is story-005 (Citrus Ad). Pairs with story-005 to show the full advertising roadmap: delivered revenue now, positioned for the future. Post-handoff delivery not known."
+    },
+    {
+      "id": "story-030",
+      "shortname": "lidar-room-builder",
+      "title": "LiDAR vs Room Builder — Resource Allocation Under Uncertainty",
+      "company": "Panda (Correla/Aireo)",
+      "date": "2024-2025",
+      "situation": "Heat pump installers needed accurate property dimensions for system specification. LiDAR technology was a candidate solution — fast, accurate, and potentially a premium UX signal that could drive sign-ups. The question was whether it was technically ready and whether the target market could actually use it.",
+      "task": "Evaluate LiDAR feasibility and contribute to a resource allocation decision that would determine the primary product direction for the property survey feature.",
+      "action": "I commissioned a technical spike — engineering verdict: LiDAR unreliable at its current maturity level. I ran a top-down device penetration analysis to quantify what proportion of the target heat pump installer market had LiDAR-capable devices. Data showed low penetration — if LiDAR were the only solution, the addressable market would be significantly constrained before the product had proven itself in the market. I presented the analysis to the product director, clients, and tech lead, making the case that building LiDAR-primary would structurally cap the addressable market at a critical early stage. My recommendation: build the manual room builder as the primary solution, with LiDAR as a secondary track to revisit once device penetration improved. The team cycled back to LiDAR partway through; reconfirming the room builder as the right priority was the decision that held.",
+      "result": "Room builder shipped and entered pilot with early companies. The app could serve the full installer base regardless of device. Retrospective: The device penetration data correctly identified the TAM constraint. In hindsight, LiDAR might have been the stronger go-to-market differentiator — a delighter that drove sign-ups — and the data-led framing may have underweighted that strategic value. A time-boxed LiDAR pilot with one willing retailer — running in parallel with the room builder rather than as a competing track — would have stress-tested the differentiation assumption without delaying the primary path. That's the experiment I'd run earlier next time.",
+      "keywords": ["resource allocation", "data-driven decisions", "go-to-market judgment", "product strategy", "LiDAR", "device penetration", "technical spike", "TAM analysis"],
+      "relevance_tags": ["product strategy", "data-driven decisions", "go-to-market", "technical judgment"],
+      "faang_dimensions": ["technical_judgment", "ambiguity"],
+      "calibration": "Ownership: Jack had influence, not sole decision authority — product director, clients, and tech lead all contributed. Correct framing: 'I built and presented the analytical case that informed the team's decision.' The retrospective is the strongest part of this story at senior level — shows ability to question data-led decisions."
+    },
+    {
+      "id": "story-031",
+      "shortname": "evi-cassidy-buy",
+      "title": "EVI Knowledge Base — Build vs Buy: Proving Value Fast",
+      "company": "SherpasDurden",
+      "date": "2024-2025",
+      "situation": "A Dutch occupational health provider (EVI) needed staff to navigate complex employment rehabilitation guidance faster. Manual lookup was slow, inconsistent, and limiting caseload capacity. The challenge: deliver a working knowledge base solution quickly, within budget, and within compliance constraints as understood at the time.",
+      "task": "Architect and deploy a knowledge base solution that could demonstrate clear value to the client fast, without over-investing in infrastructure before the value case was established.",
+      "action": "I made a deliberate build vs buy decision in favour of Cassidy AI — a third-party RAG + agent platform. The rationale: fastest path to proving the value proposition with manageable upfront investment, and EU data residency requirements weren't yet a binding constraint. I built the data ingestion pipeline and refresh mechanics to keep government regulation content current as policy changed. Onboarded 5–10 staff users. The goal was value-first: demonstrate the concept works before investing in a ground-up build.",
+      "result": "Client reported handling approximately twice as many cases in the same time period following deployment, with the same headcount — attributing this to faster case advice delivery enabled by the AI agent. Staff were spending less time per case on information lookup and triage; the time freed went directly into handling more cases. The buy decision proved justified: value established quickly, lower upfront investment than a ground-up build, and a clear baseline for the next phase.",
+      "keywords": ["build vs buy", "AI strategy", "RAG", "Cassidy AI", "knowledge management", "delivery speed", "occupational health", "data ingestion"],
+      "relevance_tags": ["AI systems architecture", "product strategy", "build vs buy", "AI product management"],
+      "faang_dimensions": ["technical_judgment", "ambiguity"],
+      "calibration": "2x throughput: client self-reported with same headcount. Cassidy AI can be named — adds specificity. This is Phase 1; Phase 2 (EU compliance rebuild) is story-032 — best told together as a two-phase arc. Build vs buy decision: compliance requirements that later drove the rebuild weren't yet clear at decision time. That's deliberate staging, not a mistake."
+    },
+    {
+      "id": "story-032",
+      "shortname": "evi-eu-rebuild",
+      "title": "EVI Knowledge Base — Rebuilding for EU Compliance",
+      "company": "SherpasDurden",
+      "date": "2024-2025",
+      "situation": "The Cassidy AI solution was working and the 2x caseload results were established. As EU data residency requirements became clearer, using a third-party US-hosted platform raised compliance concerns. Cost control and the ability to tune retrieval logic — adding custom evaluation, adjusting chunking, implementing hybrid search — were also factors the bought platform couldn't accommodate.",
+      "task": "Rebuild the knowledge base from scratch on EU-compliant infrastructure without disrupting the service the client was relying on daily.",
+      "action": "I rebuilt the system on EU-compliant infrastructure, this time designing the retrieval architecture from the ground up. Chunking strategy used a chain-of-density approach — tiered document structure where the agent could call progressively deeper information layers based on question complexity. This made the retrieval agentic: rather than a flat document search, the agent navigated document tiers, giving more confidence in source attribution at the cost of slightly slower retrieval. The chunking was driven by the document structure of the government rehabilitation guidance — each tier reflecting a natural structural unit of the source material. Hybrid search combined semantic similarity with keyword matching: keyword matching for exact statutory references, semantic similarity for interpretive and contextual queries. A dedicated agent retrieval layer let the AI decide which sources to query based on question type. Implemented the evaluation framework (story-016 — AI Evaluation Framework) to ensure quality was maintained through the transition. Managed the migration to preserve service continuity.",
+      "result": "Full technical ownership and EU compliance achieved. Third-party subscription cost eliminated. The 2x caseload throughput was maintained through the rebuild. The two-phase arc demonstrates a deliberate approach to AI product decisions: buy to prove value fast, rebuild for compliance and control when requirements change — not a mistake corrected, but a strategy executed in stages.",
+      "keywords": ["EU compliance", "GDPR", "RAG", "knowledge base", "agentic RAG", "chain-of-density", "hybrid search", "retrieval architecture", "chunking strategy", "EU data residency"],
+      "relevance_tags": ["AI systems architecture", "compliance", "technical credibility", "AI product management"],
+      "faang_dimensions": ["technical_judgment", "ownership"],
+      "calibration": "Phase 2 result is compliance, control, and cost — not new throughput (that came from Phase 1). Probe: 'Was the Cassidy decision a mistake?' → No. Compliance requirements weren't binding at time of initial decision. Staged approach was deliberate. Strongest told together with story-031 as a two-phase arc."
     }
   ],
   "interests": [

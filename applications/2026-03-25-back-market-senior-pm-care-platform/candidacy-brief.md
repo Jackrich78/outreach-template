@@ -156,4 +156,50 @@ At Ocado, adding new market contexts (international expansion, franchise busines
 
 ---
 
-*When an interview stage is confirmed: run `/prep 2026-03-25-back-market-senior-pm-care-platform --stage phone-screen` to generate the day-before brief.*
+---
+
+## 8. Post-Call Intel (Phone Screen -- 2026-04-01)
+
+### Interview Process (5 steps, confirmed by recruiter)
+| Step | Format | Interviewer(s) | Focus |
+|------|--------|---------------|-------|
+| 1. Recruiter screen | Video call | Recruiter (TA) | DONE -- 2026-04-01 |
+| 2. Live case study | With HM + PM | **Ketty** (Hiring Manager) + another PM | Metrics problem, how to prioritise |
+| 3. PM role fit | Profile match | TBC | Classical PM competency |
+| 4. Stakeholder interview | TBC | **Julie** | Stakeholder management evaluation |
+| 5. Values test | TBC | **Jiao Mei** (Head of Internal Care) | Back Market values alignment |
+
+### Key Themes to Prepare For (Next Rounds)
+From recruiter's own framing of what they're looking for:
+
+1. **Data-driven decision making** -- monitoring, experimentation, North Star metrics. Jack's evidence: analytics framework at Ocado, checkout optimisation (story-008, £3.50 basket increase), OKR framework (story-006), AI evaluation framework (story-016). Needs to be foregrounded more than in the phone screen.
+
+2. **NOT only AI scope** -- recruiter explicitly said they don't want someone who only works on AI. The AI integration is one part of the Care Platform PM's remit, not the whole job. Rebalance the pitch to lead with platform governance, stakeholder management, and data-driven outcomes.
+
+3. **Stakeholder management in complex environments** -- this is the #1 soft skill signal. Internal customers, multi-team coordination, business unit autonomy. Jack's evidence: design system adoption (story-007), OKR rollout (story-006), French client checkout (story-018).
+
+4. **Customer care personalisation** -- personalising care pages based on user and business needs. Think about this for the case study: how do you approach personalisation for different verticals (consumer vs B2B vs repair)?
+
+5. **Technically fluent but not engineering** -- they want a PM who can have peer-level conversations with the EM and 8 engineers, not a PM who wants to build the AI themselves.
+
+### Salary Intel Update
+- **Confirmed band: EUR 80,000 -- 89,000**
+- Jack quoted EUR 85-95K -- at the top end of their range
+- Negotiation room is tight; equity/bonus structure becomes important
+
+### Team Structure (Confirmed)
+- Care area: 5-6 squads
+- 1 EM (Jack's primary engineering partner), 8 engineers, 1 shared designer, no QA
+- Barcelona office: ~150 people total
+
+### Role Expectations (Confirmed)
+- 3 months: understand ways of working
+- 6 months: clear impact KPIs
+- 12 months: independence, autonomy, respected by stakeholders
+
+### Self-Assessment (for next round prep)
+- The 90-second opening leaned too AI-heavy -- needs rebalancing toward platform governance, user needs, driving outcomes
+- Voice agent story should lead with user journey understanding, not technology: mapping the intake process, identifying waste, designing escalation paths, creating SOPs
+- Data-driven narrative needs strengthening for the case study round
+
+*Next step: If invited to case study, run `/prep 2026-03-25-back-market-senior-pm-care-platform --stage interview-1` to generate HM-round prep.*

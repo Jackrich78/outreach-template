@@ -1,6 +1,6 @@
 # Applications Tracker
 
-*Last updated: 2026-03-27 | 21 applications*
+*Last updated: 2026-03-30 | 21 applications*
 
 | Company | Role | Status | Fit | ATS | Source | CV File |
 |---------|------|--------|-----|-----|--------|---------|
@@ -8,23 +8,23 @@
 | Alignerr | AI Safety Analyst | ✅ strategy-approved | 50/100 | 100% | LinkedIn | cv-jack-alignerr-2026-03.docx |
 | Quik Hire Staffing (agency — real employer unknown) | Product Validation Expert (Remote) | ✅ strategy-approved | 68/100 | 100% | LinkedIn | cv-jack-quik-hire-staffing-2026-03.docx |
 | Humiint | Fractional Chief Customer Officer | ✅ strategy-approved | 52/100 | 100% | LinkedIn | cv-jack-humiint-2026-03.docx |
-| ElevenLabs | Forward Deployed Engineer - Strategist | ✅ strategy-approved | 82/100 | 100% | LinkedIn | cv-jack-elevenlabs-2026-03.docx |
-| Hopper | Principal Product Manager - AI Travel | 📤 applied | 52/100 | 65% | LinkedIn | cv-jack-hopper-2026-03.docx |
+| ElevenLabs | Forward Deployed Engineer - Strategist | 📤 applied | 82/100 | 100% | LinkedIn | cv-jack-elevenlabs-2026-03.docx |
+| Hopper | Principal Product Manager - AI Travel | ❌ rejected | 52/100 | 65% | LinkedIn | cv-jack-hopper-2026-03.docx |
 | Artificial Labs | Forward Deployed Engineer | ⏭️ skipped | 38/100 | — | direct | — |
 | Hostaway | Internal AI Tools Specialist | ❌ rejected | 70/100 | 100% | LinkedIn | cv-jack-hostaway-2026-03.docx |
 | Best Practice Network | AI and Automation Apprenticeship Tutor | 📤 applied | 28/100 | 73% | Indeed | cv-jack-bpn-ai-automation-tutor-2026-03.docx |
 | GitLab | Principal Product Manager, AI Control Plane and Guardrails | 📤 applied | 62/100 | 100% | LinkedIn | cv-jack-gitlab-2026-03.docx |
-| Acronis | Senior Product Manager - AI | 📤 applied | 80/100 | 100% | LinkedIn | cv-jack-acronis-2026-03.docx |
+| Acronis | Senior Product Manager - AI | 📞 phone-screen | 80/100 | 100% | LinkedIn | cv-jack-acronis-2026-03.docx |
 | Evinova (AstraZeneca) | Associate Principal AI Solutions Architect | 📤 applied | 52/100 | 78% | LinkedIn | cv-jack-evinova-2026-03.docx |
 | Dow Jones | Principal Product Manager, AI Platform | 📤 applied | 84/100 | 100% | LinkedIn | cv-jack-dow-jones-2026-03.docx |
 | Payhawk | Product Marketing Manager | ⏭️ skipped | 39/100 | — | Wellfound | — |
-| Back Market | Senior Product Manager - Care Platform | 📤 applied | 82/100 | 100% | LinkedIn | cv-jack-back-market-2026-03.docx |
+| Back Market | Senior Product Manager - Care Platform | 📞 phone-screen | 82/100 | 100% | LinkedIn | cv-jack-back-market-2026-03.docx |
 | SemiAnalysis | Research Analyst - Energy | ⏭️ skipped | 34/100 | — | Dover | — |
-| Skyscanner | Principal Product Manager, AI Platform | 📤 applied | 78/100 | 100% | LinkedIn | cv-jack-skyscanner-2026-03.docx |
+| Skyscanner | Principal Product Manager, AI Platform | ❌ rejected | 78/100 | 100% | LinkedIn | cv-jack-skyscanner-2026-03.docx |
 | Elastic | Principal Product Manager AI-driven, Observability | 📤 applied | 76/100 | 94% | LinkedIn | cv-jack-elastic-2026-03.docx |
-| Monzo | Senior Product Manager, EU | ✅ strategy-approved | 77/100 | 92% | referral | cv-jack-monzo-2026-03.docx |
+| Monzo | Senior Product Manager, EU | 📤 applied | 77/100 | 92% | referral | cv-jack-monzo-2026-03.docx |
 | Preply | Senior Product Strategy & Operations Manager | 📤 applied | 74/100 | 100% | LinkedIn | cv-jack-preply-2026-03.docx |
-| Flyboard AI | AI Deployment Strategist | ✅ strategy-approved | 62/100 | 100% | LinkedIn | cv-jack-flyboard-2026-03.docx |
+| Flyboard AI | AI Deployment Strategist | 📤 applied | 62/100 | 100% | LinkedIn | cv-jack-flyboard-2026-03.docx |
 
 ---
 

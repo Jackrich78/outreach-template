@@ -42,7 +42,7 @@
 ## Repository Layout
 
 ```
-data/professional-profile.json     ← Master KB: 18 STAR stories + skills — READ-ONLY
+data/professional-profile.json     ← Master KB: 32 STAR stories (31 active, story-012 retired) + skills — READ-ONLY
 data/cv-data.base.json             ← Base CV template — READ-ONLY, copy per application
 data/qa-bank.json                  ← Q&A response bank — mutable (append/refine, never delete)
 cv-generator/generate-cv.js        ← Node.js DOCX generator (invoke from project root)
@@ -121,7 +121,7 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 
 | Source | Authority for |
 |---|---|
-| `data/professional-profile.json` | 18 STAR stories, FAANG dimensions, company modes — READ-ONLY |
+| `data/professional-profile.json` | 32 STAR stories (31 active, story-012 retired), FAANG dimensions, company modes — READ-ONLY |
 | `data/qa-bank.json` | Q&A response bank — best portal answers + interview prep by theme. Mutable. |
 | `docs/features/FEAT-000_.../prd.md` | Full pipeline spec, applications.json schema, status vocabulary |
 | `.claude/skills/cv-generator/SKILL.md` | CV generator invocation, ATS rules, tailoring patterns |

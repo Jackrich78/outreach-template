@@ -89,8 +89,8 @@
       "source": "LinkedIn",
       "contact": null,
       "date_found": "2026-03-23",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-30",
+      "status": "applied",
       "ats_score": 100,
       "cv_file": "cv-jack-elevenlabs-2026-03.docx",
       "fit_score": 82,
@@ -106,12 +106,12 @@
       "contact": null,
       "date_found": "2026-03-23",
       "date_applied": "2026-03-23",
-      "status": "applied",
+      "status": "rejected",
       "ats_score": 65,
       "cv_file": "cv-jack-hopper-2026-03.docx",
       "fit_score": 52,
       "notes": "Fit 52/100 \u2014 Tweak. ATS 65% (below 70% threshold \u2014 honest representation, missing predictive/anomaly/drift/pricing keywords that Jack hasn't demonstrated). Two critical gaps: no predictive systems/anomaly detection, no pricing/marketplace intelligence. Strong on AI-native product ownership, model evaluation, cross-functional leadership. Company in transition (Capital One acquiring tech + 150 employees). \u20ac90-150K + pre-IPO equity. 6-stage interview with take-home + VP bar raiser.",
-      "outcome": null,
+      "outcome": "rejected",
       "salary_range": null
     },
     {
@@ -186,13 +186,28 @@
       "contact": "Mihaela Contescu (Global TA @ Acronis)",
       "date_found": "2026-03-23",
       "date_applied": "2026-03-24",
-      "status": "applied",
+      "status": "phone-screen",
       "ats_score": 100,
       "cv_file": "cv-jack-acronis-2026-03.docx",
       "fit_score": 80,
-      "notes": "Fit 80/100 \u2014 Apply. ATS 100%. Applied via Workday portal. Strong match: LLM/agentic AI/multi-agent orchestration/RAG/AI evaluation all directly demonstrated. Platform thinking from Ocado GPM. Barcelona perfect match. Notable gaps: cybersecurity domain (preferred, bridgeable via regulated-industry transfer), 18 months vs 3+ years AI PM (depth compensates), no fine-tuning. Acronis 1,800+ employees, Swiss HQ, $658M raised, 20K MSP partners. AI is becoming core platform capability. Interview: ~25-33 days, expect broader scope than JD. Recruiter: Mihaela Contescu.",
+      "notes": "Fit 80/100. ATS 100%. Phone screen 2026-04-01 with Mihaela (Global TA). Quick, direct style — 'work well under pressure' emphasised first (culture signal). No Barcelona office but Acronis has Spanish LLC — fully remote employee. New headcount role. HM: Alex, team of 15. AI for clients + AI in platform. Process: 30-min HM call (Alex — product walkthrough + Q&A) → mini project (2-day turnaround) → project discussion interview → director-level final. Moving quickly — next steps in 1-2 days. No-AI-tools rule is about AI avatars in interviews, not daily work — they understand AI tools needed for the role. EUR 100K is top of band; Mihaela checking Barcelona-specific band (may be lower). Awaiting next steps.",
       "outcome": null,
-      "salary_range": null
+      "salary_range": {
+        "min": 85000,
+        "max": 100000,
+        "currency": "EUR",
+        "basis": "annual",
+        "confidence": "medium",
+        "sources": [
+          "glassdoor.com/Salary/Acronis-Senior-Product-Manager-Salaries-E152824_D_KO8,30.htm",
+          "glassdoor.com/Salaries/barcelona-spain-senior-product-manager-salary",
+          "levels.fyi/t/product-manager/levels/senior/locations/barcelona-esp",
+          "ravio.com/blog/product-manager-salary-trends",
+          "payscale.com/research/ES/Job=Senior_Product_Manager/Salary"
+        ],
+        "ask": 90000,
+        "notes": "EUR 100K confirmed as top of band by recruiter. Barcelona-specific band TBC — may be lower. Ask EUR 90K holds as midpoint. If Barcelona band is lower, floor EUR 85K."
+      }
     },
     {
       "slug": "2026-03-23-evinova-ai-solutions-architect",
@@ -250,11 +265,11 @@
       "contact": null,
       "date_found": "2026-03-25",
       "date_applied": "2026-03-25",
-      "status": "applied",
+      "status": "phone-screen",
       "ats_score": 100,
       "cv_file": "cv-jack-back-market-2026-03.docx",
       "fit_score": 82,
-      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Applied via Ashby portal with CV + cover letter. No critical gaps. Strong: internal platform PM at Ocado (design system, franchise architecture), AI agent deployment in care contexts (SherpasDurden EVI voice + knowledge base), eCommerce at scale (\u00a3100M Ocado platform), sustainability authentic match (BSc Product Design, LCA, Innate Nutrition, genuine passion for circular economy). Notable: no prior care/support platform title \u2014 bridge via SherpasDurden AI-for-support deployments. Barcelona location confirmed eligible (Paris primary). B Corp 93.2. 32-day avg hiring, 2.65/5 difficulty. Comp rated 3.3/5 on Glassdoor \u2014 probe at offer stage.",
+      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Applied via Ashby portal with CV + cover letter. Phone screen 2026-04-01: recruiter confirmed salary band EUR 80-89K. HM is Ketty. 5-stage process: recruiter (done) \u2192 live case study (Ketty + PM, metrics/prioritisation) \u2192 PM role fit \u2192 stakeholder interview (Julie) \u2192 values test (Jiao Mei, Head of Internal Care). Care area: 5-6 squads, 1 EM, 8 engineers, shared designer, no QA. They want data-driven + technically fluent + stakeholder management; explicitly said NOT someone who only wants AI scope. Care 2.0 launched 2025, migrated Zendesk \u2192 Intercom. Barcelona office ~150 people. Awaiting result ~1 week.",
       "outcome": null,
       "salary_range": {
         "min": 85000,
@@ -268,8 +283,8 @@
           "payscale.com/research/ES/Job=Senior_Product_Manager/Salary/1fb26f79/Barcelona",
           "ravio.com/blog/product-manager-salary-trends"
         ],
-        "ask": null,
-        "notes": "Barcelona Senior PM market \u20ac70\u201395K. Back Market comp rated 3.3/5 \u2014 below-market reputation; probe Paris vs Barcelona rate basis before accepting. Floor \u20ac75K."
+        "ask": "85000-95000",
+        "notes": "Recruiter confirmed band EUR 80-89K. Jack quoted EUR 85-95K (top of band). Negotiation room tight. Barcelona Senior PM market \u20ac70\u201395K. Back Market comp rated 3.3/5. Floor \u20ac80K (bottom of their confirmed band)."
       }
     },
     {
@@ -296,12 +311,12 @@
       "contact": null,
       "date_found": "2026-03-26",
       "date_applied": "2026-03-26",
-      "status": "applied",
+      "status": "rejected",
       "ats_score": 100,
       "cv_file": "cv-jack-skyscanner-2026-03.docx",
       "fit_score": 78,
       "notes": "Fit 78/100 \u2014 Apply. ATS 100% (15/15 JD must-haves). Barcelona match. Strong: RAG/LLM/eval frameworks (story-016, story-001), developer productivity platform mandate at Ocado (GPM Platform, DORA-aligned OKR bullet), AI Workflow Starter (developer tooling credential). Notable gaps bridged: DORA/Core4 vocabulary added; model registry framed as eval-as-CI/CD. Internal developer platform PM at ~100M-user travel company. OpenAI partnership. 200+ applicants. Avg 32 days hiring, 2.82/5 difficulty. Salary not stated; quote \u20ac110-130K (market range \u20ac92-137K Barcelona Principal PM; Skyscanner 4/5 comp, +10% above market).",
-      "outcome": null,
+      "outcome": "rejected",
       "salary_range": "\u20ac110,000 \u2013 \u20ac130,000"
     },
     {
@@ -341,8 +356,8 @@
       "source": "referral",
       "contact": "Ricardo (former Ocado manager, now at Monzo — shared role directly)",
       "date_found": "2026-03-26",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-30",
+      "status": "applied",
       "ats_score": 92,
       "cv_file": "cv-jack-monzo-2026-03.docx",
       "fit_score": 77,
@@ -366,8 +381,8 @@
       "source": "LinkedIn",
       "contact": null,
       "date_found": "2026-03-27",
-      "date_applied": null,
-      "status": "strategy-approved",
+      "date_applied": "2026-03-31",
+      "status": "applied",
       "ats_score": 100,
       "cv_file": "cv-jack-flyboard-2026-03.docx",
       "fit_score": 62,

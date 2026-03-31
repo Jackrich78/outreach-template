@@ -1,7 +1,7 @@
 {
   "_meta": {
     "version": "1.0.0",
-    "lastModified": "2026-03-11",
+    "lastModified": "2026-03-27",
     "description": "Base CV template. Copy to applications/[slug]/cv-data.json and tailor per application. Never overwrite this file.",
     "knowledgeBase": "data/professional-profile.json",
     "generator": "cv-generator/generate-cv.js",
@@ -11,7 +11,7 @@
       "coreSkills: reorder/rewrite to lead with most relevant for the role",
       "additionalSkills: remove less relevant, add role-specific ones",
       "experience: use showByDefault:false entries for roles where the background adds value (e.g. engineering background for deep tech roles)",
-      "£100M revenue stream framing: defensible as 'architected the platform that generates £100M/year for clients'. Can be reframed as '1% annual revenue growth' for audiences who will probe the number",
+      "£100M framing: Jack led the advertising/Martech product roadmap within Ocado's £100M/year eCommerce platform. His specific delivery: £1M+ in incremental advertising revenue via the Citrus Ad auction platform (not Criteo). Criteo was the strategic evaluation — contract signed, integration starting at handoff. The £100M is the total platform value — never imply Jack created £100M. Use: 'Led the advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform, delivering £1M+ in new advertising revenue through the Citrus Ad integration.'",
       "26% page load improvement: from React migration (Ocado UK Shopping Experience). Can be presented as 15-20% conservatively if challenged",
       "design system metrics: 80% UI bug reduction, 70% team adoption, 60% front-end build time reduction — use all three or pick the most relevant",
       "OKR/reorg framing: 4 product teams, ~35 people total. Zero attrition through change. Adopted without an org-wide mandate.",
@@ -37,14 +37,14 @@
     "linkedin": "uk.linkedin.com/in/jackrich7"
   },
 
-  "aboutMe": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), achieving 2-3x throughput gains and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) and architecting a £100M/year eCommerce monetisation platform. Hands-on technical depth across orchestration patterns, retrieval systems, evaluation, and responsible AI — building with the same tools I specify.",
+  "aboutMe": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), with clients reporting approximately 2x throughput improvements and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) across Ocado's eCommerce platform, including the £100M/year monetisation function. Hands-on technical depth across orchestration patterns, retrieval systems, evaluation, and responsible AI — building with the same tools I specify.",
 
   "_aboutMeVariants": {
     "_note": "Tailor to role type — swap out the main aboutMe field above per application",
-    "ai_technical_pm": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), achieving 2-3x throughput gains and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading the platform team across 4 product teams (~35 people) and architecting a £100M/year eCommerce monetisation platform. Technical depth across modern AI architectures — orchestration patterns, retrieval systems, evaluation, responsible AI — with the product judgment to know what to build and why.",
-    "commercial_revenue": "Senior product leader with a track record of building products that generate real, measurable revenue — and the technical depth to build them right. At Ocado Technology, I architected a £100M/year eCommerce monetisation platform and led 5 Product Managers through platform transformation and international expansion. Since 2024, as co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design and deploy production agentic AI systems: multi-agent orchestration, RAG, voice agents, delivering 60% operational cost reductions and 2-3x throughput improvements. Equally at home in strategy, discovery, delivery, and the engineering room.",
+    "ai_technical_pm": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), with clients reporting approximately 2x throughput improvements and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) across Ocado's eCommerce platform, including the £100M/year monetisation function. Technical depth across modern AI architectures — orchestration patterns, retrieval systems, evaluation, responsible AI — with the product judgment to know what to build and why.",
+    "commercial_revenue": "Senior product leader with a track record of building products that generate real, measurable revenue — and the technical depth to build them right. At Ocado Technology, I led the advertising and monetisation product roadmap within Ocado's £100M/year eCommerce platform, delivering £1M+ in new advertising revenue and leading 5 Product Managers through platform build and international expansion. Since 2024, as co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design and deploy production agentic AI systems: multi-agent orchestration, RAG, voice agents, delivering 60% operational cost reductions and approximately 2x throughput improvements for clients. Equally at home in strategy, discovery, delivery, and the engineering room.",
     "product_director_leadership": "Senior product and organisational leader with 10+ years building high-performing teams and delivering measurable outcomes at scale. At Ocado Technology, I led 5 Product Managers, orchestrated a 4-team reorganisation across ~35 people, introduced OKR frameworks, and hired and developed 7 PMs across two major roles. In parallel, as co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design and deploy production agentic AI systems: multi-agent orchestration, RAG, voice agents, delivering measurable outcomes for enterprise clients. Strong across team building, strategic alignment, and cultural change — grounded in individual technical credibility.",
-    "consultancy_founder": "Founder and senior product leader with a rare combination: enterprise product leadership at scale and hands-on production AI engineering. As co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design, build, and deploy agentic AI systems from zero to production: multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. My enterprise foundation: Group Product Manager at Ocado Technology, architecting a £100M/year monetisation platform and leading teams through strategic transformation. I operate at the intersection of technical credibility, commercial delivery, and operational excellence."
+    "consultancy_founder": "Founder and senior product leader with a rare combination: enterprise product leadership at scale and hands-on production AI engineering. As co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design, build, and deploy agentic AI systems from zero to production: multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. My enterprise foundation: Group Product Manager at Ocado Technology, leading product across Ocado's eCommerce platform — including the £100M/year monetisation function — and leading teams through strategic transformation. I operate at the intersection of technical credibility, commercial delivery, and operational excellence."
   },
 
   "coreSkills": [
@@ -107,7 +107,7 @@
           "bullets": [
             "Deployed voice intake agent automating 45-minute patient questionnaire calls — reducing operational costs by 60% and reclaiming ~150 specialist hours per month in pilot, with the system designed to process 20,000 cases per month at full scale.",
             "Built a multi-dimensional AI evaluation framework for a production RAG agent in a regulated healthcare environment — with layered evaluation across retrieval (chunk hit rate by question type), generation (faithfulness and groundedness), and safety (graceful refusal for out-of-scope queries). Structured golden datasets across factual, policy, multi-document, and edge-case question buckets, with risk-tiered release gates that assess topic-slice performance and critical error rate — not just aggregate scores.",
-            "Designed and deployed a multi-agent knowledge system for a Dutch occupational health provider — cutting case advice time by 60% and doubling specialist throughput, enabling the client to process twice the caseload without adding headcount.",
+            "Designed and deployed a multi-agent knowledge base for a Dutch occupational health provider — the client reported handling approximately twice as many cases in the same time period, attributing the improvement to faster case advice, without adding headcount.",
             "Designed and built a multi-agent compliance research pipeline (GDPR, EU AI Act) — compressing research cycles from one week to one hour, with outputs at 80% completion delivered through a structured human-in-the-loop review layer for quality assurance and sign-off.",
             "Built an AI-powered quote automation pipeline for a vertical farming client — reducing quote generation time by 60% and eliminating a class of pricing errors that previously required senior review.",
             "Built SherpasDurden's AI-powered outreach system — reducing per-prospect content creation from hours to 5 minutes through quality-based lead scoring and personalised sequence generation."
@@ -147,9 +147,9 @@
           "dateFrom": "march 2023",
           "dateTo": "october 2023",
           "bullets": [
-            "Led the product roadmap for Ocado's £100M/year eCommerce advertising platform — balancing ad placement strategy, programmatic auction requirements, and retailer-specific constraints across a portfolio of multinational grocery clients.",
-            "Led 5 Product Managers to design and ship a multi-format eCommerce advertising platform — expanding from zero programmatic capability to a full auction-based ad system, becoming the primary monetisation channel for multinational grocery clients.",
-            "Spearheaded selection and integration of the Criteo advertising platform — adding auction-based ad capabilities that drove £1M+ in incremental annual revenue for retail clients and establishing programmatic-ready infrastructure for future monetisation growth.",
+            "Led 5 Product Managers to build and launch Ocado's eCommerce advertising platform from zero programmatic capability — owning the roadmap across ad placement strategy, programmatic auction requirements, and retailer-specific constraints for a portfolio of multinational grocery clients.",
+            "Delivered £1M+ in incremental advertising revenue through the Citrus Ad auction platform — configuring 7–8 auction placements across 3 retailers via deal-based revenue share, establishing the advertising function from zero to operational.",
+            "Led strategic vendor evaluation selecting Criteo as the long-term advertising platform — negotiated contract and initiated SDK integration to position the function for next-generation retail media capabilities (closed-loop measurement, audience targeting).",
             "Partnered with C-suite stakeholders at international grocery chains to define bespoke monetisation strategies — navigating differences in market maturity, regulatory environment, and technical readiness to maintain platform adoption across all accounts."
           ]
         },
@@ -161,7 +161,7 @@
             "Led a departmental reorganisation pivoting 4 product teams (~35 people) to a new developer productivity and internal platform mission — navigating significant structural resistance as teams moved away from client-facing ownership, with roles at risk of elimination if the new mission failed to prove value. Achieved full adoption with zero attrition.",
             "Introduced OKR framework across 5 product and engineering teams (~35 people) — driving adoption bottom-up without an org-wide mandate by demonstrating direct alignment between team objectives and company priorities, achieving full adoption within 2 quarters and sustaining for 5+ quarters.",
             "Hired 3 Product Managers and developed 4 through structured coaching and stretch assignments — 1 promoted to Senior PM, 2 transitioning into PM careers for the first time — sustaining zero attrition through significant organisational restructure.",
-            "Championed adoption of a shared design system across 70% of product teams — without a mandate — reducing UI inconsistency bugs by 80% and cutting front-end component build time by 60%."
+            "Championed adoption of a shared design system across 70% of product teams — without a mandate — with front-end UI component bug tickets dropping by approximately 80% in teams using the system and engineers reporting approximately 60% faster front-end component build time."
           ]
         },
         {
@@ -169,8 +169,8 @@
           "dateFrom": "june 2021",
           "dateTo": "october 2021",
           "bullets": [
-            "Co-developed GTM strategy with C-suite for a new same-day grocery proposition — modelling a 30% TAM expansion opportunity across urban target segments based on immediacy spend gap analysis.",
-            "Led end-to-end technical discovery to protect a capacity-constrained roadmap under competing strategic demands — identifying critical dependencies that enabled both the same-day quick commerce expansion and existing multinational client commitments to proceed in parallel."
+            "Led cost-impact analysis and strategic scenario modelling for a same-day delivery proposition — projecting a 30% TAM expansion opportunity while identifying critical dependencies on core infrastructure, informing senior leadership's prioritisation decision.",
+            "Led end-to-end technical discovery to protect a capacity-constrained roadmap under competing strategic demands — identifying critical dependencies and delivery risks that enabled senior leadership to make an informed decision to focus on existing client commitments."
           ]
         },
         {
@@ -178,9 +178,9 @@
           "dateFrom": "march 2020",
           "dateTo": "june 2021",
           "bullets": [
-            "Directed delivery of multiple native mobile features including deep links, SDK strategy, and streamlined release process to scale the platform across international markets.",
-            "Shipped the login and onboarding flow enabling Ocado's franchise business model on OSP — supporting ICA Sweden (Scandinavia's leading grocery retailer) in onboarding approximately 200 franchise stores onto the platform and establishing the multi-tenant authentication architecture for future franchise growth.",
-            "Spearheaded configurable checkout solution that reduced roadmap complexity and increased average basket size by £3.50+."
+            "Shipped the mobile app login, onboarding, and store selector experience enabling ICA Sweden's franchise model on OSP — Scandinavia's leading grocery retailer onboarding approximately 200 franchise stores, each with dynamically configured product range and pricing; also built deep linking on iOS and Android across approximately 100 stores with a deliberately negotiated ownership boundary.",
+            "Held platform integrity against client pressure to embed bespoke payment-card logic in shared checkout infrastructure serving 10+ international retailers — designed and delivered a configurable alternative that met the French UX requirement without creating multi-tenant technical debt or setting a precedent for bespoke client exceptions.",
+            "Built fail-forward release trust with B2B2C retail partners — established same-day or 1–2 day hotfix cadence to demonstrate recovery reliability in a platform where retailers controlled version acceptance, reducing friction on update adoption."
           ]
         }
       ]
@@ -198,6 +198,7 @@
           "dateTo": "march 2020",
           "bullets": [
             "Led front-end framework migration to React, achieving a 26% improvement in page load time for the 50th percentile of users.",
+            "Owned configurable checkout and basket optimisation — integrating HYRO replenishment prompts and cross-sell recommendations with structured testing discipline (regression monitors vs uplift experiments) — observing a £3.50 average basket size improvement over the course of the role.",
             "Created analytics framework across the product area, enabling data-driven decision-making and continuous performance optimisation."
           ]
         },

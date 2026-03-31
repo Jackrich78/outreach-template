@@ -160,7 +160,50 @@ The sustainability signal is also unusually authentic: a Product Design BSc with
 
 ---
 
-## 8. SOURCES
+## 8. POST-CALL INTEL (Phone Screen — 2026-04-01)
+
+*Intelligence gathered from recruiter phone screen. Updates research baseline.*
+
+### Company Context (New)
+- **Care 2.0 launched in 2025** -- back office system to create the best aftercare service. They migrated from Zendesk to Intercom and now want a more unified, efficient system across multiple verticals.
+- **Barcelona office: ~150 people.** Back Market is spread across Bordeaux, Paris, and Barcelona with smaller satellite offices.
+
+### Team Structure (Confirmed)
+- **Care area: 5-6 squads**
+- **1 Engineering Manager** (Jack's primary engineering partner)
+- **8 engineers**
+- **1 shared product designer**
+- **No QA** -- teams handle quality themselves
+- **Hiring Manager: Ketty**
+
+### Confirmed Salary Band
+- **EUR 80,000 -- 89,000** (recruiter-confirmed range)
+- Jack quoted EUR 85-95K -- sits at the top end of their band. Negotiation room is tight.
+
+### Interview Process (5 steps total)
+1. **Recruiter phone screen** -- DONE (2026-04-01)
+2. **Live case study** with Ketty (HM) + another PM -- problem with metrics, how to prioritise them
+3. **Classical PM role fit / profile match**
+4. **Stakeholder interview** with Julie
+5. **Back Market values test** with Jiao Mei (Head of Internal Care)
+
+### What They're Screening For (Recruiter's Own Words)
+- **Data-driven** -- monitoring, experimentation experience
+- **Technically fluent** -- but NOT someone who only wants to work on AI (important signal)
+- **Soft skills** -- proactive, customer-driven, knows how to work in complex multi-stakeholder environments
+- **North Star metrics, KPIs, platform enablers**
+- **AI adoption** across aftersales (but as one part of scope, not the whole scope)
+- **Personalisation** of customer care pages based on user and business needs
+- **Internal customers** -- partnering with teams, stakeholder management is key
+
+### Role Expectations (Confirmed)
+- **3 months:** Understanding the ways of working
+- **6 months:** Clear impact KPIs
+- **12 months:** Independence, autonomy, respected by stakeholders, comfortable identifying best outcomes and having challenging conversations
+
+---
+
+## 9. SOURCES
 
 - [Back Market 2025 Growth Press Release](https://www.backmarket.com/en-us/c/press-release/2025-business-growth)
 - [Back Market $3.5B GMV 2025 via AI Journal](https://aijourn.com/back-market-clears-3-5-billion-in-2025-gmv-as-ai-and-cloud-accelerate-the-shift-toward-refurbished-tech-devices/)

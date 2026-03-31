@@ -233,6 +233,131 @@
 ## story-022 — Voice Agent Language Failure: Dutch Tool Calling
 
 **Status:** ✅ Clean. Specific root cause, specific fix, honest retrospective. One of the strongest technical stories in the bank.
+**Update (2026-03-31):** Action block updated with generative/deterministic distinction — the agent's decision to call was generative; the conditions for calling were made explicit through prompt hardening to achieve deterministic execution.
+
+---
+
+## story-023 — Catalan Language Support: Data-Backed Kill Decision
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- **Sensitivity:** Jack is based in Barcelona. Deprioritise for roles at Catalan-identity companies or any context where refusing this request could read as dismissive of Catalan cultural identity.
+- Decision authority: Jack delivered the decision directly to the retailer — his call, not a recommendation ratified above him. Aligned account manager first.
+- ~3% TAM figure: derived from top-down device market share analysis ✅
+- Layer 2: the lasting outcome is the precedent that single-retailer requests require platform-level data justification — protects the platform against the same negotiation across 10+ retailers.
+**Probe:** "Why not just build it if the retailer wanted it?" → One workaround for one retailer creates the precedent. Every future local market request points to this decision.
+**Best use:** Platform thinking, data-driven kill decisions, principled stakeholder management.
+
+---
+
+## story-024 — Browser Support Policy: Engineering Clarity from Data
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- Process/infrastructure story — the impact is operational clarity and engineering capacity, not a revenue metric. Appropriate for this story type.
+- Three-year durability across multiple product teams and two role transitions is the headline signal. A policy still cited three years later is infrastructure.
+- Scale context to add verbally: applied across all Ocado web and mobile properties, multiple engineering teams.
+**Probe:** "How did you measure the impact?" → Reduced QA scope and clearer triage. Three-year adoption is the durability signal — this isn't a revenue story.
+**Best use:** Engineering partnership, data-driven decisions, influence without authority (policy adoption with no mandate to force compliance).
+
+---
+
+## story-025 — Managing a Passed-Over Senior PM
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- No hard metrics — this is a leadership/EQ story. Appropriate for the dimension.
+- Observable evidence confirmed: cross-functional meeting where the SPM publicly backed Jack's direction, having come round through the collaborative process.
+- Different individual from the PM coached to Senior PM (story-026).
+**Probe:** "What would you do differently?" → Communicate the development path more explicitly from day one — could have shortened the adjustment period.
+**Best use:** Emotional intelligence, managing upward tension, people leadership at GPM level.
+
+---
+
+## story-026 — Coaching a PM to Senior PM
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- The 70% adoption metrics are the PM's achievement — accurate framing: "I created the opportunity and coached through it; they drove the adoption numbers."
+- Both story-007 and story-026 use the design system initiative — different angles. story-007 is Jack's story (initiated and established direction). story-026 is the coaching story (delegated to develop the PM). Both valid; both can be used independently.
+- 70% adoption confirmed as landing during Jack's GPM Platform tenure ✅
+**Probe:** "What did you do when they struggled?" → Worked through specific stakeholder situations in 1:1s — helped them identify where they were being too deferential, role-played conversations to build confidence.
+**Best use:** Coaching, talent development, delegation, team-level impact.
+
+---
+
+## story-027 — Mobile Release Process: Fail-Forward Retailer Trust
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- Partial success is the honest and more credible result — overclaiming full adoption would invite immediate challenge.
+- 1–2 retailers adopted the fail-forward model. Others didn't. The structural blocker for non-adopting retailers: internal approval cycles and procurement processes, not trust failures.
+- No contractual lever to compel update acceptance in this B2B2C model — influence without authority.
+**Probe:** "Why didn't all retailers adopt it?" → Structural: some had internal approval cycles that made accepting updates slow regardless of quality. Not a persuasion failure.
+**Best use:** B2B2C complexity, change management, influence without authority. NOT a delivery story with a hard metric.
+
+---
+
+## story-028 — Breaking the Monolith: DORA Metrics and SLO Guardrails
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- DORA data confirmed: ~4–5 deployments/week; MTTR within 12 hours for most production issues; lead time approach agreed but in progress at handoff ✅
+- Honest framing: "went from not knowing to knowing" — the before/after is visibility, not performance transformation.
+- The strongest signal is the judgment call — redirecting architects from perfect to pragmatic. That's the CPO/VP-level moment.
+**Probe:** "What did DORA data show you?" → Before: untracked. After: ~4–5/week, MTTR within 12 hours confirmed. Lead time definition agreed; not enough data for trends at handoff. The measurement habit was established.
+**Best use:** Technical credibility, platform thinking, engineering partnership, pragmatic execution over theoretical purity.
+
+---
+
+## story-029 — Criteo Strategic Evaluation: Long-Term Advertising Platform
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- Strategy and commercial deal story, not a full delivery story — contract signed, integration starting. Delivery story is story-005 (Citrus Ad).
+- Jack led the evaluation end-to-end and built the commercial/technical case — he was the driver of the recommendation, not a participant.
+- Post-handoff delivery: early integration in progress; no visibility on what was delivered after transition.
+- Pairs with story-005 to show the full advertising roadmap: delivered revenue now (Citrus Ad), positioned for the future (Criteo).
+**Probe:** "Who made the final call on Criteo?" → Jack led the evaluation and built the case; contract signing was the output of that case.
+**Best use:** Commercial strategy, vendor selection, strategic platform thinking.
+
+---
+
+## story-030 — LiDAR vs Room Builder: Resource Allocation Under Uncertainty
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- Ownership: Jack had influence, not sole decision authority. Product director, client subject matter experts, and the tech lead all contributed. Correct framing: "I built and presented the analytical case that informed the team's decision" — not "I made the call."
+- The retrospective is the strongest part of this story at senior level — shows ability to question data-led decisions. Keep it.
+- Retrospective now includes the resolution beat: a time-boxed parallel LiDAR pilot would have stress-tested the differentiation assumption without delaying the room builder. That's the experiment Jack would run earlier.
+**Probe:** "Do you regret the decision?" → I followed the data. The data was right about TAM. I may have underweighted the value of a differentiator. Here's what I'd do differently: [resolution beat].
+**Best use:** Data-driven decisions, resource allocation, strategic judgment under uncertainty, retrospective self-awareness.
+
+---
+
+## story-031 — EVI Knowledge Base: Build vs Buy (Cassidy AI)
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- 2x throughput: client self-reported with same headcount ✅. Outcome attributed to reduced triage time per case, not headcount growth or intake process changes.
+- Cassidy AI can be named — adds specificity to the build vs buy judgment.
+- This is Phase 1. Phase 2 (EU compliance rebuild) is story-032 — strongest told together as a two-phase arc.
+- EU data residency requirements weren't yet binding at decision time — the staged approach was deliberate, not a mistake corrected.
+**Probe:** "Was choosing Cassidy AI a mistake given you had to rebuild?" → No. Compliance requirements weren't binding at the time. Proved value fast, then invested in the right infrastructure when requirements became clear.
+**Best use:** AI strategy, build vs buy judgment, delivery speed, proving value before over-investing in infrastructure.
+
+---
+
+## story-032 — EVI Knowledge Base: EU Compliance Rebuild
+
+**Status:** ✅ New story added 2026-03-31.
+**Calibration:**
+- Phase 2 result is compliance, control, and cost — not new throughput improvements (those came from Phase 1).
+- Chain-of-density chunking rationale confirmed: tiered document structure aligned to government rehabilitation guidance structure, enabling agentic retrieval of progressively deeper information layers. This gave confidence in source attribution at the cost of slightly slower retrieval.
+- Hybrid search distinction: keyword matching for statutory references (exact), semantic similarity for interpretive queries.
+- For Anthropic/Cohere interviews: be ready to explain the eval framework (story-016) and how it validated quality through the migration.
+**Probe:** "Was the original Cassidy decision a mistake?" → No. Compliance requirements weren't binding at the time. The staged approach was deliberate: prove value, then invest in the right infrastructure.
+**Best use:** Technical AI product credibility, EU compliance, agentic RAG architecture, deliberate staged strategy.
 
 ---
 
