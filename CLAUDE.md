@@ -86,7 +86,7 @@ Per-application folder: `jd.md` · `research-brief.md` · `strategy-brief.md` ·
 Entry point: `/apply` (paste JD) → 5 stages: JD parse → research → strategy brief **[REVIEW GATE]** → CV generation → log + optional outputs.
 Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[stage]-[date].md`.
 **Full spec:** `docs/features/FEAT-000_job-application-pipeline/prd.md` | **CV generator:** `.claude/skills/cv-generator/SKILL.md`
-**WebSearch constraint:** All web research runs in the main Claude Code thread. Background sub-agents (Task tool) have WebSearch auto-denied.
+**Panel critique:** `/panel` — multi-persona critique of any artifact (STAR story, CV, outreach, cover letter). See `.claude/skills/recruitment-panel/SKILL.md`.
 
 ---
 
