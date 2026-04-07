@@ -85,6 +85,7 @@ Per-application folder: `jd.md` · `research-brief.md` · `strategy-brief.md` ·
 
 Entry point: `/apply` (paste JD) → 5 stages: JD parse → research → strategy brief **[REVIEW GATE]** → CV generation → log + optional outputs.
 Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[stage]-[date].md`.
+Profile copy: `/profile [platform]` → researches platform, generates paste-ready copy from `content/positioning.md`.
 **Full spec:** `docs/features/FEAT-000_job-application-pipeline/prd.md` | **CV generator:** `.claude/skills/cv-generator/SKILL.md`
 **Panel critique:** `/panel` — multi-persona critique of any artifact (STAR story, CV, outreach, cover letter). See `.claude/skills/recruitment-panel/SKILL.md`.
 
@@ -106,13 +107,14 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 | Portal answers | This file + `applications/[slug]/strategy-brief.md` | `data/qa-bank.json` (theme-matched prior answers), `applications/[slug]/candidacy-brief.md` |
 | Writing / outreach | This file (10 voice rules inline) | `content/voice-lexicon-v3.md` (>250 words); `content/brand-voice-v3.md` (positioning) |
 | STAR story / FAANG prep | This file | `data/professional-profile.json` → filter by `faang_dimensions` + `company_modes` |
+| `/profile` | This file + `content/positioning.md` + `.claude/skills/profile-generator/SKILL.md` | `data/professional-profile.json`, `content/brand-voice-v3.md`, `content/voice-lexicon-v3.md`. Stage 1 runs WebSearch for platform research (cached <30 days). |
 | Feature dev (`/build`) | This file + relevant PRD | `.claude/agents/README.md` |
 
 ---
 
 ## Commands
 
-**Outreach:** `/apply` — full pipeline | `/prep [slug] --stage [type]` — interview brief
+**Outreach:** `/apply` — full pipeline | `/prep [slug] --stage [type]` — interview brief | `/profile [platform]` — platform profile copy
 **Dev:** `/explore` · `/blueprint` · `/build` · `/qa` · `/commit` · `/handover` · `/retro` · `/debug` · `/prime [mode]`
 
 ---
@@ -125,6 +127,8 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 | `data/qa-bank.json` | Q&A response bank — best portal answers + interview prep by theme. Mutable. |
 | `docs/features/FEAT-000_.../prd.md` | Full pipeline spec, applications.json schema, status vocabulary |
 | `.claude/skills/cv-generator/SKILL.md` | CV generator invocation, ATS rules, tailoring patterns |
+| `content/positioning.md` | Living professional identity — headline, proof points, skills, platform notes |
+| `.claude/skills/profile-generator/SKILL.md` | Profile copy generation: 6-stage flow, platform guidance, voice guardrails |
 | `content/brand-voice-v3.md` | Full voice guide (load JIT for positioning work) |
 | `content/voice-lexicon-v3.md` | Openers, transitions, closures (load for content >250 words) |
 | `templates/recruitment-best-practices.md` | 10 recruitment learnings + targeting door scores |
@@ -135,4 +139,4 @@ Interview prep: `/prep [slug] --stage [type]` → generates `interview-brief-[st
 
 ---
 
-*Last updated: 2026-03-23 (Phase 2.1: + qa-bank.json for portal answers + interview prep)*
+*Last updated: 2026-04-03 (FEAT-004: + content/positioning.md, /profile command, profile-generator skill)*

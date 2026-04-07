@@ -22,6 +22,9 @@ I landed in Spain the day before COVID lockdown, spent three months alone in a n
 
 ## Professional Identity
 
+*Note: This section reflects Jack's SherpasDurden consulting identity. For job-search
+positioning, see `content/positioning.md`.*
+
 Jack is the Co-founder and Chief Operating Officer (COO) of SherpasDurden, a strategic AI consulting agency. He is the primary systems architect and operational lead, responsible for translating strategic vision into practical, scalable systems.
 
 **Background:** 10 years leading product in tech companies, not just consulting. This product discipline - discovery, iteration, user obsession - is exactly what's missing from most AI implementations.
@@ -121,6 +124,14 @@ Jack's expertise is underpinned by a formal education in design and a relentless
 ## Target Audience & Value Proposition
 
 He serves B2B SMEs, typically with £2-10M in revenue, whose leaders feel operational drag and are overwhelmed by the complexity of AI. His core value proposition is architecting systems that create "headroom"—freeing up a company's people and resources to focus on growth and what truly matters.
+
+---
+
+## Professional Identity (Job Search)
+
+For Jack's job-search positioning (headline, proof points, availability framing, skills),
+see `content/positioning.md`. This document covers personal context and motivations.
+Professional identity is maintained separately to avoid drift.
 
 ---
 

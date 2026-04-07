@@ -10,11 +10,9 @@
 
 ## Quick Reference
 
-**LinkedIn Headline:**
-"Product Leader Building AI That Ships | Strategy Meets Production Reality"
-
-**Positioning Statement:**
-"AI agents are unreliable by design. I build systems that make failure explicit, recovery automatic, and human judgment strategic. Here's how."
+**Professional Identity & Positioning:** See `content/positioning.md` for headline variants,
+positioning statement, proof points, and availability framing. This file defines HOW Jack
+communicates; positioning.md defines WHO he is professionally.
 
 **Core Persona:** The Pragmatic Strategist - a product person who builds AI systems, thinks deeply about why they work (or don't), and has a point of view about where the field is going.
 
@@ -27,6 +25,9 @@
 ---
 
 ## 1. Positioning & Identity
+
+*This section defines Jack's content voice persona. For professional identity, headline,
+and proof points, see `content/positioning.md`.*
 
 ### Who Jack Is Professionally
 
