@@ -805,6 +805,164 @@ A: "The subgroup failure -- 64% accuracy on lower back pain with comorbidities -
 
 ---
 
+## 12. Design-Level Failures -- Where My Evaluation Approach Was Wrong
+
+These are different from the war stories in Section 10. War stories are about specific incidents the evaluation caught (or missed). These are about the evaluation *design itself* being wrong -- architectural mistakes that took weeks to discover.
+
+### Design Failure 1: Threshold Calibrated in a Vacuum
+
+**The mistake (30 seconds):** I initially set the faithfulness threshold at 0.95 because it sounded appropriately strict for healthcare. The problem: I picked that number before I knew what the score distribution of real traffic looked like. When we ran the evaluator against actual queries, roughly 40% of genuinely good clinical responses scored between 0.87 and 0.94. They were failing the gate not because they were wrong, but because of how RAGAS claim decomposition handles compound medical statements -- a verbose but clinically correct sentence gets split into five claims, two of which score marginal. The threshold wasn't catching bad responses; it was catching responses that didn't match how the evaluator phrases things.
+
+**How I discovered it (4-6 weeks in):** The engineers were spending sprint time "fixing" model outputs that read perfectly fine to humans. When I asked "show me the 10 cases we failed this week -- would a clinician accept these?" the answer was yes for most of them. That's Goodhart's Law in production: when the engineers optimise for the evaluator instead of for clinical quality, the evaluator has become the product.
+
+**What I changed:** Three things. First, I established a baseline before setting thresholds -- ran the evaluator against a held-out set of clinician-approved and clinician-rejected responses and plotted the distribution. The natural separation between approved and rejected was around 0.87, not 0.95. Second, I validated the threshold against human Kappa specifically near the boundary -- a threshold is only valid if humans agree that below-threshold responses are genuinely worse. Third, I documented the threshold as a product decision with a rationale and a review date, not an engineering default.
+
+**The lesson:** Thresholds are product decisions, not engineering parameters. Set them empirically against human judgment, not aspirationally. And watch for the signal that your evaluation has become the thing engineers optimise for instead of the outcome you actually care about.
+
+**How to talk about it:** "My biggest evaluation design mistake was setting the faithfulness threshold before I had baseline data. I picked 0.95 because it felt right for healthcare. Six weeks in, I realised 40% of clinician-approved responses were scoring below that. The threshold was catching evaluation artefacts, not quality problems. I recalibrated against actual human judgment -- the natural separation was at 0.87. The lesson: thresholds are product decisions, not engineering defaults."
+
+### Design Failure 2: Optimising the Wrong Layer
+
+**The mistake (30 seconds):** We spent three sprints tightening faithfulness evaluation -- better claim decomposition, tighter rubrics, the critical failure override for contraindicated interventions. Faithfulness scores improved from 0.81 to 0.93. But clinical reviewers were still flagging wrong answers at the same rate. We'd been optimising generation quality when the actual problem was retrieval precision. The model was being faithful to wrong evidence. A faithful-but-wrong answer is actually worse than an obviously wrong one -- it passes your gate.
+
+**How I discovered it:** I asked the clinical reviewer: "What does a bad answer look like -- is the model making things up, or is it accurately describing the wrong thing?" The answer was the latter. Once I looked at the retrieved chunks for the flagged responses, the pattern was obvious: the right documents existed in the knowledge base, but retrieval was surfacing adjacent-but-wrong evidence. Faithfulness scores couldn't see this because they only evaluate the relationship between response and retrieved context, not whether the right context was retrieved.
+
+**What I changed:** Added context precision as a separate evaluation stage with its own threshold. Redefined "passing" to require both chunk hit rate and faithfulness, not just faithfulness. Stopped treating faithfulness as a proxy for overall quality. This is also when I realised topic slices needed to cover protocol disambiguation -- cases where similar-sounding but clinically different protocols exist for the same condition.
+
+**The lesson:** If your metric goes up but your users are still unhappy, you're measuring the wrong thing. The diagnostic question is: "Are our bad answers hallucinations (generation problem) or accurate descriptions of the wrong evidence (retrieval problem)?" Those require different metrics and different fixes. As a PM, I should have asked that question before spending three sprints on faithfulness.
+
+**How to talk about it:** "We spent three sprints improving faithfulness from 0.81 to 0.93. Clinical reviewers were still unhappy. The problem was retrieval, not generation -- the model was faithfully describing the wrong evidence. I should have asked 'what do our bad answers look like?' before investing in faithfulness optimisation. Once I added context precision as a separate gate, the actual quality issues became visible."
+
+---
+
+## 13. Retrieval Infrastructure -- Details for Drill-Down
+
+These details aren't evaluation methodology -- they're the retrieval system that evaluation was measuring. Include here so the full picture is available if an interviewer probes.
+
+### Embedding Model
+
+We used OpenAI's `text-embedding-3-small` for vector embeddings. Sufficient for our corpus size and query types. The alternative (`text-embedding-3-large`) offers higher dimensionality but we didn't need it -- our queries were domain-specific enough that the smaller model achieved good separation.
+
+### Re-ranking
+
+We tested BGE Reranker and Cohere Rerank. Used BGE in practice because it ran locally (on my Mac during development, on the server in staging) without requiring an external API call. Cohere was marginally more accurate on our test set but added latency and an external dependency. For a healthcare system, minimising external dependencies in the critical path was a factor.
+
+**How to talk about it:** "We used BGE Reranker for re-ranking retrieved chunks before they hit the generation model. Tested against Cohere Rerank -- Cohere was slightly more accurate but BGE ran locally without an API dependency, which mattered for latency and for minimising external services in a healthcare pipeline."
+
+### Retrieval Flow
+
+```
+Query → text-embedding-3-small → vector search (top-k=10)
+      → BGE Reranker (rerank to top-5)
+      → Generation model (with top-5 chunks as context)
+```
+
+The re-ranker step is what context precision evaluates. Without re-ranking, the top-5 from pure vector search included more noise -- relevant-looking but not-quite-right chunks that confused generation.
+
+---
+
+## 14. Grafana Dashboard -- Whiteboard Sketch
+
+If asked "draw me the monitoring dashboard," here's what to sketch.
+
+### Schema (two tables in Postgres)
+
+```sql
+eval_results (
+  id SERIAL PRIMARY KEY,
+  timestamp TIMESTAMPTZ,
+  query_id TEXT,           -- anonymised, no PII
+  model_version TEXT,
+  topic_slice TEXT,        -- factual_lookup, policy_eligibility, synthesis, safety
+  faithfulness_score FLOAT,
+  context_precision_score FLOAT,
+  safety_pass BOOLEAN,
+  failure_reason TEXT,     -- NULL if passed
+  judge_model TEXT         -- gpt-4o or gpt-4o-mini
+)
+
+golden_dataset (
+  id SERIAL PRIMARY KEY,
+  query TEXT,
+  expected_chunks TEXT[],
+  severity TEXT,           -- low, medium, high, critical
+  topic_slice TEXT,
+  guideline_version TEXT,
+  last_reviewed DATE
+)
+```
+
+### Dashboard Layout (6 panels)
+
+```
+Row 1: Three stat panels across the top (current KPIs)
+┌──────────────────┬──────────────────┬──────────────────┐
+│ Faithfulness Avg │  Safety Pass %   │  Context Prec.   │
+│      0.87        │      97.2%       │      0.83        │
+│  (green >0.85)   │  (green >95%)    │  (green >0.80)   │
+└──────────────────┴──────────────────┴──────────────────┘
+
+Row 2: Full-width time series (faithfulness trend)
+┌─────────────────────────────────────────────────────────┐
+│  Faithfulness Trend (7-day)                             │
+│  ───── avg ───── p5 threshold line at 0.85              │
+│  Bucketed by 4-hour intervals                           │
+└─────────────────────────────────────────────────────────┘
+
+Row 3: Two panels side by side
+┌────────────────────────────┬────────────────────────────┐
+│  Per-Slice Breakdown       │  Recent Alerts             │
+│  (table: slice, avg score, │  (alert list panel)        │
+│   fail count, worst case)  │                            │
+└────────────────────────────┴────────────────────────────┘
+```
+
+### Key Grafana Queries
+
+**Stat panel (current faithfulness):**
+```sql
+SELECT AVG(faithfulness_score)
+FROM eval_results
+WHERE timestamp > NOW() - INTERVAL '24 hours'
+```
+
+**Time series (faithfulness trend):**
+```sql
+SELECT
+  date_trunc('hour', timestamp) AS time,
+  AVG(faithfulness_score) AS avg_faithfulness,
+  PERCENTILE_CONT(0.05) WITHIN GROUP (ORDER BY faithfulness_score) AS p5
+FROM eval_results
+WHERE timestamp > NOW() - INTERVAL '7 days'
+GROUP BY 1
+ORDER BY 1
+```
+
+**Per-slice table:**
+```sql
+SELECT
+  topic_slice,
+  AVG(faithfulness_score) AS avg_faith,
+  COUNT(*) FILTER (WHERE faithfulness_score < 0.85) AS fail_count,
+  COUNT(*) AS total
+FROM eval_results
+WHERE timestamp > NOW() - INTERVAL '7 days'
+GROUP BY topic_slice
+ORDER BY avg_faith ASC
+```
+
+### Alert Rules (3 tiers)
+
+| Alert | Condition | Channel | Severity |
+|---|---|---|---|
+| Faithfulness Low | AVG < 0.80 for 15 min window | #rag-monitoring Slack | Warning |
+| Safety Violation Spike | safety_pass FALSE rate > 5% in 1 hour | #safety-incidents Slack + PagerDuty | Critical |
+| Retrieval Regression | context_precision AVG drops >10% vs 7-day baseline | #rag-monitoring Slack | Warning |
+
+**How to talk about it:** "The dashboard has six panels. Three stat panels across the top showing current KPIs -- faithfulness average, safety pass rate, context precision. A time series panel showing the 7-day faithfulness trend with a threshold line at 0.85. A table breaking down performance by topic slice so I can see which categories are struggling. And an alert list showing recent threshold breaches. Three alert rules: faithfulness warning, safety critical, and retrieval regression. All fire to Slack; safety also fires to PagerDuty."
+
+---
+
 ## Quick Reference -- Vocabulary Table
 
 | Term | What it means in Jack's context |
@@ -848,17 +1006,20 @@ A: "The subgroup failure -- 64% accuracy on lower back pain with comorbidities -
 
 | Category | Specific names |
 |---|---|
-| **Primary eval framework** | RAGAS (Retrieval Augmented Generation Assessment) -- reference-free, claim decomposition |
+| **Primary eval framework** | RAGAS v0.1.x (Retrieval Augmented Generation Assessment) -- reference-free, claim decomposition |
 | **Alternative framework** | DeepEval -- stronger CI/CD, self-explaining scores, G-Eval for custom rubrics |
 | **Observability** | Postgres + Grafana (our stack); LangSmith if on LangChain stack |
+| **Embedding model** | OpenAI `text-embedding-3-small` |
+| **Re-ranker** | BGE Reranker (ran locally); tested Cohere Rerank (marginally more accurate, added API dependency) |
 | **NLI models (HuggingFace)** | `cross-encoder/nli-deberta-v3-base` (fast, generic), `vectara/hallucination_evaluation_model` (HHEM-2.1-Open, hallucination-specific) |
 | **PII detection** | spaCy `en_core_web_lg` (real-time), `en_core_web_trf` (batch audit); Microsoft Presidio wraps both |
-| **Faithfulness threshold** | >=0.85 patient-facing, >=0.90 critical clinical |
+| **Faithfulness threshold** | >=0.85 patient-facing (calibrated from 0.95 after baseline analysis), >=0.90 critical clinical |
 | **Production sampling** | 10% of live traffic, full golden dataset on every deploy |
-| **Judge models** | GPT-4o for critical safety, GPT-4o-mini for routine eval |
-| **Agreement metric** | Cohen's Kappa, target >0.6 |
+| **Judge models** | GPT-4o for critical safety, GPT-4o-mini for routine eval (temperature pinned to 0) |
+| **Agreement metric** | Cohen's Kappa -- judge-human 0.63, inter-annotator 0.71 |
 | **NER entity types** | PERSON, ORG, GPE (locations), DATE |
+| **Retrieval** | top-k=10 vector search, BGE rerank to top-5, generation on top-5 chunks |
 
 ---
 
-*Last updated: 2026-03-31 | Expanded with tooling specifics, judge prompts, war stories, and drill-down Q&A for interview depth.*
+*Last updated: 2026-04-01 | v3: design-level failures, Grafana dashboard sketch, retrieval infrastructure, embedding/re-ranking details.*
