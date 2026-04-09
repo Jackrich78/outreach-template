@@ -265,12 +265,12 @@
       "contact": null,
       "date_found": "2026-03-25",
       "date_applied": "2026-03-25",
-      "status": "phone-screen",
+      "status": "rejected",
       "ats_score": 100,
       "cv_file": "cv-jack-back-market-2026-03.docx",
       "fit_score": 82,
-      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Applied via Ashby portal with CV + cover letter. Phone screen 2026-04-01: recruiter confirmed salary band EUR 80-89K. HM is Ketty. 5-stage process: recruiter (done) \u2192 live case study (Ketty + PM, metrics/prioritisation) \u2192 PM role fit \u2192 stakeholder interview (Julie) \u2192 values test (Jiao Mei, Head of Internal Care). Care area: 5-6 squads, 1 EM, 8 engineers, shared designer, no QA. They want data-driven + technically fluent + stakeholder management; explicitly said NOT someone who only wants AI scope. Care 2.0 launched 2025, migrated Zendesk \u2192 Intercom. Barcelona office ~150 people. Awaiting result ~1 week.",
-      "outcome": null,
+      "notes": "Fit 82/100 \u2014 Apply. ATS 100%. Rejected 2026-04-08: 'candidates with more experience in house' \u2014 consulting background was the gap. Feedback call offered. Freelance angle: Care 2.0 (Zendesk \u2192 Intercom), voice agents, knowledge base automation. HM: Ketty. Care area: 5-6 squads. Barcelona office ~150 people.",
+      "outcome": "rejected",
       "salary_range": {
         "min": 85000,
         "max": 95000,
@@ -431,17 +431,33 @@
       "ats_score": 100,
       "cv_file": "cv-jack-preply-2026-03.docx",
       "fit_score": 74,
-      "notes": "Fit 74/100 \u2014 Apply. CPO direct report (Josh Crossick \u2014 CPO since ~2022, ex-letgo CPO, Hotels.com VP Product). First hire for this function. $1.2B unicorn, $150M Series D Jan 2026, EBITDA-positive. Barcelona hub. Jack has previously interviewed at Preply (aptitude/cognitive testing process). Glassdoor Barcelona 3.9/5, 74% recommend, ~19 day avg hiring, 2.62/5 difficulty. Salary est \u20ac90-110K + equity. HM call scheduled 2026-04-08.",
+      "notes": "Fit 74/100 \u2014 Apply. CPO direct report (Josh Crossick \u2014 CPO since ~2022, ex-letgo CPO, Hotels.com VP Product). First hire for this function. $1.2B unicorn, $150M Series D Jan 2026, EBITDA-positive. Barcelona hub. Jack has previously interviewed at Preply (aptitude/cognitive testing process). Recruiter: Lidiia (TA). Phone screen 2026-04-08 \u2014 progressing, Lidiia to confirm next stages mid-week of 2026-04-14. Data fluency flagged as area to harden. Cultural fit emphasised as very important. Role has two salary bands (see below).",
       "outcome": null,
       "salary_range": {
-        "min": 90000,
-        "max": 110000,
+        "min": 89000,
+        "max": 120000,
         "currency": "EUR",
         "basis": "annual",
-        "confidence": "medium",
-        "ask": 100000,
-        "notes": "JD salary not disclosed. Preply PM median ~\u20ac82-116K (Levels.fyi). CPO direct report + first hire for function justifies upper band. Ask \u20ac100K base. Equity confirmed in JD."
+        "confidence": "high",
+        "ask": 105000,
+        "notes": "Lidiia confirmed two levels: L1 \u20ac89-95K, Senior 2 \u20ac100-120K. Jack should target Senior 2 band. Ask \u20ac105K base. Equity confirmed in JD."
       }
+    },
+    {
+      "slug": "2026-04-08-unknown-co-senior-pm-growth",
+      "company": "Unknown (via Found By Few agency)",
+      "role": "Senior Product Manager (Growth)",
+      "source": "LinkedIn",
+      "contact": "Louis Griffiths, Associate Consultant at Found By Few (louis@foundbyfew.com)",
+      "date_found": "2026-04-08",
+      "date_applied": null,
+      "status": "skipped",
+      "ats_score": null,
+      "cv_file": null,
+      "fit_score": 25,
+      "notes": "Fit 25/100 — Skip. Three critical gaps: no Growth PM experience (0 years vs 4+ required), no gamification/behavioral loop experience, no B2C consumer growth lifecycle ownership. Jack's enterprise PM + AI builder profile has no advantage in a 200+ applicant pool of B2C growth specialists. Unknown employer (Found By Few agency). €85K salary below typical target.",
+      "outcome": null,
+      "salary_range": null
     }
   ]
 }

@@ -142,3 +142,10 @@ When you reach the Hiring Manager Interview with Josh, the pack confirms the foc
 - "Go beyond what you did" — Josh will ask why you chose your approach, what trade-offs you considered, what you'd do differently
 
 That's the deep interview. For tomorrow: keep it conversational, narrative-led, and under 2 minutes per story.
+
+
+---
+
+## Post-Call Notes (2026-04-08)
+
+> Full interview notes: `interview-notes-recruiter-call-2026-04-08.md`
