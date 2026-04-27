@@ -51,7 +51,7 @@ Open Claw reads the following from jacks-outreach via absolute file paths. These
 | Brand voice | `~/dev/jacks-outreach/content/brand-voice-v3.md` | Voice rules for drafting |
 | Voice lexicon | `~/dev/jacks-outreach/content/voice-lexicon-v3.md` | Openers, transitions, closures |
 | Positioning | `~/dev/jacks-outreach/content/positioning.md` | Headline, proof points |
-| Fractional offer | `~/dev/jacks-outreach/content/fractional-offer-v2.md` | Offer statements, service menu, ICP, pricing |
+| Fractional offer | `~/dev/jacks-outreach/content/fractional-offer-v3.md` | Offer statements, ICP, pricing, DM principles |
 
 **Handoff rule:** Identity and positioning changes happen in jacks-outreach. BD operations happen in Open Claw. One-way dependency. If Jack updates his offer or positioning, Open Claw sees it immediately via the file path — no sync step.
 
@@ -525,7 +525,7 @@ The pipeline works without Crawl4AI running. Claude uses WebSearch for enrichmen
 
 ## 12. Offer Reference
 
-Full offer details in `~/dev/jacks-outreach/content/fractional-offer-v2.md`. Summary:
+Full offer details in `~/dev/jacks-outreach/content/fractional-offer-v3.md`. Summary:
 
 | Offer | Price | Duration | Entry Point |
 |-------|-------|----------|-------------|
