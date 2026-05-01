@@ -214,25 +214,25 @@ def get_session_tool_calls(session_id: str, db_path: str) -> dict:
 
 ### Decision: Build in `ai-workflow-starter`, not downstream projects
 
-This feature was discovered in `jacks-outreach` but affects shared infrastructure (hooks, commands). The fix must be built in the **source of truth** (`ai-workflow-starter`) and propagated outward.
+This feature was discovered in `outreach-template` but affects shared infrastructure (hooks, commands). The fix must be built in the **source of truth** (`ai-workflow-starter`) and propagated outward.
 
 ### Repository Topology
 
 | Repo | Path | Role | Remotes |
 |---|---|---|---|
 | `ai-workflow-starter` | `/Users/builder/dev/ai-workflow-starter` | Source of truth for template infrastructure | `origin` → GitHub (private), `public` → project-starter (public) |
-| `project-starter` | GitHub: `jackrich78/project-starter` | Public template for new projects | Already configured as `public` remote |
-| `jacks-outreach` | `/Users/builder/dev/jacks-outreach` | Downstream project | Independent repo |
+| `project-starter` | GitHub: `[YOUR_LINKEDIN_HANDLE]8/project-starter` | Public template for new projects | Already configured as `public` remote |
+| `outreach-template` | `/Users/builder/dev/outreach-template` | Downstream project | Independent repo |
 
 ### Propagation SOP (Repeatable)
 
 **Step 1 — Build in ai-workflow-starter.** All `.claude/hooks/` and `.claude/commands/` changes happen here first.
 
-**Step 2 — Push to public template.** From ai-workflow-starter: `git push public main`. The `public` remote is already wired to `jackrich78/project-starter`.
+**Step 2 — Push to public template.** From ai-workflow-starter: `git push public main`. The `public` remote is already wired to `[YOUR_LINKEDIN_HANDLE]8/project-starter`.
 
 **Step 3 — Sync to downstream projects.** Use `sync-downstream.sh` (created as part of this feature):
 ```bash
-./sync-downstream.sh /Users/builder/dev/jacks-outreach
+./sync-downstream.sh /Users/builder/dev/outreach-template
 ```
 This uses `rsync --delete` to wholesale replace `.claude/hooks/` and `.claude/commands/`. It does NOT touch CLAUDE.md (project-specific).
 

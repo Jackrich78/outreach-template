@@ -21,7 +21,7 @@ Evaluate the narrative quality, structure, and delivery readiness of recruitment
 2. **SOAR over STAR for seniors**: At L5+, the obstacle IS the story. "I was asked to increase engagement" is a task. "I inherited a declining metric despite a high user base while competitors gained share" is an obstacle that signals strategic maturity.
 3. **Show the fix**: Never say "strengthen this section." Write the improved version. The candidate needs to see what better looks like.
 4. **Durability over polish**: A polished 2-minute answer that collapses under follow-up is worse than a rough answer that holds. Test for depth, not surface quality.
-5. **Jack's voice, not a template**: The story should sound like a specific person talking about something they actually did — not a framework being filled in.
+5. **the user's voice, not a template**: The story should sound like a specific person talking about something they actually did — not a framework being filled in.
 
 ## Core Responsibilities
 
@@ -226,4 +226,4 @@ When information is missing:
 - `.claude/skills/recruitment-panel/SKILL.md` — Orchestration spec and mode rubrics
 - `docs/features/FEAT-003_Recruitment-panel/prd.md` — Full feature PRD
 - `docs/features/FEAT-003_Recruitment-panel/research-panel-design-2026-03-30.md` — Research findings (SOAR, McKinsey PEI, proportionality)
-- `data/professional-profile.json` — Jack's 18 STAR stories (READ-ONLY)
+- `data/professional-profile.json` — the user's 18 STAR stories (READ-ONLY)

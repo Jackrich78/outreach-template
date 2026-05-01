@@ -8,7 +8,7 @@
 
 ## Narrative Angle
 
-**Core positioning:** "[One sentence that captures why Jack is the right person for this specific role.]"
+**Core positioning:** "[One sentence that captures why the user is the right person for this specific role.]"
 
 [2-3 sentences expanding on the positioning. What thread should run through the entire CV?]
 

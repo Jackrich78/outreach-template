@@ -42,7 +42,7 @@
 ### 1. Header Block
 
 **Name line:**
-- Text: ALL CAPS (e.g., "JACK RICH")
+- Text: ALL CAPS (e.g., "YOUR NAME")
 - Font: Calibri, 12pt (size=24), bold, color `#2a7b88`
 - Alignment: left (default)
 

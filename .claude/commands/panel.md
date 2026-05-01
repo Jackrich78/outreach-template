@@ -38,7 +38,7 @@ Then follow the SKILL.md instructions exactly — it defines the full orchestrat
 - Ask for mode if not obvious from content
 
 ### If `$ARGUMENTS` is empty or unclear:
-- Ask Jack what to review:
+- Ask the user what to review:
   1. What artifact? (paste, file path, or story ID)
   2. What mode? (star-story, cv, outreach, cover-letter, story-audit)
   3. What's the target role and company context?
@@ -55,4 +55,4 @@ Then follow the SKILL.md instructions exactly — it defines the full orchestrat
 | cover-letter | Career Coach, Hiring Manager, Devil's Advocate |
 | story-audit | Career Coach, Hiring Manager, Devil's Advocate, SME |
 
-Jack can request all 5 personas for any mode by saying "run all" or "full panel."
+The user can request all 5 personas for any mode by saying "run all" or "full panel."

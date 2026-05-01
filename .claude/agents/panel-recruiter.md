@@ -129,7 +129,7 @@ Before completing, verify:
 **Triggered By:**
 - Recruitment panel SKILL.md via parallel Agent invocation
 - Active in modes: cv, outreach (for skim/hook test)
-- NOT typically active for: star-story (unless Jack overrides)
+- NOT typically active for: star-story (unless the user overrides)
 
 **Invokes:** Nothing
 **Updates:** No files
@@ -159,7 +159,7 @@ Before completing, verify:
 
 **Input:**
 ```
-CV with About Me, 2 roles (SherpasDurden, Ocado), skills section
+CV with About Me, 2 roles ([YOUR_COMPANY], [PREVIOUS_COMPANY]), skills section
 Mode: cv | Target: Senior AI PM, AI-native company
 JD keywords: agentic AI, LLM, eval frameworks, product roadmap, cross-functional
 ```
@@ -170,14 +170,14 @@ JD keywords: agentic AI, LLM, eval frameworks, product roadmap, cross-functional
 **Verdict:** Developing
 **Top issues:**
 1. Title mismatch: CV title is "Product & Ops Director" — JD is "Senior AI Product Manager." ATS semantic match is partial at best. Add a headline variant: "Senior AI Product Manager | Agentic Systems | Eval Frameworks" to close the gap.
-2. First bullet (SherpasDurden): "Co-founded a 3-person AI consultancy..." — this leads with company formation, not product impact. The first thing a recruiter sees should be the strongest AI product signal. Lead with the shipped system, not the company structure.
-3. "Eval frameworks" appears in skills but not in any experience bullet. Keywords in both skills AND bullets are 2x stronger signal than skills-only. Add to a SherpasDurden bullet.
+2. First bullet ([YOUR_COMPANY]): "Co-founded a 3-person AI consultancy..." — this leads with company formation, not product impact. The first thing a recruiter sees should be the strongest AI product signal. Lead with the shipped system, not the company structure.
+3. "Eval frameworks" appears in skills but not in any experience bullet. Keywords in both skills AND bullets are 2x stronger signal than skills-only. Add to a [YOUR_COMPANY] bullet.
 
 **What works:**
-1. "£100M/year eCommerce monetisation platform" is a strong scale signal that lands immediately.
+1. "[PLATFORM_METRIC]/year eCommerce monetisation platform" is a strong scale signal that lands immediately.
 2. Skills section has good keyword density — short phrases, not sentences.
 
-**Priority rewrite:** First SherpasDurden bullet: "Architected and deployed multi-agent AI systems for enterprise healthcare and insurance clients, including eval frameworks that reduced assessment cost by 40% — serving regulated industries where compliance rigour is non-negotiable."
+**Priority rewrite:** First [YOUR_COMPANY] bullet: "Architected and deployed multi-agent AI systems for enterprise healthcare and insurance clients, including eval frameworks that reduced assessment cost by 40% — serving regulated industries where compliance rigour is non-negotiable."
 ```
 
 ## Assumptions & Defaults

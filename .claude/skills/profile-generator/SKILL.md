@@ -1,11 +1,11 @@
 ---
 name: profile-generator
-description: "Generate platform-specific professional profile copy from Jack's positioning framework. Produces paste-ready headline, About section, experience bullets, skills, and featured section recommendations for LinkedIn, Toptal, or Malt. Use when Jack runs /profile, asks to update a professional profile, wants platform-specific copy, or mentions 'refresh my LinkedIn'. Also triggers for: 'update my profile', 'LinkedIn copy', 'Toptal profile', 'refresh my headline', 'update my About section'."
+description: "Generate platform-specific professional profile copy from the user's positioning framework. Produces paste-ready headline, About section, experience bullets, skills, and featured section recommendations for LinkedIn, Toptal, or Malt. Use when the user runs /profile, asks to update a professional profile, wants platform-specific copy, or mentions 'refresh my LinkedIn'. Also triggers for: 'update my profile', 'LinkedIn copy', 'Toptal profile', 'refresh my headline', 'update my About section'."
 ---
 
 # Profile Generator — Orchestration Skill
 
-Generate platform-specific professional profile copy from Jack's positioning framework. Produces paste-ready output with section labels, character counts, and paste order.
+Generate platform-specific professional profile copy from the user's positioning framework. Produces paste-ready output with section labels, character counts, and paste order.
 
 ---
 
@@ -25,12 +25,12 @@ Read these files before any generation:
 
 1. **`content/positioning.md`** — identity, narrative, proof points, headline variants, skills top 10
 2. **`data/professional-profile.json`** — 32 STAR stories (source material for bullets and case studies)
-3. **`content/brand-voice-v3.md`** — voice rules (HOW Jack communicates)
-4. **`content/voice-lexicon-v3.md`** — openers, transitions, closures (required for content >250 words)
+3. **`content/brand-voice.md`** — voice rules (HOW the user communicates)
+4. **`content/voice-lexicon.md`** — openers, transitions, closures (required for content >250 words)
 
 ### Pre-flight checks
 
-- **positioning.md missing → STOP.** Tell Jack: "Run the FEAT-004 implementation first. `content/positioning.md` is the source of truth for all profile copy and it doesn't exist yet."
+- **positioning.md missing → STOP.** Tell the user: "Run the FEAT-004 implementation first. `content/positioning.md` is the source of truth for all profile copy and it doesn't exist yet."
 - **professional-profile.json missing → STOP.** This is the master story bank. Cannot generate without it.
 - **positioning.md >90 days old** (check Last Updated date) → **WARN** but don't block: "positioning.md was last updated [date]. Consider reviewing it before generating fresh copy."
 
@@ -77,13 +77,13 @@ Format: findings summary with source URLs, dated, platform-specific. Include any
 
 ### Fallback
 
-If WebSearch fails → fall back to static guidance in this SKILL.md (Platform Generation Guidance section below) + any cached research. Warn Jack: "WebSearch unavailable — using static guidance. Results may not reflect latest platform changes."
+If WebSearch fails → fall back to static guidance in this SKILL.md (Platform Generation Guidance section below) + any cached research. Warn the user: "WebSearch unavailable — using static guidance. Results may not reflect latest platform changes."
 
 ---
 
 ## Stage 2 — Questions
 
-Gather context from Jack before generating.
+Gather context from the user before generating.
 
 ### Full run (no `--section` flag): 3 questions
 
@@ -95,7 +95,7 @@ Gather context from Jack before generating.
 
 1. **What's changed:** "What's changed since the last version of this section?"
 
-Wait for Jack's answers before proceeding to Stage 3.
+Wait for the user's answers before proceeding to Stage 3.
 
 ---
 
@@ -105,8 +105,8 @@ Generate platform-specific copy using:
 - Research findings from Stage 1
 - Positioning framework from `content/positioning.md`
 - Stories from `data/professional-profile.json`
-- Jack's answers from Stage 2
-- Voice rules from `content/brand-voice-v3.md`
+- the user's answers from Stage 2
+- Voice rules from `content/brand-voice.md`
 
 ### Voice Guardrails (enforce on all output)
 
@@ -121,7 +121,7 @@ These are non-negotiable. Check every piece of generated copy against these rule
    - Observed =/= tested
    - Client-reported =/= measured
    - Tenure =/= role tenure
-6. **SherpasDurden framing:** "3-person specialist AI consultancy, regulated industries: healthcare, insurance." Never "freelancer". Never "consultant" alone.
+6. **[YOUR_COMPANY] framing:** "3-person specialist AI consultancy, regulated industries: healthcare, insurance." Never "freelancer". Never "consultant" alone.
 7. **No emojis.** No hashtags in profile sections (hashtags are for posts only).
 8. **Every proof point must trace** to a source file in `content/positioning.md` Section 6.
 
@@ -139,8 +139,8 @@ These are non-negotiable. Check every piece of generated copy against these rule
 - Max 2,600 characters
 - 5-paragraph structure from `content/positioning.md` Section 5
 - POV-led opener (not credential-led) — see approved copy in `linkedin-copy-v2.md`
-- Ocado credentials within first 400 characters
-- GitHub link (`github.com/Jackrich78/project-starter`) in body, not just Featured
+- [PREVIOUS_COMPANY] credentials within first 400 characters
+- GitHub link (`github.com/[YOUR_GITHUB_HANDLE]/project-starter`) in body, not just Featured
 - CTA: FTE primary, advisory framed as inbound ("tends to find me")
 
 **Skills:**
@@ -150,10 +150,10 @@ These are non-negotiable. Check every piece of generated copy against these rule
 
 **Featured section:**
 - Priority order: (1) AI Workflow Starter GitHub link, (2) Email quoting agent post, (3) AI Workflow Starter post
-- Remove SherpasDurden SME promo links
+- Remove [YOUR_COMPANY] SME promo links
 
 **Experience:**
-- Top 3 roles: SherpasDurden, Panda/Correla, Ocado GPM-Monetisation
+- Top 3 roles: [YOUR_COMPANY], Panda/Correla, [YOUR_PREVIOUS_ROLE]-Monetisation
 - Ownership language throughout: "I built", "I led", "I designed"
 - Max 2,000 characters per entry
 - Source bullets from `data/professional-profile.json` stories tagged to each role
@@ -203,7 +203,7 @@ These are non-negotiable. Check every piece of generated copy against these rule
 
 ## Stage 4 — Review Gate
 
-Present the generated copy for Jack's review before finalising.
+Present the generated copy for the user's review before finalising.
 
 ### What to surface
 

@@ -1,7 +1,7 @@
 # CV Tailoring Process
 *FEAT-017 updated version — supersedes FEAT-015 process*
 
-**Purpose:** Repeatable workflow for tailoring Jack's CV to a specific job application.
+**Purpose:** Repeatable workflow for tailoring the user's CV to a specific job application.
 **Time:** 45-90 minutes total (with full JD) | 60-120 minutes (with implied requirements research)
 **Knowledge base:** `data/professional-profile.json` (16 STAR stories with keywords + relevance_tags)
 **Base CV template:** `data/cv-data.base.json`
@@ -131,7 +131,7 @@ Use `templates/validation-checklist.md` plus:
 - [ ] ATS format: single column, standard headings, Calibri font
 - [ ] Keyword match ≥70% (target; use manual count or ATS tool)
 - [ ] No typos or grammar errors
-- [ ] Natural language — reads like Jack's voice, not AI-generated
+- [ ] Natural language — reads like the user's voice, not AI-generated
 - [ ] Dates and company names unchanged
 - [ ] Total length: 2 pages ideal, 3 pages maximum
 - [ ] Contact details correct

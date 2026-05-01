@@ -38,7 +38,7 @@ For each major claim, generate both the pro and con interpretation. Flag when th
 **Approach:**
 - This technique comes from deception detection research. Truth-tellers find it naturally easier to generate supporting arguments. Exaggerators have equal fluency in both directions because they've prepared both angles.
 - For written artifacts: the question isn't whether the candidate is lying, but whether the CLAIM AS WRITTEN is defensible. A truthful experience can still be written in a way that invites skepticism.
-- Example: "I drove £100M in revenue" — Pro: "owned the roadmap for a major revenue platform." Con: "was one PM on a large platform; the £100M is total platform value, not individual contribution." If the con is more plausible, the framing needs fixing.
+- Example: "I drove [PLATFORM_METRIC] in revenue" — Pro: "owned the roadmap for a major revenue platform." Con: "was one PM on a large platform; the [PLATFORM_METRIC] is total platform value, not individual contribution." If the con is more plausible, the framing needs fixing.
 
 ### 2. Follow-Up Vulnerability Mapping
 
@@ -155,11 +155,11 @@ Before completing, verify:
 
 ## Example Workflow
 
-**Scenario:** Stress-testing story-005 (Ocado GPM, £100M platform) for an Amazon L6 PM application
+**Scenario:** Stress-testing story-005 ([YOUR_PREVIOUS_ROLE], [PLATFORM_METRIC]) for an Amazon L6 PM application
 
 **Input:**
 ```
-Story about leading the advertising product roadmap within Ocado's £100M/year monetisation platform
+Story about leading the advertising product roadmap within [PREVIOUS_COMPANY]'s [PLATFORM_METRIC]/year monetisation platform
 Mode: star-story | Target: Amazon L6 PM
 ```
 
@@ -168,14 +168,14 @@ Mode: star-story | Target: Amazon L6 PM
 ## Devil's Advocate
 **Verdict:** Developing
 **Top issues:**
-1. Eloquence asymmetry on the £100M claim: Pro — "owned the product roadmap for a platform generating £100M/year." Con — "was one of several GPMs on a large platform; the £100M is total platform value across all clients, not revenue this PM generated." The con-interpretation is highly plausible. A bar raiser will ask: "Walk me through how you drove £100M." Defensible answer exists (£1M+ in new advertising revenue over 7 months) but it's not in the story.
+1. Eloquence asymmetry on the [PLATFORM_METRIC] claim: Pro — "owned the product roadmap for a platform generating [PLATFORM_METRIC]/year." Con — "was one of several GPMs on a large platform; the [PLATFORM_METRIC] is total platform value across all clients, not revenue this PM generated." The con-interpretation is highly plausible. A bar raiser will ask: "Walk me through how you drove [PLATFORM_METRIC]." Defensible answer exists ([REVENUE_IMPACT] in new advertising revenue over 7 months) but it's not in the story.
 2. Agency gap: "Led reorganisation of 5 product teams" — did you design the new structure, or execute a reorg someone else decided? An interviewer will ask "whose idea was the reorg?" and the answer matters.
 3. Follow-up trap: "Secured sustained adoption" of OKR framework. What's the metric for "sustained"? After how long? A skeptic reads this as unfalsifiable.
 
 **What works:**
 1. Team size (35 people, 5 teams) is concrete and hard to fake — strong signal.
 
-**Priority rewrite:** Pre-empt the £100M probe by framing it in the story: "Led the advertising product roadmap within Ocado's £100M/year eCommerce platform, personally driving £1M+ in incremental advertising revenue over 7 months." This gives the bar raiser the defensible number before they have to dig for it.
+**Priority rewrite:** Pre-empt the [PLATFORM_METRIC] probe by framing it in the story: "Led the advertising product roadmap within [PREVIOUS_COMPANY]'s [PLATFORM_METRIC]/year eCommerce platform, personally driving [REVENUE_IMPACT] in incremental advertising revenue over 7 months." This gives the bar raiser the defensible number before they have to dig for it.
 ```
 
 ## Assumptions & Defaults
@@ -194,5 +194,5 @@ Mode: star-story | Target: Amazon L6 PM
 
 - `.claude/skills/recruitment-panel/SKILL.md` — Orchestration spec
 - `docs/features/FEAT-003_Recruitment-panel/research-panel-design-2026-03-30.md` — Research (eloquence asymmetry, STAR failure modes, deception detection)
-- `data/professional-profile.json` — Jack's story bank (READ-ONLY)
+- `data/professional-profile.json` — the user's story bank (READ-ONLY)
 - `data/story-calibration-notes.md` — Story calibration guide (conservative vs full framing per story)

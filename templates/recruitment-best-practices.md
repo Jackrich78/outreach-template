@@ -11,7 +11,7 @@ These learnings came from a full audit session by three specialist agents (Resum
 
 2. **company_modes are not optional for Amazon** — Interviewers fill LP debrief sheets in real-time. Without pre-mapped LP tags per story, you're improvising in the most structured interview process that exists. Always add `company_modes.amazon.lps` before applying.
 
-3. **£100M framing needs verbal backup for Amazon bar-raisers** — Defensible form: "Led the product roadmap for Ocado's £100M/year eCommerce monetisation platform." Prepare this as the rehearsed backup to the bold CV claim.
+3. **[PLATFORM_METRIC] framing needs verbal backup for Amazon bar-raisers** — Defensible form: "Led the product roadmap for [PREVIOUS_COMPANY]'s [PLATFORM_METRIC]/year eCommerce monetisation platform." Prepare this as the rehearsed backup to the bold CV claim.
 
 ---
 
@@ -25,7 +25,7 @@ These learnings came from a full audit session by three specialist agents (Resum
 
 ## Positioning and Targeting
 
-6. **Scale gap is not a CV problem, it's a targeting problem** — Don't target core FAANG consumer products. Target AI tooling, developer platforms, FAANG-adjacent (Anthropic, Cohere, Glean) where SherpasDurden work is directly relevant and the scale bar is lower.
+6. **Scale gap is not a CV problem, it's a targeting problem** — Don't target core FAANG consumer products. Target AI tooling, developer platforms, FAANG-adjacent (Anthropic, Cohere, Glean) where [YOUR_COMPANY] work is directly relevant and the scale bar is lower.
 
 7. **Developer Tools is the 72/100 doorway and is underutilised** — story-015 (GDPR compliance pipeline) reframed as a developer platform product is the best available angle. The multi-agent orchestration → reusable framework = platform product narrative.
 
@@ -37,7 +37,7 @@ These learnings came from a full audit session by three specialist agents (Resum
 
 9. **Consultancy reads as freelancer without context** — Always include team size ("3-person specialist consultancy") and industry ("regulated industries: healthcare, insurance") to prevent the solo-freelancer discount.
 
-10. **The career arc needs a unifying thread** — "Jack consistently builds the product infrastructure others couldn't figure out, by deeply understanding both the system and the people it serves" — this thread (UX research → PM → AI systems) needs to be stated explicitly, not left for recruiters to infer. Use in cover letters and verbal intros.
+10. **The career arc needs a unifying thread** — "[YOUR NAME] consistently builds the product infrastructure others couldn't figure out, by deeply understanding both the system and the people it serves" — this thread needs to be stated explicitly, not left for recruiters to infer. Use in cover letters and verbal intros.
 
 ---
 

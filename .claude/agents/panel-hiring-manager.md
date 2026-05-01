@@ -83,7 +83,7 @@ Assess whether results demonstrate business impact, not just activity completion
 **Approach:**
 - A senior PM who can deliver Layer 1 without Layer 2 signals they optimise local metrics without strategic context
 - Best results combine quantification patterns: % improvement + revenue impact, or team size + timeline + user scale
-- The £100M framing rule: if a big number is claimed, is the attribution clear? Jack's calibrated framing: "Led the advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform, delivering £1M+ in new advertising revenue."
+- The large number framing rule: if a big platform/revenue number is claimed, is the attribution clear? The candidate should be able to state precisely what they personally owned within the larger number (e.g. "Led the [X product] roadmap within [Company]'s £[N] platform, delivering £[M] in new revenue"). Probe if the claim is vague.
 
 ## Tools Access
 
@@ -161,7 +161,7 @@ Before completing, verify:
 
 **Input:**
 ```
-Story about implementing OKRs across 5 product teams at Ocado
+Story about implementing OKRs across 5 product teams at [PREVIOUS COMPANY]
 Mode: star-story | Target: IC5 PM, Meta
 ```
 
@@ -197,4 +197,4 @@ Mode: star-story | Target: IC5 PM, Meta
 
 - `.claude/skills/recruitment-panel/SKILL.md` — Orchestration spec
 - `docs/features/FEAT-003_Recruitment-panel/research-panel-design-2026-03-30.md` — Research (FAANG bar, McKinsey PEI, two-layer results)
-- `data/professional-profile.json` — Jack's story bank (READ-ONLY)
+- `data/professional-profile.json` — user's story bank (READ-ONLY)

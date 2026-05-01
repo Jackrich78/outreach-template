@@ -70,23 +70,23 @@ Use `templates/interview-brief-template.md` as the structural guide.
 
 #### Section 1: Company and Role Summary
 
-**5 facts Jack must know cold** — drawn from research-brief.md, prioritised by what a recruiter is most likely to probe or be impressed by:
+**5 facts the user must know cold** — drawn from research-brief.md, prioritised by what a recruiter is most likely to probe or be impressed by:
 
 1. [Most important recent milestone or funding signal]
 2. [What the company does and who it serves — one sentence]
 3. [What the role's mandate signals about the team or company direction]
-4. [Something specific from Glassdoor or process intelligence that shows Jack did homework]
-5. [One fact that connects Jack's background to the company's situation]
+4. [Something specific from Glassdoor or process intelligence that shows the user did homework]
+5. [One fact that connects the user's background to the company's situation]
 
 ---
 
-#### Section 2: Jack's Positioning Angle
+#### Section 2: the user's Positioning Angle
 
-From candidacy-brief.md — the one-sentence positioning, expanded into a 90-second opening Jack can deliver smoothly.
+From candidacy-brief.md — the one-sentence positioning, expanded into a 90-second opening the user can deliver smoothly.
 
 Format:
 - **Positioning sentence:** [one line]
-- **90-second opening:** [Full text Jack can practice verbatim — 120–140 words. Must include: current role/company, key career thread, specific signal of relevance to this role, and a forward-looking hook.]
+- **90-second opening:** [Full text the user can practice verbatim — 120–140 words. Must include: current role/company, key career thread, specific signal of relevance to this role, and a forward-looking hook.]
 
 **Coaching note:** What to emphasise. What to watch out for (hedging, over-explaining gaps, underselling seniority).
 
@@ -104,7 +104,7 @@ Mapped to phone-screen question types most likely from a senior tech recruiter:
 
 For each story:
 - **S:** [Situation — 1–2 sentences]
-- **A:** [Action — what Jack specifically did, using "I" not "we"]
+- **A:** [Action — what the user specifically did, using "I" not "we"]
 - **R:** [Result — quantified outcome]
 - **Coaching note:** [What to foreground, what to compress, gap-bridging if relevant]
 
@@ -112,7 +112,7 @@ For each story:
 
 #### Section 4: Gap-Handling Scripts
 
-Top 2 gaps identified in jd.md and strategy-brief.md, with scripted responses — not frameworks, actual sentences Jack can practice:
+Top 2 gaps identified in jd.md and strategy-brief.md, with scripted responses — not frameworks, actual sentences the user can practice:
 
 **Gap 1: [Gap description]**
 
@@ -129,7 +129,7 @@ Top 2 gaps identified in jd.md and strategy-brief.md, with scripted responses �
 Tier 1 recruiter-level questions — specific enough to show preparation, open enough to learn useful signals:
 
 1. [Question about the role's mandate or what success looks like at 6 months]
-2. [Question about the team structure or who Jack would work with most closely]
+2. [Question about the team structure or who the user would work with most closely]
 3. [Question about the hiring timeline and what the next steps look like]
 4. [Question about a specific company challenge or initiative from research-brief.md]
 5. [Question about the culture or how PM decisions are made at this company]

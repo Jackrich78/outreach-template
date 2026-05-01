@@ -14,7 +14,7 @@ The quality bar is elite-level hiring: McKinsey PEI durability (survives 20 minu
 ## When to Invoke
 
 - `/panel` command (primary entry point)
-- When Jack asks for multi-perspective feedback on a STAR story, CV, cover letter, or outreach message
+- When the user asks for multi-perspective feedback on a STAR story, CV, cover letter, or outreach message
 - When auditing the story bank for quality or dimension coverage
 - When stress-testing application materials before submission
 - When preparing for interviews and wanting stories critiqued
@@ -25,7 +25,7 @@ The quality bar is elite-level hiring: McKinsey PEI durability (survives 20 minu
 
 ## Step 1: Gather Context
 
-Prompt Jack interactively for what's missing:
+Prompt the user interactively for what's missing:
 
 1. **Artifact** — paste text, file path, or story ID (e.g., "story-015"). For story-audit mode, can be "all stories" or a list of IDs.
 2. **Mode** — `star-story` | `cv` | `outreach` | `cover-letter` | `story-audit`
@@ -65,7 +65,7 @@ Prompt Jack interactively for what's missing:
 
 ## Step 3: Determine Persona Roster
 
-Select personas based on mode. Jack can override to request all 5.
+Select personas based on mode. the user can override to request all 5.
 
 | Mode | Personas |
 |---|---|
@@ -158,7 +158,7 @@ Evaluate this outreach message against these criteria:
 - **Claim-to-proof ratio:** Every claim must have immediate proof (link, metric, specific reference). Unanchored assertions fail.
 - **CTA:** Is the ask low-friction and specific? ("15 minutes next Tuesday" not "let's chat sometime")
 - **Length:** Short enough to read on mobile without scrolling?
-- **Voice:** Does it sound like Jack — direct, specific, grounded? Not template language.
+- **Voice:** Does it sound like the user — direct, specific, grounded? Not template language.
 - **Personalisation depth:** References specific activity, decision, or challenge of the recipient?
 
 ### cover-letter rubric
@@ -189,7 +189,7 @@ After all persona outputs are collected, the main agent produces the synthesis.
 
 Read all persona outputs. Look for:
 1. **Consensus issues** — flagged by 2 or more personas. These are high-confidence problems.
-2. **Conflicts** — where personas disagree. These need Jack's judgment. Example: Recruiter says "signal density is strong" but Devil's Advocate says "the £100M claim won't survive probing." Both can be true — flag it.
+2. **Conflicts** — where personas disagree. These need the user's judgment. Example: Recruiter says "signal density is strong" but Devil's Advocate says "the [PLATFORM_METRIC] claim won't survive probing." Both can be true — flag it.
 3. **Unique insights** — something only one persona caught that others missed. These are why the panel exists.
 
 ### Synthesis Output Format
@@ -201,7 +201,7 @@ Read all persona outputs. Look for:
 - [issue 1]
 - [issue 2]
 
-**Conflicts:** (where personas disagree — Jack decides)
+**Conflicts:** (where personas disagree — the user decides)
 - [Persona A] says X, [Persona B] says Y. The tension is: [explanation]
 
 **Priority actions:** (max 5, ranked by impact)
@@ -227,7 +227,7 @@ Read all persona outputs. Look for:
 
 ## Step 7: Post-Synthesis
 
-After presenting the synthesis to Jack:
+After presenting the synthesis to the user:
 
 1. **Ask what to do next.** Options:
    - Revise the artifact based on panel feedback (main agent does this)
@@ -235,7 +235,7 @@ After presenting the synthesis to Jack:
    - Save the panel output as a report
    - Move on
 
-2. **If story bank edits are needed:** Propose specific JSON edits to `professional-profile.json`. DO NOT apply automatically. Present each edit and wait for Jack's explicit approval. This is a confirmation gate — the story bank is normally READ-ONLY.
+2. **If story bank edits are needed:** Propose specific JSON edits to `professional-profile.json`. DO NOT apply automatically. Present each edit and wait for the user's explicit approval. This is a confirmation gate — the story bank is normally READ-ONLY.
 
 3. **If CV edits are needed:** Apply directly to `applications/[slug]/cv-data.json` (mutable).
 
@@ -245,19 +245,19 @@ After presenting the synthesis to Jack:
 
 - **1 persona Task fails or times out:** Synthesise from the remaining personas. Note in synthesis: "[Persona] did not complete — [their lens] was not evaluated in this pass. Consider re-running if that perspective matters."
 - **2+ persona Tasks fail:** Report the error. Do not synthesise from a thin panel. Suggest re-running.
-- **No artifact provided:** Ask Jack to paste or specify the artifact.
-- **Story ID not found in professional-profile.json:** List available story IDs and ask Jack to clarify.
+- **No artifact provided:** Ask the user to paste or specify the artifact.
+- **Story ID not found in professional-profile.json:** List available story IDs and ask the user to clarify.
 - **Slug not found in applications.json:** Report error, suggest checking the slug.
 
 ---
 
-## Jack-Specific Context (available to all personas)
+## User-Specific Context (available to all personas)
 
 These facts are always true and should inform evaluation:
 
-- **SherpasDurden:** 3-person specialist AI consultancy, regulated industries (healthcare, insurance). Never "freelancer." Never "consultant" without the qualifier.
-- **Ocado GPM:** Led advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform. Delivered £1M+ in new advertising revenue. NOT "architected £100M revenue stream."
-- **Career arc thread:** "Jack consistently builds the product infrastructure others couldn't figure out, by deeply understanding both the system and the people it serves."
-- **External validation:** AI Workflow Starter repo (github.com/Jackrich78/project-starter) is the #1 signal.
+- **[YOUR_COMPANY]:** 3-person specialist AI consultancy, regulated industries (healthcare, insurance). Never "freelancer." Never "consultant" without the qualifier.
+- **[YOUR_PREVIOUS_ROLE]:** Led advertising product roadmap within [PREVIOUS_COMPANY]'s [PLATFORM_METRIC]/year eCommerce monetisation platform. Delivered [REVENUE_IMPACT] in new advertising revenue. NOT "architected [PLATFORM_METRIC] revenue stream."
+- **Career arc thread:** "[YOUR NAME] consistently builds the product infrastructure others couldn't figure out, by deeply understanding both the system and the people it serves."
+- **External validation:** AI Workflow Starter repo (github.com/[YOUR_GITHUB_HANDLE]/project-starter) is the #1 signal.
 - **Thin dimensions:** Failure/recovery (story-017 only) and Conflict (story-018 only) — zero margin at FAANG panel stage.
 - **"I" not "we":** Mandatory for all action blocks, especially Amazon applications.

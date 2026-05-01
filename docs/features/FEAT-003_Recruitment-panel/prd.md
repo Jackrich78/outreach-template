@@ -10,7 +10,7 @@ updated: 2026-03-30
 
 ## Problem Statement
 
-Jack's job application pipeline has single-agent reviewers (jd-fit-evaluator, resume-optimizer, interview-drill-sergeant) that run sequentially in the main thread. Each provides one perspective. There is no mechanism for parallel multi-perspective critique, no Devil's Advocate to stress-test claims, no SME to verify technical credibility, and no structured synthesis that surfaces disagreements between expert lenses.
+the user's job application pipeline has single-agent reviewers (jd-fit-evaluator, resume-optimizer, interview-drill-sergeant) that run sequentially in the main thread. Each provides one perspective. There is no mechanism for parallel multi-perspective critique, no Devil's Advocate to stress-test claims, no SME to verify technical credibility, and no structured synthesis that surfaces disagreements between expert lenses.
 
 The quality bar for FAANG and elite-tier applications is McKinsey PEI-level: stories must survive 20 minutes of deep probing. CVs must pass ATS signal density checks AND convince a hiring committee. Outreach must earn line 2 from line 1. Single-perspective review cannot catch what a multi-lens panel can.
 
@@ -30,7 +30,7 @@ A reusable multi-persona critique engine invoked via `/panel` that:
 - **Parallel-first** — personas run independently for uncontaminated perspectives; synthesis follows
 - **Mode-specific rosters** — not all 5 personas run for every artifact type; reduces noise and cost
 - **FAANG/McKinsey quality bar** — critique standard is elite-level hiring, not baseline acceptable
-- **Advisory, not automated** — panel output is a deliverable; story bank edits require Jack's confirmation gate
+- **Advisory, not automated** — panel output is a deliverable; story bank edits require the user's confirmation gate
 - **Context-parameterised** — behaviour adapts based on JD, sector, company stage, seniority target
 
 ## Architecture
@@ -74,7 +74,7 @@ Main agent: synthesis pass
   ├─ SOAR upgrade recommendation
   └─ Overall strength rating
   ↓
-Present to Jack → optional artifact revision with confirmation gate
+Present to the user → optional artifact revision with confirmation gate
 ```
 
 ### Two Operating Modes
@@ -101,7 +101,7 @@ Present to Jack → optional artifact revision with confirmation gate
 | **cover-letter** | Career Coach, HM, Devil's Advocate |
 | **story-audit** | Career Coach, HM, Devil's Advocate, SME |
 
-Override: Jack can request all 5 for any mode.
+Override: the user can request all 5 for any mode.
 
 ## The 5 Personas
 
@@ -114,7 +114,7 @@ Evaluates against:
 - **McKinsey PEI dimensions:** Connection, Drive, Leadership, Growth.
 - **Personal ownership:** "I" not "we" throughout action blocks.
 - **Two-layer results:** Immediate metric + business consequence.
-- **Verbal delivery:** Can it be told in under 3 minutes? Does it sound like Jack speaking?
+- **Verbal delivery:** Can it be told in under 3 minutes? Does it sound like the user speaking?
 - **Decision reasoning:** Why this path over alternatives?
 
 ### 2. Hiring Manager
@@ -180,7 +180,7 @@ Evaluates against:
 ```
 ## Panel Synthesis
 **Consensus:** (issues flagged by 2+ personas)
-**Conflicts:** (where personas disagree — flag for Jack to decide)
+**Conflicts:** (where personas disagree — flag for the user to decide)
 **Priority actions:** (max 5, ranked)
 **SOAR upgrade:** (yes/no + rationale)
 **Overall strength:** Weak / Developing / Strong / Elite
@@ -207,7 +207,7 @@ Evaluates against:
 - Claim-to-proof ratio (every claim has immediate evidence)
 - CTA specificity (low-friction, time-bound ask)
 - Mobile readability (short enough to read on phone)
-- Voice check (sounds like Jack, not a template)
+- Voice check (sounds like the user, not a template)
 
 ### cover-letter
 - Argument structure (not just CV in prose)
@@ -229,7 +229,7 @@ Evaluates against:
 |---|---|
 | `/apply` Stage 3 | Existing inline panel stays. `/panel` optionally invoked post-strategy-gate for deeper critique. |
 | `/prep` | Panel output can inform interview brief story selection. Not auto-integrated in Phase 1. |
-| `professional-profile.json` | READ-ONLY. Panel critique may lead to edits — requires explicit Jack confirmation gate. |
+| `professional-profile.json` | READ-ONLY. Panel critique may lead to edits — requires explicit the user confirmation gate. |
 | `applications/[slug]/` | Application mode reads JD, strategy-brief, research-brief for context injection. |
 
 ## Company Mode Handling
@@ -255,9 +255,9 @@ Panel output is advisory. Next steps:
 
 1. **Jack reviews** individual outputs + synthesis
 2. **Decides what to adopt** from the recommendations
-3. **Story bank edits:** Main agent proposes specific JSON edits to `professional-profile.json` → Jack confirms each edit (confirmation gate, not automatic)
+3. **Story bank edits:** Main agent proposes specific JSON edits to `professional-profile.json` → the user confirms each edit (confirmation gate, not automatic)
 4. **CV edits:** Go directly to `applications/[slug]/cv-data.json` (mutable)
-5. **Re-run:** Jack can request another pass after revisions; new version evaluated on own merits
+5. **Re-run:** the user can request another pass after revisions; new version evaluated on own merits
 
 ## Constraints
 
@@ -292,7 +292,7 @@ Panel output is advisory. Next steps:
 | 6 | Command name | /panel |
 | 7 | Output format | Individual (~150 words) + synthesis |
 | 8 | SOAR flagging | Always surface when applicable |
-| 9 | Post-panel edits | Advisory; Jack confirmation gate for story bank |
+| 9 | Post-panel edits | Advisory; the user confirmation gate for story bank |
 | 10 | Company modes | Context variable, not separate switches |
 | 11 | Iteration | Simple re-run; new versions on own merits |
 | 12 | Error handling | 1 fail = continue; 2+ = report + re-run |

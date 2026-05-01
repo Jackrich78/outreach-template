@@ -1,7 +1,7 @@
 # Candidacy Brief: [Company] — [Role Title]
 *Created: [YYYY-MM-DD] | Generated during: /apply*
 
-> **What this document is:** The fully-formed argument for why Jack is the right hire for this
+> **What this document is:** The fully-formed argument for why the user is the right hire for this
 > specific role. Generated at application time. Re-read before recruiter screens and HM
 > interviews. This is an externalised memory of the bet made when the application was sent.
 >
@@ -36,10 +36,10 @@
 
 3. **Company mode override.** If the company has a `company_modes` entry in any story's
    schema, those stories get priority. Amazon: LP-tagged stories surface. AI-native companies
-   (Anthropic, Cohere, Feedzai): SherpasDurden production AI stories lead.
+   (Anthropic, Cohere, Feedzai): [YOUR_COMPANY] production AI stories lead.
 
 4. **Diversity constraint.** No two stories from the same company/role unless the JD
-   specifically requires depth in that area. Max 2 Ocado stories, max 2 SherpasDurden
+   specifically requires depth in that area. Max 2 [PREVIOUS_COMPANY] stories, max 2 [YOUR_COMPANY]
    stories, max 1 Aireo story per selection.
 
 5. **Gap flagging is mandatory.** If any required FAANG dimension is uncovered by the
@@ -50,11 +50,11 @@
 ## 1. The Candidacy Argument
 
 [One sentence. This is a claim a hiring manager could repeat to a hiring committee — not a
-summary of Jack's career, but a falsifiable argument for why he is the right person for this
+summary of the user's career, but a falsifiable argument for why he is the right person for this
 specific role at this specific company.]
 
-[Formula: "Jack is the right hire for [Role] at [Company] because [specific intersection of
-Jack's differentiated capability] directly addresses [specific company challenge or strategic
+[Formula: "The user is the right hire for [Role] at [Company] because [specific intersection of
+the user's differentiated capability] directly addresses [specific company challenge or strategic
 moment], and [brief evidence of delivery at this level]."]
 
 [If you cannot write this sentence with specificity, the application may not be ready to
@@ -72,11 +72,11 @@ A recruiter screen lives or dies on the opening 90 seconds. This must be scripte
 rehearsed, not improvised.]
 
 [Three paragraphs. 4–5 sentences each. Adapt from strategy-brief's narrative angle but write
-it as Jack would say it, not as a document.]
+it as the user would say it, not as a document.]
 
 **Para 1 — Who I am and what I've built:**
-[Jack's current identity and most differentiating recent work. Start with what he does now,
-not a chronological history. SherpasDurden context rule: if mentioned, immediately add
+[the user's current identity and most differentiating recent work. Start with what he does now,
+not a chronological history. [YOUR_COMPANY] context rule: if mentioned, immediately add
 "(3-person specialist consultancy, regulated industries: healthcare, insurance)".]
 
 **Para 2 — Why this role, not just any AI PM role:**
@@ -85,9 +85,9 @@ research-brief. Generic "I'm excited about the AI space" signals the candidate h
 the work.]
 
 **Para 3 — What I bring that's hard to replace:**
-[The 1–2 things Jack uniquely offers that most candidates at this level cannot. From
+[The 1–2 things the user uniquely offers that most candidates at this level cannot. From
 strategy-brief's narrative angle. The last sentence should be a confident forward reference:
-"That's the gap I bridge." or equivalent in Jack's voice.]
+"That's the gap I bridge." or equivalent in the user's voice.]
 
 ---
 
@@ -136,7 +136,7 @@ not scripted — full delivery work belongs in the day-before brief.*
 
 ## 4. Gap-Handling Scripts
 
-*For each gap from strategy-brief's `gaps_to_bridge`. Written as spoken bridges in Jack's
+*For each gap from strategy-brief's `gaps_to_bridge`. Written as spoken bridges in the user's
 voice — not bullet points, not formal prose.*
 
 *These are the highest-anxiety moments in interviews. Having a rehearsed, confident bridge
@@ -145,7 +145,7 @@ eliminates the hesitation that signals the gap is a real weakness.*
 ### Gap: [Label — e.g., "No [Domain] experience"]
 
 **Bridge script:**
-> "[Exact language written as Jack would say it in conversation. Should sound human, direct,
+> "[Exact language written as the user would say it in conversation. Should sound human, direct,
 > and honest — not defensive. 3–4 sentences. Reference a specific analogous experience.]"
 
 **Trigger questions:**
@@ -172,12 +172,12 @@ who read the Wikipedia page.*
 **What it is:**
 [1–2 sentences. The specific product, technology challenge, or market dynamic at this company.]
 
-**Jack's angle:**
+**the user's angle:**
 [Which story or experience connects to this topic, and how to frame the connection without
-overclaiming expertise Jack doesn't have.]
+overclaiming expertise the user doesn't have.]
 
 **Prepared talking points:**
-- [Specific claim that shows depth without overclaiming — grounded in Jack's actual experience]
+- [Specific claim that shows depth without overclaiming — grounded in the user's actual experience]
 - [Specific claim]
 - [Specific claim]
 
@@ -188,8 +188,8 @@ overclaiming expertise Jack doesn't have.]
 **What it is:**
 [1–2 sentences.]
 
-**Jack's angle:**
-[Connection to Jack's background.]
+**the user's angle:**
+[Connection to the user's background.]
 
 **Prepared talking points:**
 - [Claim]
@@ -225,7 +225,7 @@ final-round panel signals you weren't listening in the recruiter screen.*
   this hire needs to help fix?"]
 
 ### Tier 3: Late Stage / Offer Stage
-- [Org structure — who Jack would report to and how long they've been in that role]
+- [Org structure — who the user would report to and how long they've been in that role]
 - [Red flag probe — one question from Section 7 that hasn't been asked yet]
 - [Timeline and next steps — direct ask on decision process]
 
@@ -233,7 +233,7 @@ final-round panel signals you weren't listening in the recruiter screen.*
 
 ## 7. Red Flags to Probe
 
-*3–5 specific concerns about this role, company, or team. What answer would cause Jack to
+*3–5 specific concerns about this role, company, or team. What answer would cause the user to
 decline or significantly deprioritise this opportunity?*
 
 *Candidates who have a clear "no" condition ask sharper questions and come across as more

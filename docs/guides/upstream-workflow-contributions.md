@@ -102,7 +102,7 @@ git push workflow upstream/fix-qa-null
 
 # You should see:
 # remote: Create a pull request for 'upstream/fix-qa-null' on GitHub by visiting:
-# remote:   https://github.com/jackrich78/project-starter/pull/new/upstream/fix-qa-null
+# remote:   https://github.com/[YOUR_LINKEDIN_HANDLE]8/project-starter/pull/new/upstream/fix-qa-null
 ```
 
 ### Step 4: Create Pull Request
@@ -111,7 +111,7 @@ git push workflow upstream/fix-qa-null
 
 ```bash
 gh pr create \
-  --repo jackrich78/project-starter \
+  --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/fix-qa-null \
   --title "fix(qa): handle null responses in OWASP checklist" \
@@ -214,7 +214,7 @@ git checkout -b upstream/fix-qa-null
 git push workflow upstream/fix-qa-null
 
 # Create PR with gh CLI
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/fix-qa-null \
   --title "fix(qa): handle null responses in OWASP checklist"
@@ -234,7 +234,7 @@ git checkout -b upstream/improve-tdd-prompt
 git push workflow upstream/improve-tdd-prompt
 
 # Create PR
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/improve-tdd-prompt \
   --title "feat(tdd): improve test-writer prompt for edge cases"
@@ -254,7 +254,7 @@ git checkout -b upstream/clarify-docs
 git push workflow upstream/clarify-docs
 
 # Create PR
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/clarify-docs \
   --title "docs: clarify stack merge instructions"
@@ -277,7 +277,7 @@ git checkout -b upstream/add-pattern-skill
 git push workflow upstream/add-pattern-skill
 
 # Create PR
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/add-pattern-skill \
   --title "feat(skills): add pattern for handling X"
@@ -303,7 +303,7 @@ git remote add my-fork git@github.com:YOUR-USERNAME/project-starter.git
 git push my-fork upstream/fix-qa-null
 
 # Create PR from your fork to main template repo
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --head YOUR-USERNAME:upstream/fix-qa-null \
   --base v2
 ```
@@ -492,7 +492,7 @@ git checkout -b upstream/<type>-<description>
 git push workflow upstream/<branch-name>
 
 # 4. Create PR
-gh pr create --repo jackrich78/project-starter \
+gh pr create --repo [YOUR_LINKEDIN_HANDLE]8/project-starter \
   --base v2 \
   --head upstream/<branch-name> \
   --title "<type>(<scope>): <description>"

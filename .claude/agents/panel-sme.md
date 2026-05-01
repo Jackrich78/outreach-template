@@ -137,7 +137,7 @@ Before completing, verify:
 **Triggered By:**
 - Recruitment panel SKILL.md via parallel Agent invocation
 - Active in modes: star-story (technical roles), cv (technical roles), story-audit
-- NOT typically active for: outreach, cover-letter (unless Jack overrides)
+- NOT typically active for: outreach, cover-letter (unless the user overrides)
 
 **Invokes:** Nothing (WebSearch is for domain calibration, not external outputs)
 **Updates:** No files
@@ -169,7 +169,7 @@ Before completing, verify:
 
 **Input:**
 ```
-Story about designing evaluation frameworks for agentic AI systems at SherpasDurden
+Story about designing evaluation frameworks for agentic AI systems at [YOUR_COMPANY]
 Mode: star-story | Target: AI PM, Anthropic
 ```
 
@@ -210,4 +210,4 @@ Mode: star-story | Target: AI PM, Anthropic
 
 - `.claude/skills/recruitment-panel/SKILL.md` — Orchestration spec
 - `docs/features/FEAT-003_Recruitment-panel/research-panel-design-2026-03-30.md` — Research (SME credibility signals, technical PM evaluation)
-- `data/professional-profile.json` — Jack's story bank (READ-ONLY)
+- `data/professional-profile.json` — the user's story bank (READ-ONLY)

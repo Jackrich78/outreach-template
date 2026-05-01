@@ -15,7 +15,7 @@ Then follow the SKILL.md instructions exactly — it defines the full 6-stage fl
 1. Platform research (WebSearch for current best practices, cached <30 days)
 2. Questions (3 for full run, 1 for `--section` scoped run)
 3. Generate (platform-specific copy with voice guardrails)
-4. Review gate (Jack approves before finalising)
+4. Review gate ([YOUR NAME] approves before finalising)
 5. Output (dated file with paste-ready sections)
 
 ---

@@ -53,7 +53,7 @@ Run for **all applications** (known and unknown companies).
 - C1: Only run if a hiring manager name is identifiable from the JD or referral context. Skip if unknown.
 - C2: Only run if an external recruitment agency is involved. Skip for direct applications.
 - C3: Always run — this surfaces process intelligence no JD will contain (timeline, format, number of rounds)
-- Jack's LinkedIn network connections at [company] require **manual check** — not automated. Flag this in research-brief.md.
+- the user's LinkedIn network connections at [company] require **manual check** — not automated. Flag this in research-brief.md.
 
 ---
 
@@ -70,6 +70,6 @@ Not run in the main thread. After Batch C, `/apply` spawns the `salary-researche
 
 **Notes:**
 - D3: Only useful for tech companies with PM data on Levels.fyi. If no results, note and move on.
-- D2: Use city if known (e.g. "Barcelona", "London"), country otherwise.
+- D2: Use city if known (e.g. "[YOUR_CITY]", "London"), country otherwise.
 - If JD states a salary range: include it in the synthesis as an anchor, note it explicitly.
-- Currency: infer from location (GBP/EUR/USD). Default EUR for Barcelona-based roles.
+- Currency: infer from location (GBP/EUR/USD). Default EUR for [YOUR_CITY]-based roles.

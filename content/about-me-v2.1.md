@@ -1,138 +1,85 @@
-# About Jack Rich
+# About [YOUR NAME]
 
 **Version:** 2.1
-**Last Updated:** January 2026
-**Purpose:** Personal and professional context for AI writer reference. NOT content to expand - context only.
+**Purpose:** Personal and professional context for AI writer reference. NOT content to expand — context only.
 
 ---
 
 ## Personal Story
 
-I've been building things since I was a kid with Lego, always curious about how things work and why. That curiosity led me from design engineering - building ultrasonic welding machines for manufacturing - into the faster-moving world of software, where I could iterate and learn at pace.
-
-What stuck with me from engineering was systems thinking. Nothing works in isolation. Optimise one thing and you might break another. The book *Cradle to Cradle* shaped how I think about products - across their whole lifecycle, not just the moment of use. That led me to the circular economy, regenerative agriculture (*Dirt to Soil* was a turning point), and a growing conviction that we need to build systems that put back more than they take.
-
-I moved into product management to get closer to the decisions that shape how things are built. Ten years in tech, working with AI and machine learning along the way. I did Harvard's CS50 courses in computer science and AI to deepen my technical foundation - and when large language models emerged, that groundwork meant I could go deep. I've spent the last three years building production systems that actually work.
-
-But AI is just a tool. The right problem needs the right tool. What I care about is creating headroom - freeing people from busywork so they can focus on what matters. Culture, creativity, the bigger problems we're not solving because everyone's drowning in admin.
-
-I landed in Spain the day before COVID lockdown, spent three months alone in a new country learning resilience the hard way. Still here, with an Andalusian partner, surfing, hiking, cooking, and lifting weights (though gentler on the joints these days). The gym taught me consistency and progressive overload - principles that apply to building businesses too.
+[Write 2–3 paragraphs covering:
+- Where your curiosity comes from — what you've always been drawn to
+- A formative experience or turning point that shaped how you think
+- What you care about beyond work: location, lifestyle, values, what gets you out of bed]
 
 ---
 
 ## Professional Identity
 
-*Note: This section reflects Jack's SherpasDurden consulting identity. For job-search
-positioning, see `content/positioning.md`.*
+*Note: This section covers your consulting/current company identity. For job-search positioning, see `content/positioning.md`.*
 
-Jack is the Co-founder and Chief Operating Officer (COO) of SherpasDurden, a strategic AI consulting agency. He is the primary systems architect and operational lead, responsible for translating strategic vision into practical, scalable systems.
+[YOUR NAME] is [YOUR TITLE] at [YOUR COMPANY]. [1–2 sentences on what the company does and your role in it.]
 
-**Background:** 10 years leading product in tech companies, not just consulting. This product discipline - discovery, iteration, user obsession - is exactly what's missing from most AI implementations.
+**Background:** [1 sentence on your career background that distinguishes you — e.g. years in a specific function, a key discipline that others in your field often lack.]
 
-His personal brand is built on being an authoritative, human-centric guide who architects clarity from complexity for B2B SME clients.
+[1 sentence on what your personal brand is built on — your distinctive positioning as a trusted advisor, specialist, or practitioner.]
 
 ---
 
 ## Core Philosophy
 
-His mission is to translate the complex potential of AI into product-led systems that empower teams and unlock sustainable growth. This is guided by a core set of values:
+[3–5 bullet points covering your guiding values or operating principles. What do you believe about how good work should be done? What do you consistently prioritise?]
 
-- **Human-Centricity:** Believes AI's true power is in promoting people, not replacing them. The goal is to enhance team capability and create "headroom" for strategic work and greater job satisfaction.
-- **Systems Thinking:** Focuses on architecting robust, integrated systems (People, Process, Technology) that solve root problems, rather than applying disconnected tools to surface-level symptoms.
-- **Pragmatic Transformation:** Guides businesses on a clear, staged journey to AI adoption, demystifying the technology and focusing on measurable ROI at every step.
-- **Partnership over Transaction:** Emphasizes building long-term, collaborative relationships with clients, acting as a trusted guide ("Sherpa") who stays with them on their journey.
-- **Quality > Time > Cost:** Prioritizes building the *right* solution that is sustainable and delivers lasting value over a cheap or fast one.
+- **[Value 1]:** [One-line explanation]
+- **[Value 2]:** [One-line explanation]
+- **[Value 3]:** [One-line explanation]
 
 ---
 
 ## Key Skills & Expertise
 
-- **AI Systems Architecture:** Designing and integrating human-centered AI systems.
-- **Product Strategy & Management:** Applying a product-first approach (discovery, roadmapping, UX principles) to solve complex business challenges.
-- **Operational Excellence & Process Engineering:** Streamlining operations, improving efficiency, and implementing new operating frameworks (like OKRs).
-- **Go-To-Market (GTM) Strategy:** Architecting the systems required to launch new products (integrating marketing, sales, and product).
-- **Change Management & Strategic Alignment:** Leading teams through organizational change and aligning departmental work with C-suite business objectives.
-- **Commercial Strategy & Monetization:** Developing strategies and systems to create new revenue streams from scratch.
+[List 5–7 functional or domain skills that define your expertise. These should match what appears in `data/professional-profile.json` and `data/cv-data.base.json`.]
+
+- **[Skill area]:** [Brief description]
+- **[Skill area]:** [Brief description]
 
 ---
 
 ## Career Arc
 
-Jack's career is a story of progressively scaling systems, rooted in the tangible world of engineering and a deep understanding of human needs.
+[YOUR NAME]'s career is a story of [connecting thread — e.g. "progressively scaling impact across systems and people"].
 
-- **Foundation in Engineering & Design:** He began his career with hands-on roles in mechanical and design engineering, working on bespoke industrial solutions for major clients like Jaguar Land Rover. This foundation gave him a core understanding of how robust, functional systems are built in the real world.
-
-- **Pivot to Human-Centricity:** His transition into the digital world began with a deep focus on the user as a UX Researcher at Ocado Technology. Here, he established testing cultures from scratch and became the empathetic "voice of the customer," a principle that remains central to his work.
-
-- **Rise as a Product & Systems Leader:** This user-centric foundation propelled his rise through Product Management. He consistently took on roles of increasing complexity: leading a front-end framework migration that improved page load by 26%; launching mobile features to enable new business models; and architecting a checkout solution that added over £3.50 to average basket size.
-
-- **Honing COO Capabilities:** His Group Product Manager roles were the crucible where his COO skills were forged. He architected a new monetization function that drove 1% annual revenue growth for clients. Critically, he led a major departmental reorganization, implemented the OKR framework to drive strategic alignment, and built a new team from the ground up—all hallmarks of a true operational leader.
-
-- **The Entrepreneurial Bridge:** His recent consulting work, where he architected an entire GTM systems engine (integrating HubSpot, Stripe, and product) for a SaaS startup, served as the final proof point—demonstrating his ability to build a company's complete operational backbone from concept to launch. This entire journey logically culminated in co-founding SherpasDurden to do the same for a wider range of businesses.
+- **[Phase 1 — e.g. early career]:** [2–3 sentences on what you did, what you learned, what it gave you]
+- **[Phase 2 — e.g. mid-career pivot]:** [2–3 sentences on the step change and why it mattered]
+- **[Phase 3 — e.g. current]:** [2–3 sentences on what you're building now and why the arc makes sense]
 
 ---
 
-## 2025 Client Outcomes (Credibility Reference)
+## Recent Work / Client Outcomes (Credibility Reference)
 
-### Occupational Health Provider (Netherlands)
+[Add 2–4 examples of recent work that demonstrate your capability. Format:
 
-**Knowledge Base & AI Agent**
-- Built a searchable knowledge base combining government regulatory guidelines and internal service documentation
-- Deployed an AI agent layer enabling staff to get accurate, compliant answers instantly
-- **Outcome:** 2-3x faster case advice, improved quality through consistent AI-assisted guidance
+### [Client Type / Project Name]
 
-**Intake Voice Agent**
-- Designed and deployed a voice agent to automate 45-minute intake questionnaires
-- System captures and extracts required information, routing complex cases to specialists
-- **Outcome:** 60% cost reduction, 100% improvement in case throughput, staff freed for complex casework
+**[Project or system built]**
+- [What you built or did]
+- [How it worked]
+- **Outcome:** [Quantified result if possible]
 
-### Vertical Farming Business (Netherlands)
-
-**Back-Office Quote Automation**
-- Built an AI agent that processes inbound quote requests via email
-- Automatically looks up products, retrieves pricing, and generates accurate quotes
-- **Outcome:** 60% reduction in back-office processing time
-
-### Low Carbon Tech Startup (UK)
-
-**Heat Pump SaaS - Zero to Launch (Product Consultant)**
-- Worked with a cross-functional team (UX, UI designers, product managers) through research and design iterations
-- Developed the user journey for heat pump engineers: survey, specification design, compliance tracking
-- Established go-to-market foundation: analytics, HubSpot integration, customer journey mapping
-- Managed project timelines and client delivery
-- **Outcome:** Successfully launched to market; company now expanding into new territories
-
-### SherpasDurden (Internal)
-
-**AI Receptionist Voice Agent**
-- Built internal voice agent handling prospect enquiries and calendar booking
-- Captures initial qualification questions, routes to appropriate team member
-- **Outcome:** Reduced support overhead, increased inbound conversion capacity
+These are used as reference material for AI-generated content — not copied verbatim.]
 
 ---
 
 ## Education & Continuous Learning
 
-Jack's expertise is underpinned by a formal education in design and a relentless philosophy of continued learning.
-
-- **Formal Education:** His Product Design degree from Brunel University provided a dual foundation in creative problem-solving and rigorous engineering principles. His final-year project, a rehabilitation aid using smart materials for an EU consortium, was an early indicator of his passion for applying emerging technology to solve human problems.
-
-- **Continuous Learning:** Crucially, Jack's learning is ongoing and highly relevant. He has proactively upskilled by earning certificates from Harvard's CS50 in both **Introduction to Computer Science** and **Introduction to AI with Python**. This demonstrates a deliberate commitment to mastering the foundational technologies that shape his current work, ensuring his strategic advice is grounded in genuine technical understanding.
+[Formal education + 2–3 self-directed learning examples that are relevant to your current positioning. Include credentials that are externally verifiable.]
 
 ---
 
 ## Target Audience & Value Proposition
 
-He serves B2B SMEs, typically with £2-10M in revenue, whose leaders feel operational drag and are overwhelmed by the complexity of AI. His core value proposition is architecting systems that create "headroom"—freeing up a company's people and resources to focus on growth and what truly matters.
+[Who do you serve? What stage are they at? What do they feel before they work with you, and what do they feel after? Keep this tight — 2–3 sentences.]
 
 ---
 
-## Professional Identity (Job Search)
-
-For Jack's job-search positioning (headline, proof points, availability framing, skills),
-see `content/positioning.md`. This document covers personal context and motivations.
-Professional identity is maintained separately to avoid drift.
-
----
-
-*This document is context for AI writers. Jack adds personal facts and stories himself - AI does not fabricate from this material.*
+*This document is context for AI writers. You add personal facts and stories yourself — AI does not fabricate from this material.*

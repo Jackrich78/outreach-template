@@ -1,37 +1,52 @@
 # FEAT-003: Recruitment Panel
 
-## Status
+Multi-persona critique engine for any recruitment artifact.
 
-| Field | Value |
-|-------|-------|
-| Phase | PRD complete, build pending |
-| Last Updated | 2026-03-30 |
-| PRD | [prd.md](./prd.md) |
-| Plan | [plan.md](./plan.md) |
-| Research | [research-panel-design-2026-03-30.md](./research-panel-design-2026-03-30.md) |
-| Source Brief | [recruitment-panel-brief.md](./recruitment-panel-brief.md) |
+---
 
-## Overview
+## What it does
 
-Reusable multi-persona critique engine for job application artifacts. 5 independent expert perspectives (Career Coach, Hiring Manager, Devil's Advocate, Recruiter, SME) run in parallel via sub-agents, each with genuine isolation, followed by a synthesis pass. Invoked via `/panel` command.
+`/panel` spawns 3–5 independent expert personas as parallel sub-agents. Each evaluates the artifact through its own lens — independently, with no cross-contamination. A synthesis pass then surfaces consensus issues, disagreements between personas, and priority actions.
 
-## Key Files (when built)
+**Supported artifact types:**
+- STAR stories
+- CV sections
+- Cover letters
+- Cold outreach / LinkedIn DMs
 
-| File | Purpose |
-|------|---------|
-| `.claude/skills/recruitment-panel/SKILL.md` | Orchestration spec + inline mode rubrics |
-| `.claude/commands/panel.md` | `/panel` slash command entry point |
-| `.claude/agents/panel-career-coach.md` | SOAR structure, story craft, voice |
-| `.claude/agents/panel-hiring-manager.md` | Credibility, ownership, committee lens |
-| `.claude/agents/panel-devil-advocate.md` | Stress-test, eloquence asymmetry, claim challenge |
-| `.claude/agents/panel-recruiter.md` | ATS signal density, skim test, keywords |
-| `.claude/agents/panel-sme.md` | Domain credibility, technical judgment (WebSearch) |
+---
 
-## Next Steps
+## Why parallel, not sequential
 
-- [ ] Jack reviews PRD (CHECKPOINT 1)
-- [ ] Build SKILL.md orchestration spec (CHECKPOINT 2)
-- [ ] Build 5 persona agents (CHECKPOINTS 3a-3e)
-- [ ] Build /panel command (CHECKPOINT 4)
-- [ ] Calibrate with real stories (CHECKPOINT 5)
-- [ ] Optional: /apply Stage 3 integration
+Sequential review compounds bias — each reviewer is influenced by the one before. Parallel spawning means each persona sees only the artifact and its role context. Disagreements between personas surface real ambiguity in the artifact.
+
+---
+
+## The panel
+
+| Persona | Lens |
+|---------|------|
+| **Recruiter** | ATS signal density, 30-second skim test, keyword alignment, auto-reject flags |
+| **Hiring Manager** | Ownership credibility, probing durability, seniority calibration, committee viability |
+| **Career Coach** | STAR craft, narrative proportionality, verbal delivery quality |
+| **Devil's Advocate** | Claim stress-testing, alternative interpretations, follow-up vulnerabilities |
+| **SME** | Technical/functional credibility, method rationale, domain norms (self-researches via WebSearch) |
+
+Not all 5 run for every artifact type — the roster is mode-specific to reduce noise.
+
+---
+
+## How to use
+
+```
+/panel                         ← critique current artifact in context
+/panel [paste artifact]        ← critique a specific piece of text
+```
+
+Panel output is advisory. Story bank edits and CV changes require your confirmation — the panel never edits files directly.
+
+---
+
+## Quality bar
+
+The panel evaluates against FAANG and elite-tier hiring standards — McKinsey PEI-level story durability, not baseline acceptable. If you're not targeting top-tier roles, the feedback will still be useful but may feel demanding.

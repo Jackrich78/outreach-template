@@ -21,7 +21,7 @@ The pipeline follows a strict staging model with one hard gate (Stage 3 strategy
 
 | Decision | Choice | Rationale |
 |----------|--------|-----------|
-| Strategy gate mechanism | AskUserQuestion with 3 options (Approve / Request changes / Skip) | Explicit, non-ambiguous gate. Matches blueprint.md + build.md pattern. Stops the pipeline if Jack doesn't approve. |
+| Strategy gate mechanism | AskUserQuestion with 3 options (Approve / Request changes / Skip) | Explicit, non-ambiguous gate. Matches blueprint.md + build.md pattern. Stops the pipeline if the user doesn't approve. |
 | Command format | `.claude/commands/apply.md` and `.claude/commands/prep.md` | Consistent with 12 existing commands. Claude Code picks these up as slash commands automatically. |
 | Research pipeline | 3 sequential WebSearch batches in main thread | Sub-agents have WebSearch auto-denied. Sequential batches allow each batch to inform the next. |
 | Glassdoor in research | Batch A (company deep-dive) | Glassdoor interview experience reports are the highest-value signals for interview prep — hiring timeline, culture, questions seen. |
@@ -74,7 +74,7 @@ The pipeline follows a strict staging model with one hard gate (Stage 3 strategy
 1. **Full `/panel` command:** Multi-agent debate loop — actual Task sub-agents once WebSearch restriction is lifted, or MCP solution available
 2. **Outreach stage (/apply Stage 6):** LinkedIn DM + cold email + Day 0/4/10 sequences via `outreach-coach.md` and `outreach-drafter/SKILL.md`
 3. **`/prep` deeper stages:** `--stage interview-1`, `interview-2`, `offer` — separate story mapping logic, panel prep, and technical question banks
-4. **LinkedIn network scan:** Requires manual input from Jack, or LinkedIn MCP integration — flag in research-brief.md for now
+4. **LinkedIn network scan:** Requires manual input from the user, or LinkedIn MCP integration — flag in research-brief.md for now
 5. **ATS checker as Node.js script:** Option A (persistent, repeatable runs outside Claude Code sessions) — currently implemented as Claude inline analysis only
 
 ---

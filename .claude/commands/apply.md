@@ -97,13 +97,13 @@ Work through these fields systematically:
 
 ### Fit scoring
 
-Score Jack's candidacy against this role using `data/professional-profile.json`:
+Score the user's candidacy against this role using `data/professional-profile.json`:
 
 - **Fit score:** 0–100 (consider: domain match, seniority match, keyword coverage, story relevance)
-- **Strengths:** Direct hits — where Jack's profile directly matches stated requirements
+- **Strengths:** Direct hits — where the user's profile directly matches stated requirements
 - **Gaps — critical:** Missing requirements that would likely cause rejection if unaddressed
-- **Gaps — notable:** Areas where Jack is weaker but bridgeable with the right framing
-- **Gaps — minor:** Nice-to-haves Jack doesn't have — low risk
+- **Gaps — notable:** Areas where the user is weaker but bridgeable with the right framing
+- **Gaps — minor:** Nice-to-haves the user doesn't have — low risk
 - **Recommendation:** Apply / Tweak / Skip with rationale
 
 **If Skip is recommended:** Surface the recommendation inline with reasoning, then gate:
@@ -118,7 +118,7 @@ Score Jack's candidacy against this role using `data/professional-profile.json`:
 
 ### Skip procedure (used at Stage 1 and Stage 3)
 
-When Jack confirms a skip:
+When the user confirms a skip:
 
 1. Update `applications/applications.json`: set `status` → `skipped`
 2. Move folder: `mv applications/[slug] applications/archived/[slug]`
@@ -185,7 +185,7 @@ Use query patterns from `references/query-sets.md` (Batch C labels C1–C3).
 
 Targets: hiring manager background (if name identifiable), recruiter background (if external agency), candidate process reports.
 
-**Always flag in research-brief.md:** "Jack's LinkedIn network connections at [company] require manual check — not automated."
+**Always flag in research-brief.md:** "the user's LinkedIn network connections at [company] require manual check — not automated."
 
 ### Batch D — Salary Intelligence (salary-researcher agent)
 
@@ -195,7 +195,7 @@ Spawn `salary-researcher` agent (foreground — wait for completion before proce
 - Company: [company name from Stage 1]
 - Role: [role title] | Seniority: [seniority level]
 - Location: [location / remote status from JD]
-- Currency: [infer from location — GBP for UK, EUR for EU/Barcelona, USD for US]
+- Currency: [infer from location — GBP for UK, EUR for EU/[YOUR_CITY], USD for US]
 - Sector: [sector from JD]
 - JD salary range: [stated range from Stage 1 parse, or "not disclosed"]
 - Output path: applications/[slug]/salary-intel.md
@@ -231,8 +231,8 @@ Before writing the strategy brief, synthesise three perspectives. This is a McKi
 "What domain-specific signals matter for this exact role type and company stage? What should be foregrounded that a generalist recruiter might miss?"
 
 Panel synthesis produces the inputs for the strategy brief:
-- Positioning angle (one-sentence framing of why Jack is the right person for this specific role)
-- Killer differentiator (what makes Jack's candidacy genuinely different from the field)
+- Positioning angle (one-sentence framing of why the user is the right person for this specific role)
+- Killer differentiator (what makes the user's candidacy genuinely different from the field)
 - 25 target keywords (from JD analysis + semantic expansion — must include all JD must-haves + synonyms)
 - Top 5–8 STAR stories from `data/professional-profile.json` matched by `relevance_tags` + `faang_dimensions`
 - CV sections and bullets to update
@@ -249,7 +249,7 @@ After presenting the strategy brief, gate with 3 options:
 
 ```
 1. "Approved — proceed to CV generation"
-2. "Request changes — [Jack's feedback here]"
+2. "Request changes — [the user's feedback here]"
 3. "Skip application — save research only"
 ```
 
@@ -282,7 +282,7 @@ Using the strategy brief as the guide, work through each tailorable field in cv-
 | Field | Tailoring action |
 |-------|-----------------|
 | `title` | Pick from `_titleVariants` or write role-specific (ALL CAPS). Options: `ai_pm`, `ai_architect`, `fwd_deployed`, `technical_pm`, `product_ops`. |
-| `aboutMe` | Pick from `_aboutMeVariants` or draft fresh (≤110 words). Must include: role title, differentiator, key metric (£100M or AI depth), what Jack brings. |
+| `aboutMe` | Pick from `_aboutMeVariants` or draft fresh (≤110 words). Must include: role title, differentiator, key metric ([PLATFORM_METRIC] or AI depth), what the user brings. |
 | `coreSkills` | Reorder to front-load the most JD-relevant skills. 6 short phrases, 4–8 words each. |
 | `additionalSkills` | Add JD target keywords not currently present. Remove least-relevant skills. Short phrases only — not sentences. |
 | `experience[n].roles[m].bullets` | Reorder bullets to lead with most JD-relevant. Rewrite 1–2 bullets per role max — always with a concrete metric. |
@@ -326,18 +326,18 @@ Update `applications/applications.json`: set `atsScore` to the numeric percentag
 
 ### Cover letter
 
-If cover letter was flagged as required at Stage 1, or if Jack requests one:
+If cover letter was flagged as required at Stage 1, or if the user requests one:
 
 > "This JD explicitly requires a cover letter. Would you like me to draft one now?"
 
-Do not draft unless Jack confirms. (CLAUDE.md convention #6)
+Do not draft unless the user confirms. (CLAUDE.md convention #6)
 
-**When Jack confirms**, load and follow `.claude/skills/cover-letter/SKILL.md`:
+**When the user confirms**, load and follow `.claude/skills/cover-letter/SKILL.md`:
 
 1. The skill's "Step 0" (application resolution) is already satisfied — the slug is known from this pipeline run.
 2. Read the required inputs (strategy-brief.md, research-brief.md, jd.md, cv-data.json) — all already created by earlier stages.
 3. Draft the cover letter following the skill's Five Elements, voice rules, and formatting spec.
-4. Present the markdown draft to Jack for review. Iterate if requested.
+4. Present the markdown draft to the user for review. Iterate if requested.
 5. Save as `applications/[slug]/cover-letter.md`.
 6. Convert to PDF:
    ```bash
@@ -353,12 +353,12 @@ Do not draft unless Jack confirms. (CLAUDE.md convention #6)
 
 ### Write `applications/[slug]/candidacy-brief.md`
 
-Use `templates/candidacy-brief-template.md`. This is Jack's internal interview prep playbook — not a public document.
+Use `templates/candidacy-brief-template.md`. This is the user's internal interview prep playbook — not a public document.
 
 Required contents:
 
 - **Positioning angle:** The one-sentence framing from the strategy brief
-- **Company summary:** 5 key facts Jack must know cold (from research-brief.md)
+- **Company summary:** 5 key facts the user must know cold (from research-brief.md)
 - **Top STAR stories:** 5–8 stories with trigger mapping — which interview question or topic surfaces each story
 - **Gap-bridging narratives:** Scripted responses for the top 2 critical/notable gaps
 - **Questions to ask:** Stage-appropriate question sets (recruiter / HM / technical)

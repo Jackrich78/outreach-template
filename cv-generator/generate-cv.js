@@ -1,5 +1,5 @@
 /**
- * CV Generator - Reusable template for Jack Rich's CV
+ * CV Generator - Reusable template for [YOUR NAME]'s CV
  *
  * Structure extracted from CV_JACK_RICH_MAR_24.docx
  * See cv-structure.md for full formatting specification.

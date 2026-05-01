@@ -184,7 +184,7 @@ const title = path.basename(inputPath, ".md");
 const doc = new PDFDocument({
   size: "A4",
   margins: { top: 72, bottom: 72, left: 72, right: 72 },
-  info: { Title: title, Author: "Jack Rich" },
+  info: { Title: title, Author: "[YOUR NAME]" },
   autoFirstPage: true,
 });
 

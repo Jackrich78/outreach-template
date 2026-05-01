@@ -46,10 +46,10 @@ From search results, derive:
 
 1. **Market range** — min–max, currency, annual. Use IQR or clearly stated ranges from results; do not average sparse data points without flagging uncertainty.
 2. **Company signal** — Glassdoor data specific to this employer. If fewer than 5 data points, flag as thin.
-3. **Location factor** — Note Barcelona/remote vs London/NY base rates explicitly. Barcelona typically 15–25% below London equivalent.
+3. **Location factor** — Note the user's base location vs the role's target market (London/NY/SF). Remote-from-lower-cost-city roles should anchor to the company's base market rate, not the user's location. Typical discount: 15–25% below London/SF equivalent when working from lower-cost cities.
 4. **JD stated range** — anchor from Stage 1 JD parse. If not disclosed, state "Not disclosed."
 5. **Confidence** — `low` (1–2 sources, contradictory data) / `medium` (3+ sources, broadly consistent) / `high` (5+ sources, narrow spread). Justify in one sentence.
-6. **What to quote** — specific range Jack should state if asked. Err toward upper-end of market when confidence is medium–high. If role is remote from Barcelona, anchor to company's base market (London, NYC, SF) not Barcelona.
+6. **What to quote** — specific range the user should state if asked. Err toward upper-end of market when confidence is medium–high. If role is remote from a lower-cost city, anchor to the company's base market (London, NYC, SF).
 
 ### Phase 3 — Write output
 
@@ -67,7 +67,7 @@ Write to the path provided in input: `applications/[slug]/salary-intel.md`
 [Levels.fyi data if available | "Not listed on Levels.fyi"]
 
 ## Location Factor
-[Note on Barcelona/remote vs market base rates — be specific about % adjustment if known]
+[Note on user's location vs role's market base rates — be specific about % adjustment if known]
 
 ## JD Stated Range
 [X – Y | "Not disclosed"]

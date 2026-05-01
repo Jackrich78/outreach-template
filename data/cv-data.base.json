@@ -1,395 +1,108 @@
 {
   "_meta": {
     "version": "1.0.0",
-    "lastModified": "2026-03-27",
+    "lastModified": "[DATE]",
     "description": "Base CV template. Copy to applications/[slug]/cv-data.json and tailor per application. Never overwrite this file.",
     "knowledgeBase": "data/professional-profile.json",
     "generator": "cv-generator/generate-cv.js",
     "notes": [
-      "title: change per role (Senior AI Product Manager / Lead Product Manager / Product & Ops Director etc.)",
-      "aboutMe: the main field is the universal master (~105 words). Use _aboutMeVariants for role-specific versions. Keys: ai_technical_pm | commercial_revenue | product_director_leadership | consultancy_founder",
+      "title: change per role to match what the JD calls for",
+      "aboutMe: the main field is the universal master (~100 words). Use _aboutMeVariants for role-specific versions.",
       "coreSkills: reorder/rewrite to lead with most relevant for the role",
       "additionalSkills: remove less relevant, add role-specific ones",
-      "experience: use showByDefault:false entries for roles where the background adds value (e.g. engineering background for deep tech roles)",
-      "£100M framing: Jack led the advertising/Martech product roadmap within Ocado's £100M/year eCommerce platform. His specific delivery: £1M+ in incremental advertising revenue via the Citrus Ad auction platform (not Criteo). Criteo was the strategic evaluation — contract signed, integration starting at handoff. The £100M is the total platform value — never imply Jack created £100M. Use: 'Led the advertising product roadmap within Ocado's £100M/year eCommerce monetisation platform, delivering £1M+ in new advertising revenue through the Citrus Ad integration.'",
-      "26% page load improvement: from React migration (Ocado UK Shopping Experience). Can be presented as 15-20% conservatively if challenged",
-      "design system metrics: 80% UI bug reduction, 70% team adoption, 60% front-end build time reduction — use all three or pick the most relevant",
-      "OKR/reorg framing: 4 product teams, ~35 people total. Zero attrition through change. Adopted without an org-wide mandate.",
-      "PM team: 3 hired, 4 developed across Platform GPM role. Can say 'hired and developed 7 PMs' as shorthand."
+      "experience: set showByDefault:false for roles where context helps but shouldn't lead"
     ]
   },
 
-  "name": "JACK RICH",
-  "title": "SENIOR AI PRODUCT MANAGER",
+  "name": "[YOUR NAME IN CAPS]",
+  "title": "[YOUR TITLE IN CAPS]",
   "_titleVariants": {
     "_note": "Swap the title field per application — pick the variant that best matches the target role type",
-    "ai_pm": "SENIOR AI PRODUCT MANAGER",
-    "ai_architect": "AI SYSTEMS ARCHITECT",
-    "fwd_deployed": "FORWARD DEPLOYED ENGINEER",
-    "technical_pm": "TECHNICAL PRODUCT MANAGER",
-    "product_ops": "PRODUCT & OPERATIONS DIRECTOR"
+    "variant_1": "[TITLE VARIANT 1]",
+    "variant_2": "[TITLE VARIANT 2]",
+    "variant_3": "[TITLE VARIANT 3]"
   },
 
   "contact": {
-    "address": "08015 Barcelona, Spain",
-    "phone": "+34 623 101 789",
-    "email": "jackrich78@gmail.com",
-    "linkedin": "uk.linkedin.com/in/jackrich7"
+    "address": "[YOUR CITY, COUNTRY]",
+    "phone": "[YOUR PHONE]",
+    "email": "[YOUR EMAIL]",
+    "linkedin": "[YOUR LINKEDIN URL without https://]"
   },
 
-  "aboutMe": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), with clients reporting approximately 2x throughput improvements and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) across Ocado's eCommerce platform, including the £100M/year monetisation function. Hands-on technical depth across orchestration patterns, retrieval systems, evaluation, and responsible AI — building with the same tools I specify.",
+  "aboutMe": "[YOUR MASTER ABOUT ME — ~100 words. Who you are, what you've built, at what scale, in what context. Ground it in specifics — company names, team sizes, metrics. This is the first thing a recruiter reads.]",
 
   "_aboutMeVariants": {
     "_note": "Tailor to role type — swap out the main aboutMe field above per application",
-    "ai_technical_pm": "Senior AI product leader designing and shipping production-grade agentic systems — multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. Co-founder of SherpasDurden, a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance), with clients reporting approximately 2x throughput improvements and 60% cost reductions. Previously Group Product Manager at Ocado Technology, leading 4 product teams (~35 people) across Ocado's eCommerce platform, including the £100M/year monetisation function. Technical depth across modern AI architectures — orchestration patterns, retrieval systems, evaluation, responsible AI — with the product judgment to know what to build and why.",
-    "commercial_revenue": "Senior product leader with a track record of building products that generate real, measurable revenue — and the technical depth to build them right. At Ocado Technology, I led the advertising and monetisation product roadmap within Ocado's £100M/year eCommerce platform, delivering £1M+ in new advertising revenue and leading 5 Product Managers through platform build and international expansion. Since 2024, as co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design and deploy production agentic AI systems: multi-agent orchestration, RAG, voice agents, delivering 60% operational cost reductions and approximately 2x throughput improvements for clients. Equally at home in strategy, discovery, delivery, and the engineering room.",
-    "product_director_leadership": "Senior product and organisational leader with 10+ years building high-performing teams and delivering measurable outcomes at scale. At Ocado Technology, I led 5 Product Managers, orchestrated a 4-team reorganisation across ~35 people, introduced OKR frameworks, and hired and developed 7 PMs across two major roles. In parallel, as co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design and deploy production agentic AI systems: multi-agent orchestration, RAG, voice agents, delivering measurable outcomes for enterprise clients. Strong across team building, strategic alignment, and cultural change — grounded in individual technical credibility.",
-    "consultancy_founder": "Founder and senior product leader with a rare combination: enterprise product leadership at scale and hands-on production AI engineering. As co-founder of SherpasDurden — a 3-person specialist consultancy deploying AI systems for multi-million pound clients in regulated industries (healthcare, insurance) — I design, build, and deploy agentic AI systems from zero to production: multi-agent orchestration, RAG knowledge bases, voice agents, and AI evaluation frameworks. My enterprise foundation: Group Product Manager at Ocado Technology, leading product across Ocado's eCommerce platform — including the £100M/year monetisation function — and leading teams through strategic transformation. I operate at the intersection of technical credibility, commercial delivery, and operational excellence."
+    "variant_1": "[ABOUT ME for role type 1 — e.g. technical/engineering-facing roles]",
+    "variant_2": "[ABOUT ME for role type 2 — e.g. commercial/revenue-focused roles]",
+    "variant_3": "[ABOUT ME for role type 3 — e.g. leadership/director roles]"
   },
 
   "coreSkills": [
-    "Production agentic AI — multi-agent orchestration, RAG systems, voice agents, AI evaluation",
-    "Product strategy and team leadership — roadmapping, OKRs, PM coaching and hiring",
-    "Enterprise platform product — B2B SaaS, multi-tenant systems, developer productivity tools",
-    "Stakeholder management — C-suite, cross-functional, enterprise client partnerships",
-    "Responsible AI — governance, evaluation frameworks, PII detection, regulatory compliance",
-    "Data-driven decisions — analytics, experimentation, KPI design, continuous discovery"
+    "[CORE SKILL 1 — phrase, not single word. e.g. 'Production agentic AI — multi-agent orchestration, RAG systems, voice agents'",
+    "[CORE SKILL 2]",
+    "[CORE SKILL 3]",
+    "[CORE SKILL 4]",
+    "[CORE SKILL 5]",
+    "[CORE SKILL 6]"
   ],
 
   "additionalSkills": [
-    "Agentic AI Architecture",
-    "Multi-agent Orchestration",
-    "Machine Learning Products",
-    "Responsible AI & Governance",
-    "AI Evaluation & Observability",
-    "RAG Systems",
-    "Voice Agents",
-    "Product Roadmapping",
-    "Platform Strategy",
-    "Go-to-market Strategy",
-    "OKRs & Strategic Alignment",
-    "Change Management",
-    "Stakeholder Management",
-    "Continuous Discovery",
-    "Revenue Optimisation",
-    "Team Leadership & Coaching",
-    "Python · SQL",
-    "Risk Management",
-    "LLM / Large Language Models",
-    "Generative AI",
-    "Prompt Engineering",
-    "LangChain",
-    "Vector Databases",
-    "Embeddings",
-    "Python",
-    "API Design",
-    "Developer Experience (DX)",
-    "A/B Testing",
-    "BERTScore",
-    "AI Safety",
-    "Hallucination Mitigation",
-    "EU AI Act",
-    "GDPR"
+    "[SKILL]",
+    "[SKILL]",
+    "[SKILL]",
+    "[SKILL]",
+    "[SKILL]"
   ],
 
   "experience": [
     {
-      "company": "sherpas durden",
-      "location": "barcelona, spain (remote)",
-      "dateFrom": "september 2024",
-      "dateTo": "present",
+      "company": "[COMPANY NAME]",
+      "role": "[YOUR ROLE TITLE]",
+      "location": "[CITY, COUNTRY (Remote/Hybrid/On-site)]",
+      "startDate": "[YYYY-MM]",
+      "endDate": "",
       "showByDefault": true,
-      "roles": [
-        {
-          "title": "product & ops director, co-founder",
-          "dateFrom": "september 2024",
-          "dateTo": "present",
-          "bullets": [
-            "Deployed voice intake agent automating 45-minute patient questionnaire calls — reducing operational costs by 60% and reclaiming ~150 specialist hours per month in pilot, with the system designed to process 20,000 cases per month at full scale.",
-            "Built a multi-dimensional AI evaluation framework for a production RAG agent in a regulated healthcare environment — with layered evaluation across retrieval (chunk hit rate by question type), generation (faithfulness and groundedness), and safety (graceful refusal for out-of-scope queries). Structured golden datasets across factual, policy, multi-document, and edge-case question buckets, with risk-tiered release gates that assess topic-slice performance and critical error rate — not just aggregate scores.",
-            "Designed and deployed a multi-agent knowledge base for a Dutch occupational health provider — the client reported handling approximately twice as many cases in the same time period, attributing the improvement to faster case advice, without adding headcount.",
-            "Designed and built a multi-agent compliance research pipeline (GDPR, EU AI Act) — compressing research cycles from one week to one hour, with outputs at 80% completion delivered through a structured human-in-the-loop review layer for quality assurance and sign-off.",
-            "Built an AI-powered quote automation pipeline for a vertical farming client — reducing quote generation time by 60% and eliminating a class of pricing errors that previously required senior review.",
-            "Built SherpasDurden's AI-powered outreach system — reducing per-prospect content creation from hours to 5 minutes through quality-based lead scoring and personalised sequence generation."
-          ]
-        }
+      "summary": "[1-2 sentence summary of what you did and the scope. This is the lede — make it count.]",
+      "highlights": [
+        "[BULLET 1 — action verb + what you did + measurable outcome. e.g. 'Architected voice intake agent reducing operational costs by 60% while freeing specialist staff for complex casework']",
+        "[BULLET 2]",
+        "[BULLET 3]",
+        "[BULLET 4]"
       ]
     },
     {
-      "company": "panda — correla energy (aireo saas)",
-      "location": "remote (uk client)",
-      "dateFrom": "april 2024",
-      "dateTo": "june 2025",
+      "company": "[PREVIOUS COMPANY NAME]",
+      "role": "[YOUR ROLE TITLE]",
+      "location": "[CITY, COUNTRY]",
+      "startDate": "[YYYY-MM]",
+      "endDate": "[YYYY-MM]",
       "showByDefault": true,
-      "roles": [
-        {
-          "title": "product management consultant",
-          "dateFrom": "april 2024",
-          "dateTo": "june 2025",
-          "bullets": [
-            "Architected complete user journey for Aireo SaaS product — from property survey through specification design and compliance tracking — taking concept to market launch.",
-            "Established go-to-market foundation — analytics framework, HubSpot CRM integration, and customer segmentation strategy — generating 86 beta sign-up commitments from inaugural conference appearances, with 10 converting to paid pilots across installer and SMB segments.",
-            "Led cross-functional team of 9 across two organisations (designers, engineers, marketing strategist) through research and design iterations — delivering to market on schedule across a 14-month engagement from value proposition to launch.",
-            "Product quality and knowledge transfer were strong enough that the client independently launched into new territories following engagement completion — without requiring ongoing consultancy support."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "ocado technology spain",
-      "location": "barcelona, spain",
-      "dateFrom": "2020",
-      "dateTo": "october 2023",
-      "showByDefault": true,
-      "roles": [
-        {
-          "title": "group product manager - monetisation",
-          "dateFrom": "march 2023",
-          "dateTo": "october 2023",
-          "bullets": [
-            "Led 5 Product Managers to build and launch Ocado's eCommerce advertising platform from zero programmatic capability — owning the roadmap across ad placement strategy, programmatic auction requirements, and retailer-specific constraints for a portfolio of multinational grocery clients.",
-            "Delivered £1M+ in incremental advertising revenue through the Citrus Ad auction platform — configuring 7–8 auction placements across 3 retailers via deal-based revenue share, establishing the advertising function from zero to operational.",
-            "Led strategic vendor evaluation selecting Criteo as the long-term advertising platform — negotiated contract and initiated SDK integration to position the function for next-generation retail media capabilities (closed-loop measurement, audience targeting).",
-            "Partnered with C-suite stakeholders at international grocery chains to define bespoke monetisation strategies — navigating differences in market maturity, regulatory environment, and technical readiness to maintain platform adoption across all accounts."
-          ]
-        },
-        {
-          "title": "group product manager - platform",
-          "dateFrom": "october 2021",
-          "dateTo": "march 2023",
-          "bullets": [
-            "Led a departmental reorganisation pivoting 4 product teams (~35 people) to a new developer productivity and internal platform mission — navigating significant structural resistance as teams moved away from client-facing ownership, with roles at risk of elimination if the new mission failed to prove value. Achieved full adoption with zero attrition.",
-            "Introduced OKR framework across 5 product and engineering teams (~35 people) — driving adoption bottom-up without an org-wide mandate by demonstrating direct alignment between team objectives and company priorities, achieving full adoption within 2 quarters and sustaining for 5+ quarters.",
-            "Hired 3 Product Managers and developed 4 through structured coaching and stretch assignments — 1 promoted to Senior PM, 2 transitioning into PM careers for the first time — sustaining zero attrition through significant organisational restructure.",
-            "Championed adoption of a shared design system across 70% of product teams — without a mandate — with front-end UI component bug tickets dropping by approximately 80% in teams using the system and engineers reporting approximately 60% faster front-end component build time."
-          ]
-        },
-        {
-          "title": "senior product manager - web and mobile channels",
-          "dateFrom": "june 2021",
-          "dateTo": "october 2021",
-          "bullets": [
-            "Led cost-impact analysis and strategic scenario modelling for a same-day delivery proposition — projecting a 30% TAM expansion opportunity while identifying critical dependencies on core infrastructure, informing senior leadership's prioritisation decision.",
-            "Led end-to-end technical discovery to protect a capacity-constrained roadmap under competing strategic demands — identifying critical dependencies and delivery risks that enabled senior leadership to make an informed decision to focus on existing client commitments."
-          ]
-        },
-        {
-          "title": "mobile apps product manager",
-          "dateFrom": "march 2020",
-          "dateTo": "june 2021",
-          "bullets": [
-            "Shipped the mobile app login, onboarding, and store selector experience enabling ICA Sweden's franchise model on OSP — Scandinavia's leading grocery retailer onboarding approximately 200 franchise stores, each with dynamically configured product range and pricing; also built deep linking on iOS and Android across approximately 100 stores with a deliberately negotiated ownership boundary.",
-            "Held platform integrity against client pressure to embed bespoke payment-card logic in shared checkout infrastructure serving 10+ international retailers — designed and delivered a configurable alternative that met the French UX requirement without creating multi-tenant technical debt or setting a precedent for bespoke client exceptions.",
-            "Built fail-forward release trust with B2B2C retail partners — established same-day or 1–2 day hotfix cadence to demonstrate recovery reliability in a platform where retailers controlled version acceptance, reducing friction on update adoption."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "ocado technology uk",
-      "location": "hatfield, united kingdom",
-      "dateFrom": "2016",
-      "dateTo": "march 2020",
-      "showByDefault": true,
-      "roles": [
-        {
-          "title": "product manager - shopping experience",
-          "dateFrom": "may 2019",
-          "dateTo": "march 2020",
-          "bullets": [
-            "Led front-end framework migration to React, achieving a 26% improvement in page load time for the 50th percentile of users.",
-            "Owned configurable checkout and basket optimisation — integrating HYRO replenishment prompts and cross-sell recommendations with structured testing discipline (regression monitors vs uplift experiments) — observing a £3.50 average basket size improvement over the course of the role.",
-            "Created analytics framework across the product area, enabling data-driven decision-making and continuous performance optimisation."
-          ]
-        },
-        {
-          "title": "product owner",
-          "dateFrom": "january 2018",
-          "dateTo": "may 2019",
-          "bullets": [
-            "Partnered with business stakeholders to quantify value and define scope, ensuring clear and transparent delivery priorities.",
-            "Acted as voice of the customer in collaboration with UX, conducting user testing and analysing behavioural data to inform product decisions.",
-            "Defined technical scope with engineering teams, creating user stories and acceptance criteria for agile delivery."
-          ]
-        },
-        {
-          "title": "user experience researcher",
-          "dateFrom": "october 2016",
-          "dateTo": "march 2018",
-          "bullets": [
-            "Established a company-wide UX research practice and testing community from scratch, instilling a customer-first mindset across product teams.",
-            "Secured budget for external testing as the OSP platform launched to new European retailers, expanding research capability to support international growth.",
-            "Led discovery workshops in the UK and Poland using techniques including Crazy 8s and Google's HEART framework to uncover customer needs.",
-            "Planned and moderated usability tests, user interviews, and feedback sessions using focus groups, card sorting, and ethnographic studies."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "nomad foods europe (birds eye)",
-      "location": "surrey, united kingdom",
-      "dateFrom": "october 2015",
-      "dateTo": "september 2016",
-      "showByDefault": false,
-      "roles": [
-        {
-          "title": "business analyst - sales operations",
-          "dateFrom": null,
-          "dateTo": null,
-          "bullets": [
-            "Developed and maintained KPIs to monitor business performance, providing analytical insights to drive continuous improvement across sales operations.",
-            "Re-designed reporting process by questioning users and focusing on key insights, freeing time for higher-value analysis.",
-            "Implemented new reporting and forecasting system, working cross-functionally to enable reliable data flow.",
-            "Provided strategic market insights by linking internal company data with external field partner intelligence."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "telsonic uk",
-      "location": "poole, united kingdom",
-      "dateFrom": "march 2015",
-      "dateTo": "october 2015",
-      "showByDefault": false,
-      "roles": [
-        {
-          "title": "design engineer",
-          "dateFrom": null,
-          "dateTo": null,
-          "bullets": [
-            "Designed fit-for-purpose ultrasonic welding machines for clients including Jaguar Land Rover and P&G, adhering to EU standards.",
-            "Prioritised ergonomic considerations and cost-effectiveness during the design process, balancing user experience with economic viability.",
-            "Managed multiple projects simultaneously, ensuring quality standards and deadlines were met."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "keysworth engineering services ltd",
-      "location": "wareham, united kingdom",
-      "dateFrom": "october 2014",
-      "dateTo": "march 2015",
-      "showByDefault": false,
-      "roles": [
-        {
-          "title": "assistant engineer",
-          "dateFrom": null,
-          "dateTo": null,
-          "bullets": [
-            "Designed and manufactured adjustable bookstand commissioned by the Bodleian Library using mechanical design principles.",
-            "Gained hands-on experience with computer-aided manufacture and production line optimisation.",
-            "Ensured precision components were produced to specification and deadline."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "lumitron lighting ltd",
-      "location": "rickmansworth, united kingdom",
-      "dateFrom": "may 2012",
-      "dateTo": "july 2013",
-      "showByDefault": false,
-      "roles": [
-        {
-          "title": "product design intern",
-          "dateFrom": null,
-          "dateTo": null,
-          "bullets": [
-            "Created bespoke light fittings from initial client specification through to site delivery.",
-            "Used DIAlux software to design complete lighting solutions and liaised with architects and lighting engineers to find creative solutions.",
-            "Produced graphic and marketing materials including leaflets and mail-shots to generate sales leads."
-          ]
-        }
-      ]
-    },
-    {
-      "company": "keysworth engineering services ltd",
-      "location": "wareham, united kingdom",
-      "dateFrom": "june 2010",
-      "dateTo": "september 2010",
-      "showByDefault": false,
-      "roles": [
-        {
-          "title": "junior technician",
-          "dateFrom": null,
-          "dateTo": null,
-          "bullets": [
-            "Operated CNC lathes and milling machines to manufacture precision components.",
-            "Performed quality control checks ensuring parts met technical drawing specifications.",
-            "Gained hands-on understanding of manufacturing processes and the importance of consistency."
-          ]
-        }
-      ]
-    }
-  ],
-
-  "professionalDevelopment": [
-    {
-      "title": "CS50: Introduction to Computer Science + CS50: Introduction to AI with Python",
-      "institution": "Harvard University (edX)",
-      "dateFrom": null,
-      "dateTo": "2022",
-      "showByDefault": true,
-      "bullets": [
-        "Completed Harvard's foundational computer science course covering algorithms, data structures, and software engineering principles.",
-        "Completed Harvard's AI with Python course, gaining technical grounding in machine learning, neural networks, and AI system design."
-      ]
-    },
-    {
-      "title": "Sustainable Produce Bags — Founder and Director",
-      "institution": "Innate Nutrition",
-      "dateFrom": "july 2018",
-      "dateTo": "february 2020",
-      "showByDefault": false,
-      "bullets": [
-        "Conceptualised and launched a sustainable product line with zero-waste packaging, reducing plastic waste for eco-conscious families.",
-        "Established brand identity and digital sales strategy; strategically pivoted to B2B sales securing partnerships with farmers' markets, zero-waste stores, and garden centres.",
-        "Managed all business administration and financial operations for 18 months."
-      ]
-    },
-    {
-      "title": "Solar Energy Course",
-      "institution": "DelftX University (edX)",
-      "dateFrom": null,
-      "dateTo": "2021",
-      "showByDefault": false,
-      "bullets": [
-        "Mastered photovoltaic technology, solar cell fabrication, and PV system design, gaining comprehensive understanding of renewable energy applications."
-      ]
-    }
-  ],
-
-  "openSource": [
-    {
-      "title": "AI Workflow Starter — Claude Code",
-      "url": "https://github.com/Jackrich78/project-starter",
-      "date": "2026",
-      "showByDefault": true,
-      "bullets": [
-        "Open-sourced a production-ready multi-agent AI workflow starter using Claude Code — providing reusable patterns for agentic system orchestration, context engineering, specialist agent design, and knowledge management."
+      "summary": "[1-2 sentence summary.]",
+      "highlights": [
+        "[BULLET 1]",
+        "[BULLET 2]",
+        "[BULLET 3]"
       ]
     }
   ],
 
   "education": [
     {
-      "title": "2:1 BSc Product Design",
-      "institution": "Brunel University, London, United Kingdom",
-      "dateFrom": null,
-      "dateTo": "july 2014",
-      "showByDefault": true,
-      "bullets": [
-        "Partnered with an EU consortium to build prototypes using flexible OLED material for elderly patient rehabilitation — resulted in a patent by the sponsoring company and market launch.",
-        "Applied design thinking, life cycle analysis, and circular economy principles throughout the degree."
-      ]
-    },
+      "institution": "[UNIVERSITY / INSTITUTION NAME]",
+      "degree": "[DEGREE TYPE]",
+      "field": "[FIELD OF STUDY]",
+      "startDate": "[YYYY]",
+      "endDate": "[YYYY]"
+    }
+  ],
+
+  "certifications": [
     {
-      "title": "A Levels: Maths, Physics, Product Design",
-      "institution": "Poole, United Kingdom",
-      "dateFrom": null,
-      "dateTo": "june 2009",
-      "showByDefault": false,
-      "bullets": []
+      "name": "[CERTIFICATION NAME]",
+      "issuer": "[ISSUING BODY]",
+      "date": "[YYYY]"
     }
   ]
 }

@@ -21,8 +21,8 @@ This is a lean agent harness for AI-assisted development. It orchestrates specia
 CLAUDE.md (~30 lines)       → Instant startup (every session)
 PROJECT.md                  → Current state, roadmap (on-demand)
 docs/system/architecture.md → Core reference (this file, on-demand)
-  ├─ architecture-tdd.md    → TDD module (loaded by /prime build)
-  └─ architecture-qa.md     → QA+Hooks module (loaded by /prime build, review)
+  ├─ architecture.md    → TDD module (loaded by /prime build)
+  └─ architecture.md     → QA+Hooks module (loaded by /prime build, review)
 .claude/skills/             → Executable patterns (when relevant)
 docs/features/FEAT-XXX/     → Feature-specific detail
 ```
@@ -300,16 +300,14 @@ spikes/spike-[topic]-[timestamp]/
 
 Detailed architecture for specialized workflows. Loaded by `/prime` modes that need them.
 
-- [architecture-tdd.md](architecture-tdd.md) — TDD subagent phases, isolation, flow (loaded by `build`)
-- [architecture-qa.md](architecture-qa.md) — QA integration, SAST, hooks, escalation (loaded by `build`, `review`)
 
 ---
 
 ## See Also
 
 - [getting-started.md](getting-started.md) - **Start here** - Using this template for new projects
-- [architecture-tdd.md](architecture-tdd.md) - TDD subagent architecture
-- [architecture-qa.md](architecture-qa.md) - QA integration & hooks
+- [architecture.md](architecture.md) - TDD subagent architecture
+- [architecture.md](architecture.md) - QA integration & hooks
 - [Test Strategy Skill](../../.claude/skills/test-strategy/SKILL.md) - Decision tree for all pyramid levels
 - [Spike Skill](../../.claude/skills/spike/SKILL.md) - Technical validation spike process
 - [observability.md](observability.md) - Logging, checkpoints, debugging

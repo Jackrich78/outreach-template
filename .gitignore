@@ -53,3 +53,11 @@ spikes/
 # Demo outputs (personal content)
 demos/
 workspace
+
+# Application data — never commit personal application files
+applications/*/
+!applications/applications.json
+!applications/applications.md
+
+# Claude Code memory — contains personal session data
+.claude/projects/

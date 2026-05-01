@@ -16,7 +16,7 @@ Specialist agents for the `/apply` and `/prep` commands. These are **inline moda
 
 ### [JD Fit Evaluator](jd-fit-evaluator.md)
 **Status:** Active | **Color:** Blue
-**Description:** Analyzes job descriptions against Jack's professional profile to produce a 0–100 fit score, strengths/gaps breakdown, and Apply/Tweak/Skip recommendation.
+**Description:** Analyzes job descriptions against the user's professional profile to produce a 0–100 fit score, strengths/gaps breakdown, and Apply/Tweak/Skip recommendation.
 **Triggers:** Loaded at Stage 1 of `/apply` via `@.claude/agents/jd-fit-evaluator.md`
 **Outputs:** Inline fit score output (structured format) + flags for cover letter requirement and agency postings
 **Tools:** Read, Glob, Grep (inline)
@@ -37,7 +37,7 @@ Specialist agents for the `/apply` and `/prep` commands. These are **inline moda
 
 ### [Outreach Coach](outreach-coach.md)
 **Status:** Planned (Phase 2 scaffold) | **Color:** Purple
-**Description:** LinkedIn DM and cold email drafting in Jack's voice. Multi-touch sequences (Day 0, Day 4, Day 10). Requires brand-voice-v3.md + voice-lexicon-v3.md.
+**Description:** LinkedIn DM and cold email drafting in the user's voice. Multi-touch sequences (Day 0, Day 4, Day 10). Requires brand-voice.md + voice-lexicon.md.
 **Triggers:** Phase 2 — not yet active
 **Outputs:** Phase 2: outreach/ directory messages
 **Tools:** Read (inline)
@@ -48,7 +48,7 @@ Specialist agents for the `/apply` and `/prep` commands. These are **inline moda
 
 At Stage 3 of `/apply`, the main agent synthesizes THREE consultant perspectives inline before generating the strategy brief:
 
-- **Recruiter lens:** Headline signals, positioning, opening hook — how a senior tech recruiter sees Jack's candidacy
+- **Recruiter lens:** Headline signals, positioning, opening hook — how a senior tech recruiter sees the user's candidacy
 - **Hiring Manager lens:** What the HM cares about, gaps of concern, ideal candidate story
 - **Domain Expert lens:** Domain-specific signals for this exact role type, non-obvious foreground items
 

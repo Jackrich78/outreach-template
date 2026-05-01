@@ -40,13 +40,13 @@ Mode determines **mindset + which modules to load**. FEAT-ID determines **scope*
 
 ### build [FEAT-ID]
 - Read `docs/system/architecture.md`
-- Read `docs/system/architecture-tdd.md` (warn and continue if missing)
-- Read `docs/system/architecture-qa.md` (warn and continue if missing)
+- Read `docs/system/architecture.md` (warn and continue if missing)
+- Read `docs/system/architecture.md` (warn and continue if missing)
 - Framing: **"Make it work. Focus on passing tests, minimal implementation"**
 
 ### review [FEAT-ID]
 - Read `docs/system/architecture.md`
-- Read `docs/system/architecture-qa.md` (warn and continue if missing)
+- Read `docs/system/architecture.md` (warn and continue if missing)
 - Framing: **"Find what's wrong. Be suspicious, check edge cases"**
 
 ### create [FEAT-ID]

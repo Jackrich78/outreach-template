@@ -16,13 +16,13 @@
 ## My Positioning for This Stage
 
 > *[Copy from strategy-brief.md — 1-sentence positioning angle, e.g. "I am the person who has shipped
-> production multi-agent systems in regulated industries and scaled product teams to £100M platforms."]*
+> production multi-agent systems in regulated industries and scaled product teams to [PLATFORM_METRIC]s."]*
 
 **Killer differentiator:** [From strategy-brief.md — the 1 thing others won't have]
 
 **Opening statement (if asked "tell me about yourself" — 90 seconds spoken aloud):**
 
-> Paragraph 1 — Who I am: [Professional positioning + current SherpasDurden context]
+> Paragraph 1 — Who I am: [Professional positioning + current [YOUR_COMPANY] context]
 >
 > Paragraph 2 — Why here: [Why this company specifically — rooted in research-brief.md findings]
 >
@@ -117,7 +117,7 @@ Read the full story from professional-profile.json before the interview — don'
 
 ### Curveball / challenging questions
 
-**Q: [Tough question, e.g. "Why did you leave Ocado?" / "Why is there a consultancy gap?" / "Why Barcelona?"]**
+**Q: [Tough question, e.g. "Why did you leave [PREVIOUS_COMPANY]?" / "Why is there a consultancy gap?" / "Why [YOUR_CITY]?"]**
 → Don't be defensive. Frame: [How to approach it without getting rattled]
 → Bridge: [Pivot to strength — "The reason I made that move was..." → leads to positive narrative]
 
@@ -154,11 +154,11 @@ Read the full story from professional-profile.json before the interview — don'
 
 **Gap: [e.g. "No direct experience at B2C FAANG scale"]**
 If raised: "[Natural bridge, not defensive — e.g. 'I haven't run a product at FAANG consumer scale,
-but the challenges I've faced at Ocado — £100M platform, 4 teams, 35 people — map directly to...']"
+but the challenges I've faced at [PREVIOUS_COMPANY] — [PLATFORM_METRIC], [TEAM_STRUCTURE] — map directly to...']"
 Pivot to: [The compensating strength that follows]
 
-**Gap: [e.g. "SherpasDurden is a small consultancy, not a tier-1 company"]**
-If raised: "[Bridge — e.g. 'What SherpasDurden gave me that's hard to get in a large org is... We've
+**Gap: [e.g. "[YOUR_COMPANY] is a small consultancy, not a tier-1 company"]**
+If raised: "[Bridge — e.g. 'What [YOUR_COMPANY] gave me that's hard to get in a large org is... We've
 shipped production AI systems in regulated healthcare and insurance environments where the bar is high
 and the consequences are real.']"
 Pivot to: [Story-015 or story-001/002 as evidence]
@@ -172,17 +172,17 @@ Pivot to: [Story-015 or story-001/002 as evidence]
 *2–3 topics where you can go deep and have a genuine opinion backed by production experience.*
 
 **Topic 1: [e.g. Multi-agent orchestration patterns]**
-Jack's angle: [1–2 sentences — specific opinion or insight, not a textbook definition]
+the user's angle: [1–2 sentences — specific opinion or insight, not a textbook definition]
 Evidence: [Which story/project to reference — what you actually built]
 If they want to go deeper: [What you'd say about trade-offs, failure modes, design decisions]
 
 **Topic 2: [e.g. AI evaluation frameworks for regulated systems]**
-Jack's angle: [...]
+the user's angle: [...]
 Evidence: [Story-016 — EVI eval framework, 85-90% per-category thresholds]
 If they want to go deeper: [...]
 
 **Topic 3 (if relevant): [e.g. RAG knowledge base design]**
-Jack's angle: [...]
+the user's angle: [...]
 Evidence: [Story-001 — EVI knowledge base, 2-3x throughput improvement]
 
 ---

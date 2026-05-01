@@ -1,6 +1,6 @@
 ---
 name: cv-generator
-description: Jack Rich's CV generator. Use when generating a tailored CV DOCX for a job application — invoking generate-cv.js with correct flags, knowing which cv-data.json fields to change per role, applying ATS format rules, and diagnosing generation errors. Also the authority for invocation syntax and ATS requirements.
+description: [YOUR NAME]'s CV generator. Use when generating a tailored CV DOCX for a job application — invoking generate-cv.js with correct flags, knowing which cv-data.json fields to change per role, applying ATS format rules, and diagnosing generation errors. Also the authority for invocation syntax and ATS requirements.
 ---
 
 # CV Generator

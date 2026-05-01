@@ -34,7 +34,7 @@ Format the cv-data.json content as structured plain text, optimised for copy-pas
 
 - **No markdown.** No `#`, `*`, `-`, `|`, or backticks. Use `==` for section headers and `•` for bullets.
 - **Field labels on their own line**, followed by the value. Makes it easy to scan while the form is open in another window.
-- **Work experience:** one block per role. Each company on its own line, then title, then dates, then location, then bullets. If a company has multiple roles (e.g., Ocado had 4 roles), output each role as a separate block — Workday asks for one role per entry.
+- **Work experience:** one block per role. Each company on its own line, then title, then dates, then location, then bullets. If a company has multiple roles (e.g., [PREVIOUS_COMPANY] had 4 roles), output each role as a separate block — Workday asks for one role per entry.
 - **Dates:** spell out the month and year (e.g., `March 2023 – October 2023`). Workday date pickers prefer unambiguous formats.
 - **Education:** institution, degree, field, dates, grade if present.
 - **Skills:** comma-separated list of additionalSkills — paste into a single skills field.

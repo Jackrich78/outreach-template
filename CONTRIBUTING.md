@@ -7,7 +7,7 @@ Thanks for your interest in contributing! This template uses its own workflow co
 1. Fork the repository
 2. Clone your fork:
    ```bash
-   git clone https://github.com/jackrich78/project-starter.git
+   git clone https://github.com/[YOUR_LINKEDIN_HANDLE]8/project-starter.git
    cd project-starter
    ```
 3. Create a branch for your changes:

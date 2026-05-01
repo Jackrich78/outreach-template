@@ -39,7 +39,7 @@
 
 - [ ] STAR stories match the role's primary requirements
 - [ ] Metrics are accurate and defensible in an interview
-- [ ] Language sounds like Jack's voice — direct, active, specific
+- [ ] Language sounds like the user's voice — direct, active, specific
 - [ ] No AI-style filler phrases ("leveraging", "championing", "evidencing", "showcased")
 - [ ] No typos or grammar errors
 - [ ] Company names, dates, and role titles unchanged from base (factual accuracy)

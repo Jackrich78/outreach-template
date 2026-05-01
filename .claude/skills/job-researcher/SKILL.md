@@ -70,7 +70,7 @@ Targets: hiring manager background, recruiter signals, process notes
 - Recruiter background (if external agency is involved)
 - Any process notes from candidates who've gone through this company's hiring recently
 
-**Note:** Direct LinkedIn network scan (Jack's 1st/2nd-degree connections at this company) requires manual input from Jack — flag this as: "Jack's LinkedIn network connections at [company] require manual check — not automated."
+**Note:** Direct LinkedIn network scan (the user's 1st/2nd-degree connections at this company) requires manual input from the user — flag this as: "the user's LinkedIn network connections at [company] require manual check — not automated."
 
 ### Batch D — Salary Intelligence (delegated to salary-researcher agent)
 

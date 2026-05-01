@@ -10,7 +10,7 @@
 
 ## Problem Statement
 
-Jack is an AI-focused senior product leader actively seeking permanent and contract roles at strong tech companies. The FEAT-015 prototype (in `content-creation` project) proved the approach: deep company research + tailored CV + interview prep produces high-quality applications. However, FEAT-015 was bespoke (designed for one role) and required multiple sessions. Applying to multiple roles per week at that quality level is not currently feasible.
+The user is an AI-focused senior product leader actively seeking permanent and contract roles at strong tech companies. The FEAT-015 prototype (in `content-creation` project) proved the approach: deep company research + tailored CV + interview prep produces high-quality applications. However, FEAT-015 was bespoke (designed for one role) and required multiple sessions. Applying to multiple roles per week at that quality level is not currently feasible.
 
 The gap: no repeatable pipeline, no tracking, no automation of the research phase, no ATS scoring, and each application restarts from zero. The result is inconsistent quality, slow throughput, and no way to learn what works.
 
@@ -31,25 +31,25 @@ The gap: no repeatable pipeline, no tracking, no automation of the research phas
 ## User Stories
 
 **Story 1: Job intake from paste**
-Given Jack finds a job posting, when he runs `/apply` and pastes the JD, then the system parses role type, seniority, company, keywords, and implied requirements within 2 minutes.
+Given the user finds a job posting, when he runs `/apply` and pastes the JD, then the system parses role type, seniority, company, keywords, and implied requirements within 2 minutes.
 
 **Story 2: Parallel research brief**
 Given a parsed JD, when the research pipeline runs, then it returns a consolidated research brief covering company intelligence, role analysis, and people/network signals within 10 minutes.
 
 **Story 3: Strategy review gate**
-Given the research brief is ready, when Jack reviews the strategy brief (positioning angle, killer differentiator, 25 target keywords, CV sections to update), then he can approve or request changes before any documents are generated.
+Given the research brief is ready, when the user reviews the strategy brief (positioning angle, killer differentiator, 25 target keywords, CV sections to update), then he can approve or request changes before any documents are generated.
 
 **Story 4: Tailored CV generation**
-Given Jack approves the strategy, when the CV tailoring step runs, then it produces a tailored cv-data.json, generates the DOCX, reports ATS keyword match %, and saves all outputs to the application folder.
+Given the user approves the strategy, when the CV tailoring step runs, then it produces a tailored cv-data.json, generates the DOCX, reports ATS keyword match %, and saves all outputs to the application folder.
 
 **Story 5: Application tracking**
-Given an application is ready to submit, when Jack logs it, then applications.json is updated and applications.md is regenerated with current status across all applications.
+Given an application is ready to submit, when the user logs it, then applications.json is updated and applications.md is regenerated with current status across all applications.
 
 **Story 6: Optional outreach**
-Given an approved application, when Jack requests outreach, then both a LinkedIn DM and cold email draft are generated, saved to the application's outreach/ subfolder.
+Given an approved application, when the user requests outreach, then both a LinkedIn DM and cold email draft are generated, saved to the application's outreach/ subfolder.
 
 **Story 7: Interview prep**
-Given Jack progresses to interview for a role, when he requests prep, then an interview prep document is auto-generated from the research brief with STAR stories from professional-profile.json mapped to the specific role requirements.
+Given the user progresses to interview for a role, when he requests prep, then an interview prep document is auto-generated from the research brief with STAR stories from professional-profile.json mapped to the specific role requirements.
 
 ---
 
@@ -64,11 +64,11 @@ Given Jack progresses to interview for a role, when he requests prep, then an in
 | JD parser | Extracts: role title, company, role type (perm/contract), seniority level, 20–25 keywords, required vs preferred skills, implied requirements | `applications/[slug]/jd-brief.md` |
 | Research pipeline | 3 parallel WebSearch threads: (A) company deep-dive, (B) role intelligence, (C) people/network manual hints + initial web scan. Runs in main thread. | `applications/[slug]/research-brief.md` |
 | Strategy brief | Synthesizes research: positioning angle, killer differentiator, 25 target keywords, CV sections needing update, outreach recommendation | `applications/[slug]/strategy-brief.md` |
-| CV tailoring | Guided: strategy brief tells Jack what to change, Jack edits application-specific cv-data.json. Generator invoked to output DOCX to application folder. | `applications/[slug]/cv-[company]-[date].docx` |
+| CV tailoring | Guided: strategy brief tells the user what to change, the user edits application-specific cv-data.json. Generator invoked to output DOCX to application folder. | `applications/[slug]/cv-[company]-[date].docx` |
 | ATS keyword checker | Node.js script: counts keyword hits from jd-brief.md in cv-data.json. Reports match % and flags missing high-priority terms. | Terminal output + `applications/[slug]/ats-report.md` |
 | Application tracker | `applications.json` master log. Auto-regenerates `applications.md` after each update. | `applications/` |
 | Candidacy brief | Full candidacy argument: story selection, gap bridges, positioning narrative. Always generated at Stage 5. | `applications/[slug]/candidacy-brief.md` |
-| Outreach drafts | LinkedIn DM + cold email drafts. Optional. Triggered by Jack after strategy approval. | `applications/[slug]/outreach/` |
+| Outreach drafts | LinkedIn DM + cold email drafts. Optional. Triggered by the user after strategy approval. | `applications/[slug]/outreach/` |
 | cv-data.base.json | Clean master CV template. Never overwritten. Copied per application. | `data/cv-data.base.json` |
 | cv-generator skill | Claude skill wrapper around generate-cv.js. Documents invocation, output path, common tailoring patterns. | `.claude/skills/cv-generator/SKILL.md` |
 
@@ -88,9 +88,9 @@ Given Jack progresses to interview for a role, when he requests prep, then an in
 |---|---|
 | RAG knowledge base for pattern recognition | Requires corpus of ≥10 completed applications before patterns are meaningful. Build after data exists. |
 | Automated email monitoring | Integration complexity (OAuth, IMAP). Manual monitoring sufficient at this scale. Revisit at 10+ active applications. |
-| Job board scraping / auto-discovery | Jack prefers manual curation of roles. Volume not needed yet. Revisit if moving to high-volume search. |
+| Job board scraping / auto-discovery | the user prefers manual curation of roles. Volume not needed yet. Revisit if moving to high-volume search. |
 | Analytics dashboard | Premature without data. Build after 20+ tracked applications with outcome data. |
-| LinkedIn auto-apply | Quality risk — Jack must review all applications before submission. Never fully automated. |
+| LinkedIn auto-apply | Quality risk — the user must review all applications before submission. Never fully automated. |
 | Interview simulation | Nice-to-have. Manual prep with auto-generated brief is sufficient for now. |
 | Semantic matching via embeddings | Overkill at this scale. Keyword string matching + LLM synthesis achieves the same result with less infrastructure. |
 | Email follow-up automation | Requires CRM-style tracking maturity. Defer until Phase 2 tracking is stable. |
@@ -200,9 +200,9 @@ applications/
 
 ## Open Questions
 
-1. **Outreach format**: Should LinkedIn DM and cold email have Jack's tone-of-voice guidelines baked in? Or is a research-informed prompt sufficient for now?
+1. **Outreach format**: Should LinkedIn DM and cold email have the user's tone-of-voice guidelines baked in? Or is a research-informed prompt sufficient for now?
 2. **Strategy brief review gate**: Should this block programmatically (command waits for `/approve`) or be conversational (Jack types "looks good")?
-3. **CV base template**: Is `cv-data.json.bak` (pre-Feedzai) the right source for `cv-data.base.json`, or does Jack want to do a clean pass first?
+3. **CV base template**: Is `cv-data.json.bak` (pre-Feedzai) the right source for `cv-data.base.json`, or does the user want to do a clean pass first?
 4. **ATS score threshold**: Is 70% keyword match the right minimum? FEAT-015 research set 60% — raise to 70% given competitive PM market?
 5. **Interview prep trigger**: Auto-generate at application stage or only on-demand when interview is confirmed?
 

@@ -1,44 +1,36 @@
 # Mini Case Studies for Comments
 
-**Purpose:** Short, comment-ready snippets Jack can use for [Insight] comments.
-**Usage:** AI will remix these, not copy verbatim. Jack edits to add/remove examples.
+**Purpose:** Short, comment-ready snippets you can use for [Insight] comments.
+**Usage:** AI will remix these, not copy verbatim. Edit to add/remove examples.
 **Version:** 1.0
-**Last Updated:** 2026-01-09
 
 ---
 
-## Occupational Health - Knowledge Base
+## [Case Study 1 Title]
 
-**Angle:** AI-assisted compliance and speed
-**Snippet:** "We built a knowledge base + AI agent for an occupational health provider. Staff now get compliant answers instantly instead of digging through 200-page regulatory docs. 2-3x faster case advice."
-
----
-
-## Occupational Health - Voice Agent
-
-**Angle:** Automation freeing humans for complex work
-**Snippet:** "Deployed a voice agent handling 45-minute intake questionnaires. 60% cost reduction, staff freed for complex casework. The AI handles routine; humans handle nuance."
+**Angle:** [The insight or angle — e.g. "Automation freeing humans for complex work"]
+**Snippet:** "[2–3 sentence description of what you built, how it worked, and the outcome. Write in first person. Include a metric if you have one.]"
 
 ---
 
-## Vertical Farming - Quote Automation
+## [Case Study 2 Title]
 
-**Angle:** Back-office efficiency
-**Snippet:** "Built an AI agent processing inbound quote requests - looks up products, retrieves pricing, generates quotes. 60% reduction in back-office time. Simple wins compound."
-
----
-
-## Heat Pump SaaS - Zero to Launch
-
-**Angle:** Product discipline in AI projects
-**Snippet:** "Worked with a heat pump startup from zero to launch. User journey mapping, analytics, HubSpot integration. Product discipline applied to AI: discovery first, then build."
+**Angle:** [e.g. "Back-office efficiency"]
+**Snippet:** "[2–3 sentences. Keep it specific — name the type of business, the problem, the solution, the result.]"
 
 ---
 
-## SherpasDurden - AI Receptionist
+## [Case Study 3 Title]
 
-**Angle:** Eating our own cooking
-**Snippet:** "We built our own AI receptionist for prospect enquiries and calendar booking. We don't just advise on this - we use it internally."
+**Angle:** [e.g. "Product discipline applied to AI projects"]
+**Snippet:** "[2–3 sentences.]"
+
+---
+
+## [Case Study 4 Title]
+
+**Angle:** [e.g. "Internal use — eating your own cooking"]
+**Snippet:** "[2–3 sentences. Show that you use the systems you build.]"
 
 ---
 

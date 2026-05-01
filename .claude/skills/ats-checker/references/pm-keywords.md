@@ -1,6 +1,6 @@
 # PM Keyword Library — ATS Reference
 
-Used by the ATS Checker at Stage 4 of `/apply`. Check coverage of Jack's cv-data.json against these tiers.
+Used by the ATS Checker at Stage 4 of `/apply`. Check coverage of the user's cv-data.json against these tiers.
 
 ---
 
@@ -47,7 +47,7 @@ Must appear in cv-data.json for any PM application. Missing keywords here are th
 | Team Leadership | team leadership · leading teams · people leadership · managing PMs |
 | Strategic Planning | strategic planning · business strategy · long-term planning |
 | Executive Communication | executive communication · C-suite · board reporting · executive stakeholders |
-| P&L / Revenue | P&L · revenue ownership · commercial · monetisation · £100M |
+| P&L / Revenue | P&L · revenue ownership · commercial · monetisation · [PLATFORM_METRIC] |
 | Programme Management | programme management · portfolio management · delivery leadership |
 | Influence Without Authority | influence without authority · indirect influence · organizational alignment |
 

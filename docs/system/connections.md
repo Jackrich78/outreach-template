@@ -218,8 +218,8 @@ When Claude starts a session:
 2. /prime [mode]         → mode-aware loading:
    - bare:   git state + feature list only
    - think:  architecture.md + PROJECT.md
-   - build:  architecture.md + architecture-tdd.md + architecture-qa.md + feature files
-   - review: architecture.md + architecture-qa.md + feature files (optional)
+   - build:  architecture.md + architecture.md + architecture.md + feature files
+   - review: architecture.md + architecture.md + feature files (optional)
    - create: architecture.md + PROJECT.md
 3. docs/features/*       (when working on specific feature)
 4. .claude/skills/*      (when relevant pattern exists)
@@ -232,7 +232,7 @@ When Claude starts a session:
 ### Root Files
 
 **CLAUDE.md** (startup hub ~105 lines)
-- References: `data/professional-profile.json`, `docs/features/FEAT-000.../prd.md`, `.claude/skills/cv-generator/SKILL.md`, `content/brand-voice-v3.md`, `.claude/agents/README.md`
+- References: `data/professional-profile.json`, `docs/features/FEAT-000.../prd.md`, `.claude/skills/cv-generator/SKILL.md`, `content/brand-voice.md`, `.claude/agents/README.md`
 - Referenced by: docs/README.md, agents/README.md, architecture.md
 
 **PROJECT.md** (roadmap)
@@ -240,21 +240,21 @@ When Claude starts a session:
 - Referenced by: docs/README.md, agents/README.md, architecture.md
 
 **README.md** (external entry)
-- References: docs/guides/getting-started.md, docs/system/architecture.md, docs/guides/commands-reference.md, docs/guides/skills-reference.md, docs/system/observability.md, docs/system/cicd-workflow.md, docs/system/diagrams/*.png, .claude/agents/README.md, stacks/README.md, LICENSE
+- References: docs/guides/getting-started.md, docs/system/architecture.md, docs/features/FEAT-000_job-application-pipeline/README.md, docs/features/FEAT-000_job-application-pipeline/README.md, docs/system/observability.md, docs/system/architecture.md, docs/system/diagrams/*.png, .claude/agents/README.md, stacks/README.md, LICENSE
 - Referenced by: (no internal doc links to root README.md; it is the public entry point)
 
 ### System Documentation
 
 **docs/system/architecture.md** (core only — TDD/QA moved to modules)
-- References: TEMPLATE.md, observability.md, integrations.md, PROJECT.md, CLAUDE.md, architecture-tdd.md, architecture-qa.md
+- References: TEMPLATE.md, observability.md, integrations.md, PROJECT.md, CLAUDE.md, architecture.md, architecture.md
 - Referenced by: README.md, docs/README.md
 
-**docs/system/architecture-tdd.md** (module)
-- References: architecture.md, architecture-qa.md, TDD skill
+**docs/system/architecture.md** (module)
+- References: architecture.md, architecture.md, TDD skill
 - Referenced by: architecture.md
 
-**docs/system/architecture-qa.md** (module)
-- References: architecture.md, architecture-tdd.md, qa-reviewer.md, qa/README.md
+**docs/system/architecture.md** (module)
+- References: architecture.md, architecture.md, qa-reviewer.md, qa/README.md
 - Referenced by: architecture.md
 
 **docs/system/observability.md**
@@ -276,15 +276,15 @@ When Claude starts a session:
 - References: .claude/skills/pptx/ (html2pptx.cjs pipeline), project-starter-explainer.pptx (output)
 - Referenced by: (none — build tooling)
 
-**docs/system/cicd-workflow.md**
+**docs/system/architecture.md**
 - References: architecture.md
 - Referenced by: README.md
 
-**docs/guides/commands-reference.md**
+**docs/features/FEAT-000_job-application-pipeline/README.md**
 - References: (none)
 - Referenced by: README.md, getting-started.md
 
-**docs/guides/skills-reference.md**
+**docs/features/FEAT-000_job-application-pipeline/README.md**
 - References: (none)
 - Referenced by: README.md, getting-started.md
 
@@ -350,7 +350,7 @@ When Claude starts a session:
 - Creates: .claude/skills/*.md
 
 **commands/prime.md** (mode-aware)
-- Reads: docs/system/architecture.md (all modes except bare), architecture-tdd.md (build), architecture-qa.md (build+review), PROJECT.md (think+create), docs/features/ (when FEAT-ID)
+- Reads: docs/system/architecture.md (all modes except bare), architecture.md (build), architecture.md (build+review), PROJECT.md (think+create), docs/features/ (when FEAT-ID)
 
 ### Feature Documentation
 
